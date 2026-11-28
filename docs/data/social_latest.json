@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 14:50 UTC",
+  "updated_at": "2026-11-28 19:56 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 18
+    "collected": 12
   },
   "countries": [
     {
@@ -21,122 +21,33 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 13,
-        "negative_hits": 6,
+        "mentions": 11,
+        "negative_hits": 5,
         "positive_hits": 0,
-        "trusted_hits": 5,
-        "engagement_total": 55,
-        "raw_engagement_total": 55,
-        "quality_total": 299,
-        "geopolitical_total": 257,
+        "trusted_hits": 2,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 176,
+        "geopolitical_total": 147,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 9,
+          "mastodon": 7,
           "x": 4
         },
         "category_counts": {
-          "corruption_rule_of_law": 1,
-          "government_crisis": 8,
+          "corruption_rule_of_law": 2,
           "protest": 1,
-          "foreign_influence": 2,
-          "security": 1
+          "government_crisis": 6,
+          "foreign_influence": 1,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "balkans": 3,
+          "balkans": 1,
           "serbia": 6,
-          "Szerbia": 3,
-          "Koszovó": 1
+          "Szerbia": 4
         },
         "main_topic": "government_crisis",
         "top_posts": [
-          {
-            "title": "",
-            "text": "Serbia's new leadership is skipping today's EU-Western Balkans summit, per Euronews, and won't sign its declaration rejecting the glorification of war crimes. The Student List, the protest movement that ended Vučić's 14 years in power, says it's busy setting up parliament. The big open question for Brussels is Russia: 67% of Serbians oppose sanctions, per Eu",
-            "url": "https://mastodon.social/@AutokratDaily/117676996098397149",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Wed, 25 Nov 2026 12:07:40 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 55,
-            "quality_score": 60,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Serbia's new leadership is skipping today's EU-Western Balkans summit, per Euronews. The Student List, the protest movement that ended Vučić's 14 years in power, says it's busy setting up parliament. The big open question for Brussels is Russia: 67% of Serbians oppose sanctions on Moscow, per a Eurobarometer survey. # Serbia # EU # Balkans",
-            "url": "https://epsilon.social/@AutokratDaily/117677000473096579",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Wed, 25 Nov 2026 12:08:47 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 46,
-            "quality_score": 51,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
           {
             "title": "",
             "text": "L'Huffington Post - News, inchieste e approfondimenti HuffPost: La Serbia dopo Vučić: gli studenti scelgono un conservatore per la presidenza della Repubblica Radomir Saičić, professore di chimica, devoto ortodosso e sostenitore delle proteste studentesche, mette d’accordo destra e sinistra. Favorito alle elezioni del 27 dicembre, è intransigente sul Kosovo,",
@@ -202,36 +113,94 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🚨🇪🇺🇷🇸 BREAKING: Serbia’s student-led movement, Student List Party, has nominated a 65 year old Chemistry Professor to become the new President of Serbia after winning the parliamen",
-            "text": "🚨🇪🇺🇷🇸 BREAKING: Serbia’s student-led movement, Student List Party, has nominated a 65 year old Chemistry Professor to become the new President of Serbia after winning the parliamentary elections. Radomir Saičić, the new President-Elect, is a University of Belgrade physical",
-            "url": "https://x.com/i/web/status/2126680028599681532",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-11-28T14:10:05.000Z",
+            "title": "",
+            "text": "European Parliament Backs Vukovar Anniversary Resolution Criticising Serbia https:// balkaninsight.com/2026/11/26/e uropean-parliament-backs-vukovar-anniversary-resolution-criticising-serbia/btj/",
+            "url": "https://balkaninsight.com/2026/11/26/european-parliament-backs-vukovar-anniversary-resolution-criticising-serbia/btj/",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Thu, 26 Nov 2026 16:38:48 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 5
+              "Szerbia": 1
             },
             "event_category": "government_crisis",
             "event_categories": [
               {
                 "category": "government_crisis",
-                "hits": 2,
+                "hits": 1,
                 "weight": 9
               }
             ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
+            "geopolitical_score": 13,
+            "quality_score": 18,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Agenzia Nova: Serbia: chi e' Radomir Saicic, il candidato della Lista studentesca alle elezioni presidenziali (4) 27 nov 14:53 - (Agenzia Nova) - In ambito economico, l'accademico sostiene la necessita' di orientare il sistema produttivo serbo verso un... (Seb) Serbia: Who is Radomir Sajić, the candidate of the Student List for the presidential elections? 27",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117688881321279552",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Fri, 27 Nov 2026 14:30:15 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 15,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "i know were fucking with multi ethnic states again but i fail to see how czechoslovakian and serbian and romania nationalism didnt contribute to the implosion",
+            "text": "i know were fucking with multi ethnic states again but i fail to see how czechoslovakian and serbian and romania nationalism didnt contribute to the implosion",
+            "url": "https://x.com/i/web/status/2126765976544805292",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-28T19:51:36.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "ethnic_tension",
+            "event_categories": [
+              {
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 14,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 13,
-            "raw_engagement": 13,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
-              "likes": 10,
-              "reposts": 2,
-              "replies": 1,
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -306,17 +275,17 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 15,
+        "score": 17,
         "level": "low",
         "scale": "0-60 risk index",
         "mentions": 2,
         "negative_hits": 1,
-        "positive_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 5,
-        "raw_engagement_total": 5,
-        "quality_total": 41,
-        "geopolitical_total": 35,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 39,
+        "geopolitical_total": 33,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
@@ -324,7 +293,7 @@
         },
         "category_counts": {
           "security": 1,
-          "government_crisis": 1
+          "protest": 1
         },
         "tag_counts": {
           "kosovo": 1,
@@ -362,36 +331,37 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "This morning as the mayor of Prishtina fought to have a mural of Mother Theresa put up on the side of the Ministry of Economy in Mother Theresa Square on the 28 November. The Centr",
-            "text": "This morning as the mayor of Prishtina fought to have a mural of Mother Theresa put up on the side of the Ministry of Economy in Mother Theresa Square on the 28 November. The Central government blocked this. The MoE said that there was no “institutional cooperation” the mayor..",
-            "url": "https://x.com/i/web/status/2126660002110713939",
+            "title": "Albania: at Flag Day in Vlorë, Rama shake Kurti hand and say 'Albin, careful, you put your hands in the protest!' Kurti: 'By God, I got no hand in it!' This week Rama also blame Mo",
+            "text": "Albania: at Flag Day in Vlorë, Rama shake Kurti hand and say 'Albin, careful, you put your hands in the protest!' Kurti: 'By God, I got no hand in it!' This week Rama also blame Moscow and Tehran. Bro, list of suspects grow faster than list of evidence. Respek",
+            "url": "https://x.com/i/web/status/2126739184618557458",
             "source": "x",
             "tag": "Koszovó",
-            "seen_date": "2026-11-28T12:50:30.000Z",
+            "seen_date": "2026-11-28T18:05:09.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 4
+              "Koszovó": 4,
+              "Albánia": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "protest",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "protest",
                 "hits": 1,
-                "weight": 9
+                "weight": 8
               }
             ],
-            "geopolitical_score": 13,
-            "quality_score": 14,
+            "geopolitical_score": 11,
+            "quality_score": 12,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 5,
-            "raw_engagement": 5,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
-              "likes": 4,
+              "likes": 0,
               "reposts": 0,
-              "replies": 1,
+              "replies": 0,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -533,31 +503,32 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 11,
+        "score": 17,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 3,
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 36,
-        "geopolitical_total": 29,
+        "engagement_total": 33,
+        "raw_engagement_total": 33,
+        "quality_total": 46,
+        "geopolitical_total": 38,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 2
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 1
+          "government_crisis": 2
         },
         "tag_counts": {
           "montenegro": 1,
-          "Koszovó": 1
+          "Montenegró": 1,
+          "Észak-Macedónia": 1
         },
-        "main_topic": "eu_integration",
+        "main_topic": "government_crisis",
         "top_posts": [
           {
             "title": "",
@@ -595,7 +566,7 @@
             "text": "Who hosted European Council President António Costa + European Commission President Ursula von der Leyen Who attended:** Leaders from the 6 Western Balkans partners Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia, Serbia.",
             "url": "https://x.com/i/web/status/2126659241012502711",
             "source": "x",
-            "tag": "Koszovó",
+            "tag": "Montenegró",
             "seen_date": "2026-11-28T12:47:29.000Z",
             "matched_countries": [
               "Észak-Macedónia"
@@ -629,6 +600,42 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
+          },
+          {
+            "title": "In 🇲🇰 North Macedonia, Prime Minister Hristijan Mickoski stated that the 🇦🇱 Albanian flag has been raised and will be raised again on 28 November. The remarks come as Albanians acr",
+            "text": "In 🇲🇰 North Macedonia, Prime Minister Hristijan Mickoski stated that the 🇦🇱 Albanian flag has been raised and will be raised again on 28 November. The remarks come as Albanians across the country mark Flag Day, affirming their national identity. 🇦🇱",
+            "url": "https://x.com/i/web/status/2126713532322390257",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-11-28T16:23:13.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 9,
+              "Albánia": 2
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 33,
+            "raw_engagement": 33,
+            "metrics": {
+              "likes": 30,
+              "reposts": 1,
+              "replies": 1,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -639,41 +646,39 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 24,
-        "negative_hits": 20,
-        "positive_hits": 1,
-        "trusted_hits": 0,
-        "engagement_total": 35,
-        "raw_engagement_total": 35,
-        "quality_total": 795,
-        "geopolitical_total": 741,
+        "mentions": 26,
+        "negative_hits": 23,
+        "positive_hits": 2,
+        "trusted_hits": 1,
+        "engagement_total": 10,
+        "raw_engagement_total": 10,
+        "quality_total": 898,
+        "geopolitical_total": 826,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 15,
-          "x": 9
+          "mastodon": 22,
+          "x": 4
         },
         "category_counts": {
-          "security": 7,
-          "protest": 4,
-          "corruption_rule_of_law": 3,
-          "government_crisis": 9,
-          "foreign_influence": 1
+          "protest": 11,
+          "security": 4,
+          "corruption_rule_of_law": 2,
+          "government_crisis": 9
         },
         "tag_counts": {
-          "balkans": 12,
-          "albania": 3,
-          "Szerbia": 1,
-          "Albánia": 8
+          "balkans": 14,
+          "albania": 8,
+          "Albánia": 4
         },
-        "main_topic": "government_crisis",
+        "main_topic": "protest",
         "top_posts": [
           {
-            "title": "Thousands of protesters are out full force in the streets of Tirana, Albania demanding an end to state corruption and the resignation of Prime Minister Edi Rama. Riot police are vi",
-            "text": "Thousands of protesters are out full force in the streets of Tirana, Albania demanding an end to state corruption and the resignation of Prime Minister Edi Rama. Riot police are violently trying to control the situation.",
-            "url": "https://x.com/i/web/status/2126689075042435578",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-11-28T14:46:02.000Z",
+            "title": "",
+            "text": "Il Fatto Quotidiano: Albania, migliaia di persone ancora in piazza contro il governo: scontri tra polizia e manifestanti a Tirana Scontri a Tirana fra polizia e attivisti dopo che migliaia di persone, molte delle quali arrivate da fuori, dal resto del Paese ma anche dall’estero, si sono ritrovate sulla piazza Skanderbeg per una nuova protesta contro il gover",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117695055583210909",
+            "source": "mastodon",
+            "tag": "albania",
+            "seen_date": "Sat, 28 Nov 2026 16:40:26 +0000",
             "matched_countries": [
               "Albánia"
             ],
@@ -706,21 +711,108 @@
                 "category": "foreign_influence",
                 "hits": 1,
                 "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
-            "geopolitical_score": 62,
-            "quality_score": 63,
-            "source_reliability": 2,
+            "geopolitical_score": 66,
+            "quality_score": 69,
+            "source_reliability": 3,
             "trusted_source_hint": false,
-            "engagement": 12,
-            "raw_engagement": 12,
-            "metrics": {
-              "likes": 7,
-              "reposts": 5,
-              "replies": 0,
-              "quotes": 0
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Anti-government protesters in Albania hurl firecrackers at police – video Violence broke out during a student-led anti-government protest in Albania on Saturday, as demonstrators threw stones and firecrackers at police, who responded with water cannon and tear gas. The protests, called to mark the country's independence day, have been fuelled by anger over p",
+            "url": "https://rssfeed.media/@guardianfeeds/117694857551118442",
+            "source": "mastodon",
+            "tag": "albania",
+            "seen_date": "Sat, 28 Nov 2026 15:50:05 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
             },
-            "quality": "x_api_filtered"
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 63,
+            "quality_score": 68,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Violent clashes in Albania during anti-govt protests Clashes between riot police and protesters have been reported in the Albanian capital, during a student-led protest calling for the resignation of Prime Minister Edi Rama. https://www. rte.ie/news/europe/2026/1128/1 601009-albania-europe-protests/ # News # AlbaniaNews # Albania",
+            "url": "https://mastodon.social/@publicnewsfeed/117695195635385777",
+            "source": "mastodon",
+            "tag": "albania",
+            "seen_date": "Sat, 28 Nov 2026 17:16:03 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 9
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 3,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 54,
+            "quality_score": 57,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           },
           {
             "title": "",
@@ -767,20 +859,25 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "One reason I think the cops attack the protestors before they've done anything is because this is a large protest and that many people calling for the PM to resign is very bad optics on Independence Day (and just generally). By using rubber bullets, tear gas, water cannons, etc. they can claim that the protest was \"violent\" because young men step out to reta",
-            "url": "https://eldritch.cafe/@ml/117694073638613429",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sat, 28 Nov 2026 12:30:43 +0000",
+            "title": "Albanian Police And Anti-Government Protesters Clash Violently In Tirana As Thousands Demand Prime Minister Edi Rama’s Resignation Read full story:",
+            "text": "Albanian Police And Anti-Government Protesters Clash Violently In Tirana As Thousands Demand Prime Minister Edi Rama’s Resignation Read full story:",
+            "url": "https://x.com/i/web/status/2126766383094493522",
+            "source": "x",
+            "tag": "Albánia",
+            "seen_date": "2026-11-28T19:53:13.000Z",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
-              "Albánia": 1
+              "Albánia": 10
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
               {
                 "category": "security",
                 "hits": 1,
@@ -788,11 +885,6 @@
               },
               {
                 "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
               },
@@ -802,86 +894,8 @@
                 "weight": 8
               }
             ],
-            "geopolitical_score": 44,
+            "geopolitical_score": 46,
             "quality_score": 47,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 179 of anti-corruption protest in Tirana, Albania As shiu nuk i ndal protestuesit! Pas Kryeministrisë, qytetarët marshojnë në rrugët e Tiranës Machine translated: Not even the rain stops the protesters! After the Prime Minister's Office, citizens march in the streets of Tirana # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https",
-            "url": "https://eldritch.cafe/@ml/117678729843859586",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Wed, 25 Nov 2026 19:28:35 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 44,
-            "quality_score": 47,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "🇦🇱🚨 BREAKING: Chaos erupted in Tirana as anti-government protesters clashed with riot police, setting off flares and smoke bombs after weeks of unrest that left banks, courts, and ",
-            "text": "🇦🇱🚨 BREAKING: Chaos erupted in Tirana as anti-government protesters clashed with riot police, setting off flares and smoke bombs after weeks of unrest that left banks, courts, and government buildings burned—with students demanding PM Edi Rama resign 🔥 TorontoPost Albania",
-            "url": "https://x.com/i/web/status/2126687794865357028",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-11-28T14:40:56.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 9
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 3,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 44,
-            "quality_score": 45,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
