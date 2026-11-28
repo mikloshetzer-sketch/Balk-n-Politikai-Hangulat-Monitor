@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 19:56 UTC",
+  "updated_at": "2026-11-28 23:11 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 10
   },
   "countries": [
     {
@@ -21,30 +21,29 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 11,
-        "negative_hits": 5,
+        "mentions": 8,
+        "negative_hits": 4,
         "positive_hits": 0,
         "trusted_hits": 2,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 176,
-        "geopolitical_total": 147,
+        "quality_total": 145,
+        "geopolitical_total": 117,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 7,
-          "x": 4
+          "mastodon": 8,
+          "x": 0
         },
         "category_counts": {
-          "corruption_rule_of_law": 2,
+          "corruption_rule_of_law": 1,
+          "security": 1,
           "protest": 1,
-          "government_crisis": 6,
-          "foreign_influence": 1,
-          "ethnic_tension": 1
+          "government_crisis": 4,
+          "foreign_influence": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "serbia": 6,
-          "Szerbia": 4
+          "serbia": 7
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -143,6 +142,35 @@
           },
           {
             "title": "",
+            "text": "@ Rainmaker1973 Hashtagging this # micronation on disputed # land between # Croatia and # Serbia . Founded in #2019 by # DanielJackson , with its own # flag , # government , and # currency ... # Verdis Wikipedia: https:// en.wikipedia.org/wiki/Croatia% E2%80%93Serbia_border_dispute#Micronational_claims",
+            "url": "https://mastodon.social/@collective_truth/117696099557226006",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sat, 28 Nov 2026 21:05:56 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 15,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Agenzia Nova: Serbia: chi e' Radomir Saicic, il candidato della Lista studentesca alle elezioni presidenziali (4) 27 nov 14:53 - (Agenzia Nova) - In ambito economico, l'accademico sostiene la necessita' di orientare il sistema produttivo serbo verso un... (Seb) Serbia: Who is Radomir Sajić, the candidate of the Student List for the presidential elections? 27",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117688881321279552",
             "source": "mastodon",
@@ -169,41 +197,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "i know were fucking with multi ethnic states again but i fail to see how czechoslovakian and serbian and romania nationalism didnt contribute to the implosion",
-            "text": "i know were fucking with multi ethnic states again but i fail to see how czechoslovakian and serbian and romania nationalism didnt contribute to the implosion",
-            "url": "https://x.com/i/web/status/2126765976544805292",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-11-28T19:51:36.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "ethnic_tension",
-            "event_categories": [
-              {
-                "category": "ethnic_tension",
-                "hits": 1,
-                "weight": 10
-              }
-            ],
-            "geopolitical_score": 13,
-            "quality_score": 14,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -275,29 +268,27 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 17,
+        "score": 7,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
+        "mentions": 1,
+        "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 39,
-        "geopolitical_total": 33,
+        "quality_total": 27,
+        "geopolitical_total": 22,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "security": 1,
-          "protest": 1
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 1,
-          "Koszovó": 1
+          "kosovo": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -329,42 +320,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Albania: at Flag Day in Vlorë, Rama shake Kurti hand and say 'Albin, careful, you put your hands in the protest!' Kurti: 'By God, I got no hand in it!' This week Rama also blame Mo",
-            "text": "Albania: at Flag Day in Vlorë, Rama shake Kurti hand and say 'Albin, careful, you put your hands in the protest!' Kurti: 'By God, I got no hand in it!' This week Rama also blame Moscow and Tehran. Bro, list of suspects grow faster than list of evidence. Respek",
-            "url": "https://x.com/i/web/status/2126739184618557458",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-11-28T18:05:09.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 4,
-              "Albánia": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 11,
-            "quality_score": 12,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -372,17 +327,17 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 16,
+        "score": 17,
         "level": "low",
         "scale": "0-60 risk index",
         "mentions": 3,
-        "negative_hits": 2,
-        "positive_hits": 3,
+        "negative_hits": 1,
+        "positive_hits": 2,
         "trusted_hits": 2,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 53,
-        "geopolitical_total": 42,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 52,
+        "geopolitical_total": 41,
         "source_counts": {
           "reddit": 0,
           "mastodon": 2,
@@ -391,11 +346,11 @@
         "category_counts": {
           "economic_infrastructure": 1,
           "security": 1,
-          "eu_integration": 1
+          "government_crisis": 1
         },
         "tag_counts": {
           "montenegro": 2,
-          "Montenegró": 1
+          "Szerbia": 1
         },
         "main_topic": "economic_infrastructure",
         "top_posts": [
@@ -463,35 +418,36 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Montenegro approves compensation for Croatian citizens detained and abused in wartime camps on its territory, alongside aid for Montenegrin victims, as disputes with Zagreb complic",
-            "text": "Montenegro approves compensation for Croatian citizens detained and abused in wartime camps on its territory, alongside aid for Montenegrin victims, as disputes with Zagreb complicate its EU accession push",
-            "url": "https://x.com/i/web/status/2126647306657100108",
+            "title": "Montenegro ruling party proposes bill to make Serbian language official in the country and then in the EU too once member same as Montenegrin",
+            "text": "Montenegro ruling party proposes bill to make Serbian language official in the country and then in the EU too once member same as Montenegrin",
+            "url": "https://x.com/i/web/status/2126814349528285278",
             "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-11-28T12:00:03.000Z",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-28T23:03:49.000Z",
             "matched_countries": [
               "Montenegró"
             ],
             "country_confidence": {
-              "Montenegró": 4
+              "Montenegró": 4,
+              "Szerbia": 2
             },
-            "event_category": "eu_integration",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "eu_integration",
+                "category": "government_crisis",
                 "hits": 1,
-                "weight": 6
+                "weight": 9
               }
             ],
-            "geopolitical_score": 10,
-            "quality_score": 11,
+            "geopolitical_score": 9,
+            "quality_score": 10,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "engagement": 1,
+            "raw_engagement": 1,
             "metrics": {
               "likes": 0,
-              "reposts": 0,
+              "reposts": 1,
               "replies": 0,
               "quotes": 0
             },
@@ -503,32 +459,31 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 17,
+        "score": 11,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 33,
-        "raw_engagement_total": 33,
-        "quality_total": 46,
-        "geopolitical_total": 38,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 36,
+        "geopolitical_total": 29,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 2
+          "government_crisis": 1
         },
         "tag_counts": {
           "montenegro": 1,
-          "Montenegró": 1,
-          "Észak-Macedónia": 1
+          "Montenegró": 1
         },
-        "main_topic": "government_crisis",
+        "main_topic": "eu_integration",
         "top_posts": [
           {
             "title": "",
@@ -600,42 +555,6 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
-          },
-          {
-            "title": "In 🇲🇰 North Macedonia, Prime Minister Hristijan Mickoski stated that the 🇦🇱 Albanian flag has been raised and will be raised again on 28 November. The remarks come as Albanians acr",
-            "text": "In 🇲🇰 North Macedonia, Prime Minister Hristijan Mickoski stated that the 🇦🇱 Albanian flag has been raised and will be raised again on 28 November. The remarks come as Albanians across the country mark Flag Day, affirming their national identity. 🇦🇱",
-            "url": "https://x.com/i/web/status/2126713532322390257",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-11-28T16:23:13.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 9,
-              "Albánia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 33,
-            "raw_engagement": 33,
-            "metrics": {
-              "likes": 30,
-              "reposts": 1,
-              "replies": 1,
-              "quotes": 1
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -646,29 +565,29 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 26,
-        "negative_hits": 23,
-        "positive_hits": 2,
-        "trusted_hits": 1,
+        "mentions": 30,
+        "negative_hits": 28,
+        "positive_hits": 1,
+        "trusted_hits": 2,
         "engagement_total": 10,
         "raw_engagement_total": 10,
-        "quality_total": 898,
-        "geopolitical_total": 826,
+        "quality_total": 961,
+        "geopolitical_total": 881,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 22,
-          "x": 4
+          "mastodon": 23,
+          "x": 7
         },
         "category_counts": {
-          "protest": 11,
-          "security": 4,
+          "security": 8,
+          "protest": 13,
           "corruption_rule_of_law": 2,
-          "government_crisis": 9
+          "government_crisis": 7
         },
         "tag_counts": {
-          "balkans": 14,
-          "albania": 8,
-          "Albánia": 4
+          "balkans": 16,
+          "albania": 7,
+          "Albánia": 7
         },
         "main_topic": "protest",
         "top_posts": [
@@ -816,6 +735,55 @@
           },
           {
             "title": "",
+            "text": "Police and protesters clash in Albania as thousands demand Edi Rama’s resignation # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=AQ1_PxkijcY",
+            "url": "https://eldritch.cafe/@ml/117696366712220764",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sat, 28 Nov 2026 22:13:53 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 45,
+            "quality_score": 48,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Day 181 of anti-corruption protest in Tirana, Albania 181 ditë revoltë/ Qytetarët sërish në protestë, kërkojnë dorëheqjen e Ramës. Policia vendoset kordon Machine translated: 181 days of revolt/ Citizens protest once again, demanding Rama’s resignation. Police form a cordon. The daily protest will start at noon tomorrow, which is Albanian Independence Day. #",
             "url": "https://eldritch.cafe/@ml/117689933172226701",
             "source": "mastodon",
@@ -857,56 +825,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Albanian Police And Anti-Government Protesters Clash Violently In Tirana As Thousands Demand Prime Minister Edi Rama’s Resignation Read full story:",
-            "text": "Albanian Police And Anti-Government Protesters Clash Violently In Tirana As Thousands Demand Prime Minister Edi Rama’s Resignation Read full story:",
-            "url": "https://x.com/i/web/status/2126766383094493522",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-11-28T19:53:13.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 10
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 46,
-            "quality_score": 47,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
