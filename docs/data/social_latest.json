@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 14:50 UTC",
+  "updated_at": "2026-11-29 20:24 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 7
+    "collected": 13
   },
   "countries": [
     {
@@ -21,32 +21,85 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 9,
-        "negative_hits": 6,
-        "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 161,
-        "geopolitical_total": 134,
+        "mentions": 11,
+        "negative_hits": 7,
+        "positive_hits": 1,
+        "trusted_hits": 2,
+        "engagement_total": 11,
+        "raw_engagement_total": 11,
+        "quality_total": 223,
+        "geopolitical_total": 191,
         "source_counts": {
           "reddit": 0,
           "mastodon": 8,
-          "x": 1
+          "x": 3
         },
         "category_counts": {
           "foreign_influence": 2,
-          "security": 1,
-          "protest": 2,
-          "government_crisis": 3,
+          "security": 3,
+          "protest": 1,
+          "government_crisis": 4,
           "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "serbia": 8,
-          "Szerbia": 1
+          "Szerbia": 2,
+          "Koszovó": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
+          {
+            "title": "What if funding attacks on the gay community ws russian maligned activity in the Balkan States? In March 2023, a mob armed with metal bars and bottles attacked LGBTQ+ activists and",
+            "text": "What if funding attacks on the gay community ws russian maligned activity in the Balkan States? In March 2023, a mob armed with metal bars and bottles attacked LGBTQ+ activists and journalists in Banja Luka, Bosnia and Herzegovina, while local police stood by Serbian",
+            "url": "https://x.com/i/web/status/2127117167283916996",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-29T19:07:07.000Z",
+            "matched_countries": [
+              "Szerbia",
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Bosznia-Hercegovina": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 51,
+            "quality_score": 52,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "L'Huffington Post - News, inchieste e approfondimenti HuffPost: La Serbia dopo Vučić: gli studenti scelgono un conservatore per la presidenza della Repubblica Radomir Saičić, professore di chimica, devoto ortodosso e sostenitore delle proteste studentesche, mette d’accordo destra e sinistra. Favorito alle elezioni del 27 dicembre, è intransigente sul Kosovo,",
@@ -112,36 +165,34 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Protests 2026 The best scene of the year, Tirana, Albania. The Albanian government strong in power 🤔 Vucic didn't use force like Rama or Macron. Conclusion. If you are a weak leade",
-            "text": "Protests 2026 The best scene of the year, Tirana, Albania. The Albanian government strong in power 🤔 Vucic didn't use force like Rama or Macron. Conclusion. If you are a weak leader, you lose power 🔋 Putin is right ✅️",
-            "url": "https://x.com/i/web/status/2127034341104538064",
+            "title": "NATO bombing Belgrade every 10 years is the moderate option",
+            "text": "NATO bombing Belgrade every 10 years is the moderate option",
+            "url": "https://x.com/i/web/status/2127128230716940701",
             "source": "x",
             "tag": "Szerbia",
-            "seen_date": "2026-11-29T13:37:59.000Z",
+            "seen_date": "2026-11-29T19:51:04.000Z",
             "matched_countries": [
-              "Albánia",
               "Szerbia"
             ],
             "country_confidence": {
-              "Albánia": 9,
               "Szerbia": 4
             },
-            "event_category": "protest",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
+                "category": "security",
+                "hits": 1,
+                "weight": 9
               }
             ],
-            "geopolitical_score": 19,
-            "quality_score": 20,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "geopolitical_score": 13,
+            "quality_score": 17,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 3,
+            "raw_engagement": 3,
             "metrics": {
-              "likes": 0,
+              "likes": 3,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -176,35 +227,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Agenzia Nova: Serbia: chi e' Radomir Saicic, il candidato della Lista studentesca alle elezioni presidenziali (4) 27 nov 14:53 - (Agenzia Nova) - In ambito economico, l'accademico sostiene la necessita' di orientare il sistema produttivo serbo verso un... (Seb) Serbia: Who is Radomir Sajić, the candidate of the Student List for the presidential elections? 27",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117688881321279552",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Fri, 27 Nov 2026 14:30:15 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 15,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -212,30 +234,83 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 9,
-        "level": "low",
+        "score": 21,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 1,
-        "negative_hits": 1,
-        "positive_hits": 0,
+        "mentions": 2,
+        "negative_hits": 2,
+        "positive_hits": 1,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 23,
-        "geopolitical_total": 20,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 75,
+        "geopolitical_total": 71,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
-          "security": 1
+          "security": 2
         },
         "tag_counts": {
-          "bosnia": 1
+          "bosnia": 1,
+          "Szerbia": 1
         },
         "main_topic": "security",
         "top_posts": [
+          {
+            "title": "What if funding attacks on the gay community ws russian maligned activity in the Balkan States? In March 2023, a mob armed with metal bars and bottles attacked LGBTQ+ activists and",
+            "text": "What if funding attacks on the gay community ws russian maligned activity in the Balkan States? In March 2023, a mob armed with metal bars and bottles attacked LGBTQ+ activists and journalists in Banja Luka, Bosnia and Herzegovina, while local police stood by Serbian",
+            "url": "https://x.com/i/web/status/2127117167283916996",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-29T19:07:07.000Z",
+            "matched_countries": [
+              "Szerbia",
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Bosznia-Hercegovina": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 51,
+            "quality_score": 52,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "Agenzia Nova: Bosnia: un mese di custodia cautelare per Oric, ex comandante della difesa di Srebrenica 27 nov 08:25 - (Agenzia Nova) - Il tribunale distrettuale di Banja Luka ha disposto un mese di custodia cautelare per Naser Oric e altre quattro... (Seb) Bosnia: one month of pre-trial detention for Oric, former commander of Srebrenica’s defense. 27 Nov 08:",
@@ -276,29 +351,27 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 18,
+        "score": 7,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
+        "mentions": 1,
+        "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 41,
-        "geopolitical_total": 35,
+        "quality_total": 27,
+        "geopolitical_total": 22,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "security": 1,
-          "ethnic_tension": 1
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 1,
-          "Koszovó": 1
+          "kosovo": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -330,41 +403,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "🔥Ajio - Kurta & Kurti Sets By Avaasa & Fusion & more @ Under ₹599 👗 🛍️ Perfect for adding an ethnic touch to your wardrobe. 👉 Shop Now!",
-            "text": "🔥Ajio - Kurta & Kurti Sets By Avaasa & Fusion & more @ Under ₹599 👗 🛍️ Perfect for adding an ethnic touch to your wardrobe. 👉 Shop Now!",
-            "url": "https://x.com/i/web/status/2126974422443835793",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-11-29T09:39:54.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 4
-            },
-            "event_category": "ethnic_tension",
-            "event_categories": [
-              {
-                "category": "ethnic_tension",
-                "hits": 1,
-                "weight": 10
-              }
-            ],
-            "geopolitical_score": 13,
-            "quality_score": 14,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -466,27 +504,30 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 4,
+        "score": 17,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 1,
+        "mentions": 3,
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 19,
-        "geopolitical_total": 16,
+        "engagement_total": 7,
+        "raw_engagement_total": 7,
+        "quality_total": 46,
+        "geopolitical_total": 41,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 0
+          "x": 2
         },
         "category_counts": {
-          "eu_integration": 1
+          "eu_integration": 1,
+          "government_crisis": 1,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "montenegro": 1
+          "montenegro": 1,
+          "Észak-Macedónia": 2
         },
         "main_topic": "eu_integration",
         "top_posts": [
@@ -520,6 +561,82 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "North Macedonia has been an EU candidate since 2005, and on 26 November Mickoski again ruled out the constitutional change that Brussels wants. Skopje, sort out the Bulgarian quest",
+            "text": "North Macedonia has been an EU candidate since 2005, and on 26 November Mickoski again ruled out the constitutional change that Brussels wants. Skopje, sort out the Bulgarian question with Sofia. 21 years of waiting is too long. 🇲🇰 EU50 My offer is the Euro as currency",
+            "url": "https://x.com/i/web/status/2127132255130677504",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-11-29T20:07:04.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 13
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 15,
+            "quality_score": 16,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 2,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🇲🇰🇦🇱 ALBANIANS TAKE TO THE STREETS OF SKOPJE, MACEDONIA, TO CELEBRATE ALBANIAN FLAG DAY 28 November 2026 | Footage circulating on social media shows ethnic Albanians celebrating Al",
+            "text": "🇲🇰🇦🇱 ALBANIANS TAKE TO THE STREETS OF SKOPJE, MACEDONIA, TO CELEBRATE ALBANIAN FLAG DAY 28 November 2026 | Footage circulating on social media shows ethnic Albanians celebrating Albanian Flag Day in the Macedonian capital, Skopje. Participants drove through the city’s streets",
+            "url": "https://x.com/i/web/status/2127115381311410590",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-11-29T19:00:01.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Albánia": 2
+            },
+            "event_category": "ethnic_tension",
+            "event_categories": [
+              {
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 5,
+            "raw_engagement": 5,
+            "metrics": {
+              "likes": 3,
+              "reposts": 2,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -530,52 +647,53 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 30,
-        "negative_hits": 28,
-        "positive_hits": 4,
-        "trusted_hits": 0,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 932,
-        "geopolitical_total": 852,
+        "mentions": 29,
+        "negative_hits": 27,
+        "positive_hits": 1,
+        "trusted_hits": 3,
+        "engagement_total": 45,
+        "raw_engagement_total": 45,
+        "quality_total": 906,
+        "geopolitical_total": 827,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 25,
-          "x": 5
+          "mastodon": 21,
+          "x": 8
         },
         "category_counts": {
-          "corruption_rule_of_law": 4,
-          "government_crisis": 4,
-          "security": 8,
-          "protest": 14
+          "protest": 10,
+          "security": 9,
+          "government_crisis": 7,
+          "corruption_rule_of_law": 2,
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "balkans": 16,
-          "albania": 9,
-          "Szerbia": 1,
+          "albania": 5,
           "Koszovó": 1,
-          "Albánia": 3
+          "Észak-Macedónia": 1,
+          "Albánia": 6
         },
         "main_topic": "protest",
         "top_posts": [
           {
             "title": "",
-            "text": "🇦🇱 Clashes erupt in #Albania 's capital as protesters call for Prime Minister Edi #Rama to resign https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3 Police in Albania have clashed with protesters during a demonstration by thousands who are demanding Prime Minister Edi Rama's resignation.",
-            "url": "https://social.dromografos.report/notes/au4uqjzssziv04tg",
+            "text": "Today: La polizia spara a un deputato alla schiena con un proiettile di gomma durante le proteste in Albania: il video Il poliziotto si volta, spara e colpisce il deputato dell'opposizione alla schiena, facendolo cadere a terra. Si inasprisce lo scontro politico in Albania, dove domenica 29 novembre sono tornati in piazza i manifestanti che chiedono le dimis",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117700957027486667",
             "source": "mastodon",
             "tag": "albania",
-            "seen_date": "Sun, 29 Nov 2026 03:36:43 +0000",
+            "seen_date": "Sun, 29 Nov 2026 17:41:15 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
-              "Albánia": 5
+              "Albánia": 9
             },
             "event_category": "government_crisis",
             "event_categories": [
               {
                 "category": "government_crisis",
-                "hits": 2,
+                "hits": 3,
                 "weight": 9
               },
               {
@@ -587,9 +705,49 @@
                 "category": "protest",
                 "hits": 2,
                 "weight": 8
+              }
+            ],
+            "geopolitical_score": 59,
+            "quality_score": 64,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "About yesterday. The full article is a better-than-average summary in English: Albanians Mark Independence Day With Mass Anti-Government Protests \"Police used tear gas and water cannons to disperse demonstrators near the prime minister’s office, while some protesters responded by throwing stones and Molotov cocktails. Local media reported that a police vehic",
+            "url": "https://eldritch.cafe/@ml/117700705868441913",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sun, 29 Nov 2026 16:37:23 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 6,
+              "Koszovó": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
               },
               {
-                "category": "foreign_influence",
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
               }
@@ -604,16 +762,16 @@
           },
           {
             "title": "",
-            "text": "🟡 Civil Unrest | 6/10 🇦🇱 Protests in Tirana Against PM Edi Rama, Police Clashes Protests erupted in Tirana, Albania, demanding resignation of Prime Minister Edi Rama. Clashes reported between demonstrators and police forces. # OSINT # NewsGroup # Albania # CivilUnrest # Protests # PoliticalCrisis",
-            "url": "https://social.vir.group/@analytics/117696867853224005",
+            "text": "About yesterday: Day 182 | November 28 under tear gas: drones over protesters, 30 injured \"The protest began peacefully. But in the early hours of the day, the State Police had blocked the entrance in front of the Prime Minister's Office where they met the cordon of citizens, immediately escalating to the throwing of water and large quantities of gas.\" # Alb",
+            "url": "https://eldritch.cafe/@ml/117700682870040157",
             "source": "mastodon",
-            "tag": "albania",
-            "seen_date": "Sun, 29 Nov 2026 00:21:19 +0000",
+            "tag": "balkans",
+            "seen_date": "Sun, 29 Nov 2026 16:31:32 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
-              "Albánia": 9
+              "Albánia": 1
             },
             "event_category": "government_crisis",
             "event_categories": [
@@ -629,12 +787,61 @@
               },
               {
                 "category": "protest",
-                "hits": 3,
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 54,
-            "quality_score": 57,
+            "geopolitical_score": 46,
+            "quality_score": 49,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "The police have shot protestors with \"rubber\" bullets, blinding some, for weeks. But today they shot an opposition member of parliament...so suddenly it's different. The cop the cops say was responsible for shooting MP Kliti Hoti was suspended. Policia pezullon efektivin që goditi deputetin: Nuk kishte urdhër për të qëlluar me plumba gome Machine translated:",
+            "url": "https://eldritch.cafe/@ml/117700510655319053",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sun, 29 Nov 2026 15:47:44 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 46,
+            "quality_score": 49,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -684,94 +891,6 @@
             ],
             "geopolitical_score": 45,
             "quality_score": 48,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 181 of anti-corruption protest in Tirana, Albania 181 ditë revoltë/ Qytetarët sërish në protestë, kërkojnë dorëheqjen e Ramës. Policia vendoset kordon Machine translated: 181 days of revolt/ Citizens protest once again, demanding Rama’s resignation. Police form a cordon. The daily protest will start at noon tomorrow, which is Albanian Independence Day. #",
-            "url": "https://eldritch.cafe/@ml/117689933172226701",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Fri, 27 Nov 2026 18:57:45 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 6
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 45,
-            "quality_score": 48,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "One reason I think the cops attack the protestors before they've done anything is because this is a large protest and that many people calling for the PM to resign is very bad optics on Independence Day (and just generally). By using rubber bullets, tear gas, water cannons, etc. they can claim that the protest was \"violent\" because young men step out to reta",
-            "url": "https://eldritch.cafe/@ml/117694073638613429",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sat, 28 Nov 2026 12:30:43 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 44,
-            "quality_score": 47,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
