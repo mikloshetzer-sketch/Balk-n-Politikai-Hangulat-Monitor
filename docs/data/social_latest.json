@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 05:20 UTC",
+  "updated_at": "2026-11-30 07:54 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 9
+    "collected": 12
   },
   "countries": [
     {
@@ -25,25 +25,24 @@
         "negative_hits": 4,
         "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 9,
-        "raw_engagement_total": 9,
-        "quality_total": 175,
-        "geopolitical_total": 147,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 182,
+        "geopolitical_total": 156,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 8,
-          "x": 2
+          "mastodon": 7,
+          "x": 3
         },
         "category_counts": {
-          "foreign_influence": 3,
-          "security": 1,
+          "foreign_influence": 2,
+          "security": 2,
           "protest": 1,
-          "government_crisis": 4,
-          "ethnic_tension": 1
+          "government_crisis": 5
         },
         "tag_counts": {
-          "serbia": 8,
-          "Szerbia": 2
+          "serbia": 7,
+          "Szerbia": 3
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -153,6 +152,41 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "AI planners told us the Serbian border would take 10 to 25 minutes. Thursday: 35. Sunday afternoon: 46. Nobody asked for a Green Card, even though one planner said police frequentl",
+            "text": "AI planners told us the Serbian border would take 10 to 25 minutes. Thursday: 35. Sunday afternoon: 46. Nobody asked for a Green Card, even though one planner said police frequently do.",
+            "url": "https://x.com/i/web/status/2127307029534400556",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-30T07:41:33.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 18,
+            "quality_score": 19,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "@ Rainmaker1973 Hashtagging this # micronation on disputed # land between # Croatia and # Serbia . Founded in #2019 by # DanielJackson , with its own # flag , # government , and # currency ... # Verdis Wikipedia: https:// en.wikipedia.org/wiki/Croatia% E2%80%93Serbia_border_dispute#Micronational_claims",
             "url": "https://mastodon.social/@collective_truth/117696099557226006",
@@ -169,35 +203,6 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 15,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Agenzia Nova: Serbia: chi e' Radomir Saicic, il candidato della Lista studentesca alle elezioni presidenziali (4) 27 nov 14:53 - (Agenzia Nova) - In ambito economico, l'accademico sostiene la necessita' di orientare il sistema produttivo serbo verso un... (Seb) Serbia: Who is Radomir Sajić, the candidate of the Student List for the presidential elections? 27",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117688881321279552",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Fri, 27 Nov 2026 14:30:15 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               }
@@ -280,31 +285,32 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 13,
+        "score": 18,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 3,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 37,
-        "geopolitical_total": 31,
+        "quality_total": 49,
+        "geopolitical_total": 40,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 1,
+          "mastodon": 2,
           "x": 1
         },
         "category_counts": {
+          "foreign_influence": 1,
           "security": 1,
-          "government_crisis": 1
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "kosovo": 1,
+          "kosovo": 2,
           "Koszovó": 1
         },
-        "main_topic": "security",
+        "main_topic": "foreign_influence",
         "top_posts": [
           {
             "title": "",
@@ -336,28 +342,28 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "The daycare voucher program will continue this school year for children from families receiving social assistance, Kosovo Prime Minister Albin Kurti announced.",
-            "text": "The daycare voucher program will continue this school year for children from families receiving social assistance, Kosovo Prime Minister Albin Kurti announced.",
-            "url": "https://x.com/i/web/status/2127194246050402382",
+            "title": "Women’s Navy Blue Floral Printed Kurta Pant Set | Elegant Ethnic Wear Straight Kurti with Matching Printed Bottom | Stylish Casual &amp; Festive Wear",
+            "text": "Women’s Navy Blue Floral Printed Kurta Pant Set | Elegant Ethnic Wear Straight Kurti with Matching Printed Bottom | Stylish Casual &amp; Festive Wear",
+            "url": "https://x.com/i/web/status/2127278169434800534",
             "source": "x",
             "tag": "Koszovó",
-            "seen_date": "2026-11-30T00:13:24.000Z",
+            "seen_date": "2026-11-30T05:46:53.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 5
+              "Koszovó": 4
             },
-            "event_category": "government_crisis",
+            "event_category": "ethnic_tension",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "ethnic_tension",
                 "hits": 1,
-                "weight": 9
+                "weight": 10
               }
             ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
+            "geopolitical_score": 10,
+            "quality_score": 11,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -369,6 +375,35 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
+          },
+          {
+            "title": "",
+            "text": "📄 Last week, I had the privilege of delivering a lecture to journalism students in # Prishtina on foreign influence, strategic communication & democratic resilience. My thanks to Prof. Fetoshi for the invitation & to the students for the engaging discussion. # Kosovo 🇽🇰",
+            "url": "https://mastodon.social/@dker/117704101813379328",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Mon, 30 Nov 2026 07:01:01 +0000",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 8,
+            "quality_score": 11,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -477,8 +512,8 @@
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 0,
-        "engagement_total": 33,
-        "raw_engagement_total": 33,
+        "engagement_total": 39,
+        "raw_engagement_total": 39,
         "quality_total": 35,
         "geopolitical_total": 31,
         "source_counts": {
@@ -557,12 +592,12 @@
             "quality_score": 16,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 33,
-            "raw_engagement": 33,
+            "engagement": 39,
+            "raw_engagement": 39,
             "metrics": {
-              "likes": 17,
-              "reposts": 0,
-              "replies": 16,
+              "likes": 21,
+              "reposts": 1,
+              "replies": 17,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -576,31 +611,30 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 26,
-        "negative_hits": 25,
-        "positive_hits": 2,
+        "mentions": 28,
+        "negative_hits": 27,
+        "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 43,
-        "raw_engagement_total": 43,
-        "quality_total": 834,
-        "geopolitical_total": 764,
+        "engagement_total": 41,
+        "raw_engagement_total": 41,
+        "quality_total": 933,
+        "geopolitical_total": 861,
         "source_counts": {
           "reddit": 0,
           "mastodon": 21,
-          "x": 5
+          "x": 7
         },
         "category_counts": {
-          "protest": 9,
-          "security": 10,
+          "protest": 10,
+          "security": 11,
           "government_crisis": 6,
           "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkans": 17,
           "albania": 4,
-          "Szerbia": 2,
           "Montenegró": 1,
-          "Albánia": 2
+          "Albánia": 6
         },
         "main_topic": "security",
         "top_posts": [
