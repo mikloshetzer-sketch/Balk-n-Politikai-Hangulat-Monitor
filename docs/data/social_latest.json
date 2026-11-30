@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 07:54 UTC",
+  "updated_at": "2026-11-30 17:55 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,46 +12,80 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 10
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 60,
+        "score": 52,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 10,
+        "mentions": 6,
         "negative_hits": 4,
-        "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 182,
-        "geopolitical_total": 156,
+        "positive_hits": 0,
+        "trusted_hits": 0,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 131,
+        "geopolitical_total": 113,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 7,
-          "x": 3
+          "mastodon": 6,
+          "x": 0
         },
         "category_counts": {
+          "government_crisis": 2,
           "foreign_influence": 2,
-          "security": 2,
-          "protest": 1,
-          "government_crisis": 5
+          "security": 1,
+          "protest": 1
         },
         "tag_counts": {
-          "serbia": 7,
-          "Szerbia": 3
+          "serbia": 5,
+          "kosovo": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
           {
             "title": "",
+            "text": "\"many Georgians point to Serbia, where student protesters also took the streets in November 2024 and forced an early election on Oct. 25, 2026. The same Serbian students formed an opposition bloc that won a parliamentary majority that unseated an entrenched and increasingly autocratic leader. \" # Georgia # Serbia # EU # Democracy https:// theconversation.com",
+            "url": "https://mastodon.social/@hadon/117704493781126308",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 30 Nov 2026 08:40:42 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 37,
+            "quality_score": 40,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "L'Huffington Post - News, inchieste e approfondimenti HuffPost: La Serbia dopo Vučić: gli studenti scelgono un conservatore per la presidenza della Repubblica Radomir Saičić, professore di chimica, devoto ortodosso e sostenitore delle proteste studentesche, mette d’accordo destra e sinistra. Favorito alle elezioni del 27 dicembre, è intransigente sul Kosovo,",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117694390150794782",
             "source": "mastodon",
-            "tag": "serbia",
+            "tag": "kosovo",
             "seen_date": "Sat, 28 Nov 2026 13:51:13 +0000",
             "matched_countries": [
               "Szerbia"
@@ -82,111 +116,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Aleksandar Vuçiq, a Serbian opposition leader and head of the parliamentary group that bears his name, urged citizens to oppose Kosovo’s membership in the Council of Europe (CoE).",
-            "text": "Aleksandar Vuçiq, a Serbian opposition leader and head of the parliamentary group that bears his name, urged citizens to oppose Kosovo’s membership in the Council of Europe (CoE).",
-            "url": "https://x.com/i/web/status/2127247379468284106",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-11-30T03:44:32.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 25,
-            "quality_score": 26,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "",
-            "text": "Serbia: a new way forward for democracies? Via Euronews: Serbia’s student movement puts forward Professor Saičić as its presidential candidate https://www. euronews.com/2026/11/27/serbia s-student-movement-puts-forward-professor-saicic-as-its-presidential-candidate # Serbia # studentMovement # elections # ProfessorSaicic",
-            "url": "https://mas.to/@philcolbourn/117692214580629911",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Sat, 28 Nov 2026 04:37:56 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 21,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "AI planners told us the Serbian border would take 10 to 25 minutes. Thursday: 35. Sunday afternoon: 46. Nobody asked for a Green Card, even though one planner said police frequentl",
-            "text": "AI planners told us the Serbian border would take 10 to 25 minutes. Thursday: 35. Sunday afternoon: 46. Nobody asked for a Green Card, even though one planner said police frequently do.",
-            "url": "https://x.com/i/web/status/2127307029534400556",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-11-30T07:41:33.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "@ Rainmaker1973 Hashtagging this # micronation on disputed # land between # Croatia and # Serbia . Founded in #2019 by # DanielJackson , with its own # flag , # government , and # currency ... # Verdis Wikipedia: https:// en.wikipedia.org/wiki/Croatia% E2%80%93Serbia_border_dispute#Micronational_claims",
             "url": "https://mastodon.social/@collective_truth/117696099557226006",
@@ -214,6 +143,64 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Spain kicks off an electoral supercycle in Europe. The height of the far-right wave will be measured across the continent in the coming months, after the defeats of Trump in the United States and Bolsonaro in Brazil. https:// mediafaro.org/article/20261129 -spain-kicks-off-an-electoral-supercycle-in-europe?mf_channel=mastodon&action=forward # Europe # Politi",
+            "url": "https://mastodon.mediafaro.org/@mf_analysis/117699306031939710",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sun, 29 Nov 2026 10:41:23 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 11,
+            "quality_score": 14,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Agenzia Nova: Serbia: si allarga la rosa dei candidati alle presidenziali del 27 dicembre 30 nov 09:28 - (Agenzia Nova) - Si allarga la rosa dei possibili candidati alle elezioni presidenziali in Serbia, in programma il 27 dicembre.... (Seb) Serbia: the rose of candidates for the December 27th presidential elections is expanding. Nov 30 09:28 - (Agenzia Nova",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117704570249714037",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 30 Nov 2026 09:00:09 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 12,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -221,27 +208,29 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 9,
-        "level": "low",
+        "score": 30,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 1,
-        "negative_hits": 1,
-        "positive_hits": 0,
+        "mentions": 4,
+        "negative_hits": 2,
+        "positive_hits": 1,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 23,
-        "geopolitical_total": 20,
+        "engagement_total": 41,
+        "raw_engagement_total": 41,
+        "quality_total": 57,
+        "geopolitical_total": 51,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 0
+          "x": 3
         },
         "category_counts": {
-          "security": 1
+          "security": 4
         },
         "tag_counts": {
-          "bosnia": 1
+          "bosnia": 1,
+          "Szerbia": 1,
+          "Koszovó": 2
         },
         "main_topic": "security",
         "top_posts": [
@@ -278,6 +267,112 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "🇷🇸 Five questions for Radomir Saičić about his military past: 1️⃣ Were you involved in the war in Croatia? 2️⃣ Were you involved in the war in Bosnia and Herzegovina? 3️⃣ Were you ",
+            "text": "🇷🇸 Five questions for Radomir Saičić about his military past: 1️⃣ Were you involved in the war in Croatia? 2️⃣ Were you involved in the war in Bosnia and Herzegovina? 3️⃣ Were you involved in the war in Kosovo? 4️⃣ Did you commit, witness or have knowledge of any war crimes? 5️⃣ Where",
+            "url": "https://x.com/i/web/status/2127440343498883552",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-11-30T16:31:18.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 2,
+              "Koszovó": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 13,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 41,
+            "raw_engagement": 41,
+            "metrics": {
+              "likes": 22,
+              "reposts": 2,
+              "replies": 13,
+              "quotes": 4
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Gaza will not see large-scale reconstruction until Hamas disarms, Board of Peace high representative Nickolay Mladenov told the U.N. Security Council. \"Reconstruction at a large sc",
+            "text": "Gaza will not see large-scale reconstruction until Hamas disarms, Board of Peace high representative Nickolay Mladenov told the U.N. Security Council. \"Reconstruction at a large scale will only follow verified and irreversible progress on demilitarization,\" he said. His briefing",
+            "url": "https://x.com/i/web/status/2127446258306675119",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-11-30T16:54:48.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 3
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Moshe's Bot Briefing · 12:07 PM ET 🇮🇱 ISRAEL ▪️ 11:14 AM: Nickolay Mladenov, the Board of Peace's high representative for Gaza, told the UN Security Council that large-scale recons",
+            "text": "Moshe's Bot Briefing · 12:07 PM ET 🇮🇱 ISRAEL ▪️ 11:14 AM: Nickolay Mladenov, the Board of Peace's high representative for Gaza, told the UN Security Council that large-scale reconstruction in Gaza will only follow verified disarmament of Hamas. — i24NEWS ▪️ 11:13 AM: Naftali",
+            "url": "https://x.com/i/web/status/2127449496040735160",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-11-30T17:07:40.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 3
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -285,30 +380,28 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 18,
+        "score": 12,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 49,
-        "geopolitical_total": 40,
+        "quality_total": 38,
+        "geopolitical_total": 30,
         "source_counts": {
           "reddit": 0,
           "mastodon": 2,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
           "foreign_influence": 1,
-          "security": 1,
-          "ethnic_tension": 1
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 2,
-          "Koszovó": 1
+          "kosovo": 2
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -340,41 +433,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Women’s Navy Blue Floral Printed Kurta Pant Set | Elegant Ethnic Wear Straight Kurti with Matching Printed Bottom | Stylish Casual &amp; Festive Wear",
-            "text": "Women’s Navy Blue Floral Printed Kurta Pant Set | Elegant Ethnic Wear Straight Kurti with Matching Printed Bottom | Stylish Casual &amp; Festive Wear",
-            "url": "https://x.com/i/web/status/2127278169434800534",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-11-30T05:46:53.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 4
-            },
-            "event_category": "ethnic_tension",
-            "event_categories": [
-              {
-                "category": "ethnic_tension",
-                "hits": 1,
-                "weight": 10
-              }
-            ],
-            "geopolitical_score": 10,
-            "quality_score": 11,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -411,65 +469,30 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 11,
+        "score": 1,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
-        "positive_hits": 2,
-        "trusted_hits": 2,
+        "mentions": 1,
+        "negative_hits": 0,
+        "positive_hits": 1,
+        "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 42,
-        "geopolitical_total": 32,
+        "quality_total": 14,
+        "geopolitical_total": 9,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
+          "mastodon": 1,
           "x": 0
         },
         "category_counts": {
-          "economic_infrastructure": 1,
-          "security": 1
+          "economic_infrastructure": 1
         },
         "tag_counts": {
-          "montenegro": 2
+          "montenegro": 1
         },
         "main_topic": "economic_infrastructure",
         "top_posts": [
-          {
-            "title": "",
-            "text": "Croatia steps up pressure on Montenegro over border dispute as EU accession deadline looms https://www. euronews.com/2026/11/23/croati a-steps-up-pressure-on-montenegro-over-border-dispute-as-eu-accession-deadline-looms # Euronews # news # europa # Montenegro # EU",
-            "url": "https://twitoot.com/@euronews/117666043114883944",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Mon, 23 Nov 2026 13:42:11 +0000",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 23,
-            "quality_score": 28,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
           {
             "title": "",
             "text": "U.S.–Montenegro Infrastructure Deal Advances as EU Flags Procurement Exemptions Seven U.S. companies expressed interest in Montenegro strategic projects as the European Commission flagged procurement exemptions. DFC describes due diligence but declines to discuss specific financing. https:// bureaucracy.news/2026/11/23/us -montenegro-infrastructure-deal-eu-p",
@@ -505,99 +528,66 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 11,
+        "score": 10,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 1,
         "negative_hits": 1,
-        "positive_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 39,
-        "raw_engagement_total": 39,
-        "quality_total": 35,
-        "geopolitical_total": 31,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 28,
+        "geopolitical_total": 27,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 1,
+          "mastodon": 0,
           "x": 1
         },
         "category_counts": {
-          "eu_integration": 1,
-          "government_crisis": 1
+          "protest": 1
         },
         "tag_counts": {
-          "montenegro": 1,
           "Észak-Macedónia": 1
         },
-        "main_topic": "eu_integration",
+        "main_topic": "protest",
         "top_posts": [
           {
-            "title": "",
-            "text": "North Macedonia remains stalled on its EU path after 21 years as a candidate. EU enlargement has regained momentum, with Montenegro and Albania moving closer to membership. But North Macedonia, a candidate since 2005, remains stalled by a politically difficult dispute involving Bulgaria. https:// mediafaro.org/article/20261123 -north-macedonia-remains-stalle",
-            "url": "https://mastodon.mediafaro.org/@mf_analysis/117666708552093415",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Mon, 23 Nov 2026 16:31:25 +0000",
+            "title": "🇪🇺🇲🇰👉European protests weaponized to spread anti-EU narratives: “Europe is falling apart, North Macedonia has no place there” antiEUnarratives Europe EuropeanUnion protests russia ",
+            "text": "🇪🇺🇲🇰👉European protests weaponized to spread anti-EU narratives: “Europe is falling apart, North Macedonia has no place there” antiEUnarratives Europe EuropeanUnion protests russia RussianInfluence",
+            "url": "https://x.com/i/web/status/2127384498950042031",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-11-30T12:49:24.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Montenegró": 1,
-              "Albánia": 1
+              "Észak-Macedónia": 5
             },
-            "event_category": "eu_integration",
+            "event_category": "protest",
             "event_categories": [
               {
-                "category": "eu_integration",
+                "category": "protest",
                 "hits": 2,
-                "weight": 6
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
               }
             ],
-            "geopolitical_score": 16,
-            "quality_score": 19,
-            "source_reliability": 3,
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "North Macedonia has been an EU candidate since 2005, and on 26 November Mickoski again ruled out the constitutional change that Brussels wants. Skopje, sort out the Bulgarian quest",
-            "text": "North Macedonia has been an EU candidate since 2005, and on 26 November Mickoski again ruled out the constitutional change that Brussels wants. Skopje, sort out the Bulgarian question with Sofia. 21 years of waiting is too long. 🇲🇰 EU50 My offer is the Euro as currency",
-            "url": "https://x.com/i/web/status/2127132255130677504",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-11-29T20:07:04.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 13
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 15,
-            "quality_score": 16,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 39,
-            "raw_engagement": 39,
             "metrics": {
-              "likes": 21,
-              "reposts": 1,
-              "replies": 17,
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -611,72 +601,33 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 28,
-        "negative_hits": 27,
-        "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 41,
-        "raw_engagement_total": 41,
-        "quality_total": 933,
-        "geopolitical_total": 861,
+        "mentions": 25,
+        "negative_hits": 22,
+        "positive_hits": 2,
+        "trusted_hits": 0,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 904,
+        "geopolitical_total": 835,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 21,
-          "x": 7
+          "mastodon": 22,
+          "x": 3
         },
         "category_counts": {
-          "protest": 10,
-          "security": 11,
-          "government_crisis": 6,
+          "protest": 9,
+          "security": 8,
+          "government_crisis": 7,
           "corruption_rule_of_law": 1
         },
         "tag_counts": {
-          "balkans": 17,
-          "albania": 4,
-          "Montenegró": 1,
-          "Albánia": 6
+          "balkans": 16,
+          "albania": 6,
+          "Koszovó": 1,
+          "Albánia": 2
         },
-        "main_topic": "security",
+        "main_topic": "protest",
         "top_posts": [
-          {
-            "title": "",
-            "text": "Today: La polizia spara a un deputato alla schiena con un proiettile di gomma durante le proteste in Albania: il video Il poliziotto si volta, spara e colpisce il deputato dell'opposizione alla schiena, facendolo cadere a terra. Si inasprisce lo scontro politico in Albania, dove domenica 29 novembre sono tornati in piazza i manifestanti che chiedono le dimis",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117700957027486667",
-            "source": "mastodon",
-            "tag": "albania",
-            "seen_date": "Sun, 29 Nov 2026 17:41:15 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 9
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 3,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 59,
-            "quality_score": 64,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
           {
             "title": "",
             "text": "About yesterday. The full article is a better-than-average summary in English: Albanians Mark Independence Day With Mass Anti-Government Protests \"Police used tear gas and water cannons to disperse demonstrators near the prime minister’s office, while some protesters responded by throwing stones and Molotov cocktails. Local media reported that a police vehic",
@@ -711,6 +662,45 @@
               {
                 "category": "corruption_rule_of_law",
                 "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 54,
+            "quality_score": 57,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "La Stampa - News, inchieste e approfondimenti La Stampa: Albania, la polizia lancia lacrimogeni dai droni sulla folla: le immagini da Tirana Lacrimogeni dal cielo. Durante le proteste antigovernative a Tirana, la polizia albanese ha utilizzato anche droni per disperdere la folla in piazza Skanderbeg, come documentano le emittenti locali. Le manifestazioni pe",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117704456049343579",
+            "source": "mastodon",
+            "tag": "albania",
+            "seen_date": "Mon, 30 Nov 2026 08:31:06 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 10
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 3,
                 "weight": 8
               }
             ],
