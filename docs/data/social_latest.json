@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 02:04 UTC",
+  "updated_at": "2026-12-02 09:51 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,37 +12,39 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 7
+    "collected": 11
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 36,
-        "level": "medium",
+        "score": 60,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 4,
-        "negative_hits": 2,
-        "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 106,
-        "geopolitical_total": 93,
+        "mentions": 7,
+        "negative_hits": 6,
+        "positive_hits": 1,
+        "trusted_hits": 0,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 156,
+        "geopolitical_total": 143,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 1
+          "x": 4
         },
         "category_counts": {
           "government_crisis": 2,
-          "protest": 1,
-          "security": 1
+          "protest": 2,
+          "economic_infrastructure": 1,
+          "foreign_influence": 1,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "serbia": 2,
           "kosovo": 1,
-          "Szerbia": 1
+          "Szerbia": 4
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -82,6 +84,46 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "100+ reports in 24 hours: Serbians 🇷🇸 flood the Kreni-Promeni movement with claims that SNS loyalists are being rushed into permanent state jobs after the election, while workers s",
+            "text": "100+ reports in 24 hours: Serbians 🇷🇸 flood the Kreni-Promeni movement with claims that SNS loyalists are being rushed into permanent state jobs after the election, while workers say they were fired for backing student protests. Serbia 🇷🇸 Yugoslavia SNS Corruption",
+            "url": "https://x.com/i/web/status/2128061240115437840",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-02T09:38:31.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Na 2 jaar protesteren won de Studentenlijst eind oktober de verkiezingen van de toenmalige president Aleksandar Vucic. Die zege maakte een einde aan Vucic’ twaalf jaar durende autocratische bestuur En daarmee is het land een democratisch experiment begonnen: de studentenbeweging wil een geheel nieuwe politieke cultuur en laat zich daarom vertegenwoordigen do",
             "url": "https://mastodon.online/@sjar/117710782535485006",
@@ -116,46 +158,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Rutte: NATO still doesn't know what to expect from the new Serbian authorities ▫️NATO Secretary General Mark Rutte stated today in Brussels, ahead of the NATO foreign ministers' su",
-            "text": "Rutte: NATO still doesn't know what to expect from the new Serbian authorities ▫️NATO Secretary General Mark Rutte stated today in Brussels, ahead of the NATO foreign ministers' summit, that the Alliance still doesn't know what to expect from the new Serbian authorities, but",
-            "url": "https://x.com/i/web/status/2127941326461145391",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-02T01:42:02.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 19,
-            "quality_score": 23,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Agenzia Nova: Serbia: Vucic, non ostacoleremo nuovo governo, ci batteremo per successo del Paese 01 dic 08:06 - (Agenzia Nova) - L'ex presidente serbo Aleksandar Vucic, capogruppo parlamentare della lista \"La Serbia vince\", ha affermato... (Seb) Serbia: Vucic, we will not obstruct the new government, we will work to ensure the success of the country. 1 Dec 0",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117709917998309565",
@@ -183,6 +185,41 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Serbian activist Mario ZNA: The EU states that “Russia’s economy is collapsing, and people are losing their jobs due to sanctions.” At the same time, unemployment in the EU in 2026",
+            "text": "Serbian activist Mario ZNA: The EU states that “Russia’s economy is collapsing, and people are losing their jobs due to sanctions.” At the same time, unemployment in the EU in 2026 is 6.2%. Unemployment in Russia in 2026 is 2.2%.",
+            "url": "https://x.com/i/web/status/2128057752404521260",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-02T09:24:40.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 19,
+            "quality_score": 20,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -190,28 +227,30 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 16,
-        "level": "low",
+        "score": 25,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
+        "mentions": 3,
+        "negative_hits": 2,
         "positive_hits": 0,
         "trusted_hits": 0,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 41,
-        "geopolitical_total": 37,
+        "quality_total": 53,
+        "geopolitical_total": 48,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 2
         },
         "category_counts": {
           "security": 1,
+          "corruption_rule_of_law": 1,
           "government_crisis": 1
         },
         "tag_counts": {
           "bosnia": 1,
+          "Szerbia": 1,
           "Észak-Macedónia": 1
         },
         "main_topic": "security",
@@ -293,6 +332,43 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
+          },
+          {
+            "title": "Former Serbian Handball Player Vladimir Mandić and Meember of SNS Flees to Bosnia and Herzegovina, Wanted by Authorities Serbia BosniaAndHerzegovina VladimirMandic SNS Corruption I",
+            "text": "Former Serbian Handball Player Vladimir Mandić and Meember of SNS Flees to Bosnia and Herzegovina, Wanted by Authorities Serbia BosniaAndHerzegovina VladimirMandic SNS Corruption IPAProject WesternBalkans",
+            "url": "https://x.com/i/web/status/2128041851441623178",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-02T08:21:29.000Z",
+            "matched_countries": [
+              "Szerbia",
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Bosznia-Hercegovina": 2
+            },
+            "event_category": "corruption_rule_of_law",
+            "event_categories": [
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 11,
+            "quality_score": 12,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -300,30 +376,31 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 12,
-        "level": "low",
+        "score": 20,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 0,
-        "positive_hits": 0,
+        "mentions": 3,
+        "negative_hits": 1,
+        "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 38,
-        "geopolitical_total": 30,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 52,
+        "geopolitical_total": 43,
         "source_counts": {
           "reddit": 0,
           "mastodon": 2,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 1,
-          "security": 1
+          "security": 2
         },
         "tag_counts": {
-          "kosovo": 2
+          "kosovo": 2,
+          "Koszovó": 1
         },
-        "main_topic": "foreign_influence",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
@@ -353,6 +430,41 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Looking forward to our regional roundtable “Taiwan and the Western Balkans: Practical Cooperation on Security, Democratic Resilience and Innovation,” taking place on 8 December in ",
+            "text": "Looking forward to our regional roundtable “Taiwan and the Western Balkans: Practical Cooperation on Security, Democratic Resilience and Innovation,” taking place on 8 December in Prishtina, Kosovo. We are bringing together colleagues from across the Western Balkans and",
+            "url": "https://x.com/i/web/status/2128056341897900522",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-02T09:19:03.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 14,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 1,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -483,28 +595,28 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 12,
+        "score": 6,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 0,
         "positive_hits": 1,
         "trusted_hits": 0,
         "engagement_total": 1,
         "raw_engagement_total": 1,
-        "quality_total": 38,
-        "geopolitical_total": 35,
+        "quality_total": 28,
+        "geopolitical_total": 26,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 3
+          "x": 2
         },
         "category_counts": {
-          "government_crisis": 2,
+          "government_crisis": 1,
           "economic_infrastructure": 1
         },
         "tag_counts": {
-          "Észak-Macedónia": 3
+          "Észak-Macedónia": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -588,43 +700,6 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
-          },
-          {
-            "title": "Albanian Prime Minister Edi Rama has responded to recent comments by North Macedonia’s Prime Minister Hristijan Mickoski regarding the use of languages at the country’s universitie",
-            "text": "Albanian Prime Minister Edi Rama has responded to recent comments by North Macedonia’s Prime Minister Hristijan Mickoski regarding the use of languages at the country’s universities.",
-            "url": "https://x.com/i/web/status/2127753399273709917",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-01T13:15:16.000Z",
-            "matched_countries": [
-              "Észak-Macedónia",
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 9,
-              "Albánia": 6
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -635,31 +710,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 25,
-        "negative_hits": 19,
+        "mentions": 26,
+        "negative_hits": 20,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 26,
-        "raw_engagement_total": 26,
-        "quality_total": 739,
-        "geopolitical_total": 672,
+        "engagement_total": 96,
+        "raw_engagement_total": 96,
+        "quality_total": 742,
+        "geopolitical_total": 674,
         "source_counts": {
           "reddit": 0,
           "mastodon": 21,
-          "x": 4
+          "x": 5
         },
         "category_counts": {
-          "security": 6,
+          "security": 9,
           "protest": 10,
-          "government_crisis": 6,
+          "government_crisis": 4,
           "corruption_rule_of_law": 1,
           "migration": 2
         },
         "tag_counts": {
           "balkans": 14,
           "albania": 7,
-          "Észak-Macedónia": 2,
-          "Albánia": 2
+          "Észak-Macedónia": 1,
+          "Albánia": 4
         },
         "main_topic": "protest",
         "top_posts": [
