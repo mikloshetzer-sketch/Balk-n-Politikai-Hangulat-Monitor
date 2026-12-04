@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 14:14 UTC",
+  "updated_at": "2026-12-04 07:47 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,75 +12,78 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 16
+    "collected": 11
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 58,
+        "score": 52,
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 7,
-        "negative_hits": 4,
-        "positive_hits": 0,
+        "negative_hits": 3,
+        "positive_hits": 2,
         "trusted_hits": 3,
-        "engagement_total": 17,
-        "raw_engagement_total": 17,
-        "quality_total": 151,
-        "geopolitical_total": 130,
+        "engagement_total": 16,
+        "raw_engagement_total": 16,
+        "quality_total": 143,
+        "geopolitical_total": 124,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 4,
-          "x": 3
+          "mastodon": 3,
+          "x": 4
         },
         "category_counts": {
-          "corruption_rule_of_law": 3,
-          "foreign_influence": 2,
-          "protest": 1,
-          "government_crisis": 1
+          "corruption_rule_of_law": 2,
+          "foreign_influence": 1,
+          "government_crisis": 4
         },
         "tag_counts": {
           "serbia": 3,
-          "kosovo": 1,
-          "Szerbia": 3
+          "Szerbia": 4
         },
-        "main_topic": "corruption_rule_of_law",
+        "main_topic": "government_crisis",
         "top_posts": [
           {
-            "title": "",
-            "text": "L'Huffington Post - News, inchieste e approfondimenti HuffPost: La Serbia dopo Vučić: gli studenti scelgono un conservatore per la presidenza della Repubblica Radomir Saičić, professore di chimica, devoto ortodosso e sostenitore delle proteste studentesche, mette d’accordo destra e sinistra. Favorito alle elezioni del 27 dicembre, è intransigente sul Kosovo,",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117694390150794782",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Sat, 28 Nov 2026 13:51:13 +0000",
+            "title": "BREAKING: The Serbian Progressive Party, Serbia's former right-wing ruling party, has voted unanimously to boycott the presidential election scheduled for December 27. — AP",
+            "text": "BREAKING: The Serbian Progressive Party, Serbia's former right-wing ruling party, has voted unanimously to boycott the presidential election scheduled for December 27. — AP",
+            "url": "https://x.com/i/web/status/2128747734215872557",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-04T07:06:24.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 9,
-              "Koszovó": 1
+              "Szerbia": 2
             },
-            "event_category": "protest",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "protest",
+                "category": "government_crisis",
                 "hits": 2,
-                "weight": 8
+                "weight": 9
               },
               {
-                "category": "foreign_influence",
-                "hits": 2,
+                "category": "protest",
+                "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
+            "geopolitical_score": 30,
+            "quality_score": 31,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -151,28 +154,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🚨 Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-            "text": "🚨 Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-            "url": "https://x.com/i/web/status/2128483596692250771",
+            "title": "🔴 Serbia's SNS votes to boycott presidential election, clearing way for Student List The Serbian Progressive Party (SNS) of former President Aleksandar Vučić voted unanimously on T",
+            "text": "🔴 Serbia's SNS votes to boycott presidential election, clearing way for Student List The Serbian Progressive Party (SNS) of former President Aleksandar Vučić voted unanimously on Thursday to boycott the 27 December presidential election, effectively clearing the path for the",
+            "url": "https://x.com/i/web/status/2128720197053768046",
             "source": "x",
             "tag": "Szerbia",
-            "seen_date": "2026-12-03T13:36:49.000Z",
+            "seen_date": "2026-12-04T05:16:59.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 2
+              "Szerbia": 6
             },
-            "event_category": "foreign_influence",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "foreign_influence",
-                "hits": 2,
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 19,
-            "quality_score": 20,
+            "geopolitical_score": 21,
+            "quality_score": 22,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -222,21 +230,21 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 20,
-        "level": "medium",
+        "score": 15,
+        "level": "low",
         "scale": "0-60 risk index",
         "mentions": 2,
-        "negative_hits": 2,
+        "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 43,
-        "geopolitical_total": 35,
+        "quality_total": 30,
+        "geopolitical_total": 24,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
-          "x": 0
+          "mastodon": 1,
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 1,
@@ -244,44 +252,10 @@
         },
         "tag_counts": {
           "serbia": 1,
-          "bosnia": 1
+          "Észak-Macedónia": 1
         },
         "main_topic": "foreign_influence",
         "top_posts": [
-          {
-            "title": "",
-            "text": "Agenzia Nova: Bosnia: un mese di custodia cautelare per Oric, ex comandante della difesa di Srebrenica 27 nov 08:25 - (Agenzia Nova) - Il tribunale distrettuale di Banja Luka ha disposto un mese di custodia cautelare per Naser Oric e altre quattro... (Seb) Bosnia: one month of pre-trial detention for Oric, former commander of Srebrenica’s defense. 27 Nov 08:",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117687229822145286",
-            "source": "mastodon",
-            "tag": "bosnia",
-            "seen_date": "Fri, 27 Nov 2026 07:30:15 +0000",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 20,
-            "quality_score": 23,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
           {
             "title": "",
             "text": "They endured Bosnia’s worst atrocities. Three decades on, justice has yet to come By Harriet Barberin Tuzla A focus on reconstruction rather than reparation after a brutal war has left thousands of survivors of rape and abuse suffering while perpetrators remain free https://www. theguardian.com/global-develop ment/2026/dec/03/bosnia-survivors-war-crimes-just",
@@ -312,6 +286,43 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Have you ever put Ohrid on a map on purpose? A lake. A town that still walks at dusk. A border that takes twenty minutes. North Macedonia isn't a footnote.",
+            "text": "Have you ever put Ohrid on a map on purpose? A lake. A town that still walks at dusk. A border that takes twenty minutes. North Macedonia isn't a footnote.",
+            "url": "https://x.com/i/web/status/2128746394957520898",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-04T07:01:05.000Z",
+            "matched_countries": [
+              "Észak-Macedónia",
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Bosznia-Hercegovina": 3
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -319,60 +330,102 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 15,
-        "level": "low",
+        "score": 29,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 3,
-        "negative_hits": 0,
+        "mentions": 4,
+        "negative_hits": 2,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 47,
-        "geopolitical_total": 36,
+        "quality_total": 69,
+        "geopolitical_total": 57,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
+          "protest": 1,
           "migration": 1,
           "foreign_influence": 1,
           "security": 1
         },
         "tag_counts": {
-          "kosovo": 3
+          "kosovo": 3,
+          "Koszovó": 1
         },
-        "main_topic": "migration",
+        "main_topic": "protest",
         "top_posts": [
           {
             "title": "",
-            "text": "Hrvatski sabor raspravlja o slanju vojnika u Poljsku, Litvu i Mađarsku Objavljeno: 20:06, 26. studenoga 2026. https:// novine.eu/vijesti/hrvatska/hrv atski-sabor-raspravlja-o-slanju-vojnika-u-poljsku-litvu-i-madarsku # vijesti # hrvatska # hrvatskavojska # hrvatskisabor # kfor # kosovo # nato # poljska",
-            "url": "https://mastodon.social/@novine/117684443574813880",
+            "text": "UN Protests After Kosovo Designates Two Employees ‘Personae Non Grata’ https:// balkaninsight.com/2026/12/03/u n-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
+            "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
             "source": "mastodon",
             "tag": "kosovo",
-            "seen_date": "Thu, 26 Nov 2026 19:41:40 +0000",
+            "seen_date": "Thu, 03 Dec 2026 17:00:30 +0000",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
               "Koszovó": 1
             },
-            "event_category": "security",
+            "event_category": "protest",
             "event_categories": [
               {
-                "category": "security",
+                "category": "protest",
                 "hits": 2,
-                "weight": 9
+                "weight": 8
               }
             ],
-            "geopolitical_score": 22,
-            "quality_score": 27,
+            "geopolitical_score": 23,
+            "quality_score": 28,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Speaker of the Assembly Albulena Haxhiu welcomed the decision by the Basic Court in Pristina to sentence Grujica Veljoviq to 15 years in prison. He was convicted of raping a girl a",
+            "text": "Speaker of the Assembly Albulena Haxhiu welcomed the decision by the Basic Court in Pristina to sentence Grujica Veljoviq to 15 years in prison. He was convicted of raping a girl at the Istog police station during the war in Kosovo.",
+            "url": "https://x.com/i/web/status/2128687614223859964",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-04T03:07:30.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 20,
+            "quality_score": 21,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -438,82 +491,31 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 43,
-        "level": "high",
+        "score": 29,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
-        "negative_hits": 2,
-        "positive_hits": 2,
+        "mentions": 4,
+        "negative_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 2,
-        "engagement_total": 15,
-        "raw_engagement_total": 15,
-        "quality_total": 120,
-        "geopolitical_total": 102,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 72,
+        "geopolitical_total": 56,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 2
+          "x": 0
         },
         "category_counts": {
           "government_crisis": 2,
-          "security": 4
+          "security": 2
         },
         "tag_counts": {
-          "montenegro": 4,
-          "Montenegró": 2
+          "montenegro": 4
         },
-        "main_topic": "security",
+        "main_topic": "government_crisis",
         "top_posts": [
-          {
-            "title": "Montenegro's President Jakov Milatović has ruled out joining EU without voting rights and said Podgorica would seek international arbitration or refer its border dispute with Croat",
-            "text": "Montenegro's President Jakov Milatović has ruled out joining EU without voting rights and said Podgorica would seek international arbitration or refer its border dispute with Croatia to an international court if bilateral negotiations fail. EU_accession",
-            "url": "https://x.com/i/web/status/2128392569784508912",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-03T07:35:06.000Z",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 37,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "Agenzia Nova: Speciale difesa: Montenegro, presentata legge bilancio 2027, previsti 876 milioni di euro per salari e contributi 01 dic 13:45 - (Agenzia Nova) - Il progetto di legge di bilancio del Montenegro per il 2027, presentato dal governo di Podgorica al Parlamento,... (Seb) Special defense: Montenegro, bill for the 2027 budget presented, with €876 mill",
@@ -641,44 +643,84 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 19,
+        "score": 17,
         "level": "low",
         "scale": "0-60 risk index",
         "mentions": 3,
-        "negative_hits": 1,
+        "negative_hits": 0,
         "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 40,
-        "geopolitical_total": 34,
+        "trusted_hits": 2,
+        "engagement_total": 11,
+        "raw_engagement_total": 11,
+        "quality_total": 45,
+        "geopolitical_total": 36,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
           "x": 3
         },
         "category_counts": {
-          "security": 1,
-          "corruption_rule_of_law": 1,
-          "government_crisis": 1
+          "security": 3
         },
         "tag_counts": {
-          "Észak-Macedónia": 3
+          "Montenegró": 2,
+          "Észak-Macedónia": 1
         },
         "main_topic": "security",
         "top_posts": [
           {
-            "title": "🇲🇰 North Macedonia presented 42 US-supplied Stryker armoured vehicles, and all 96 contracted JLTVs have arrived. Bulgaria wants to repair Strykers for the region at its TEREM plant",
-            "text": "🇲🇰 North Macedonia presented 42 US-supplied Stryker armoured vehicles, and all 96 contracted JLTVs have arrived. Bulgaria wants to repair Strykers for the region at its TEREM plants, while its own deliveries are delayed. NorthMacedonia Stryker NATO",
-            "url": "https://x.com/i/web/status/2128479068404298015",
+            "title": "WESTERN BALKANS IN NATO, EU & EURO BY 2029! 🇪🇺 I call for the full European and transatlantic integration of five Western Balkan nations by 2029: 🇦🇱 Albania 🇲🇪 Montenegro 🇲🇰 North ",
+            "text": "WESTERN BALKANS IN NATO, EU & EURO BY 2029! 🇪🇺 I call for the full European and transatlantic integration of five Western Balkan nations by 2029: 🇦🇱 Albania 🇲🇪 Montenegro 🇲🇰 North Macedonia 🇽🇰 Kosovo 🇧🇦 Bosnia and Herzegovina Albania, Montenegro and North Macedonia are already",
+            "url": "https://x.com/i/web/status/2128561140040884402",
             "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-03T13:18:49.000Z",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-03T18:44:57.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5
+              "Észak-Macedónia": 5,
+              "Bosznia-Hercegovina": 2,
+              "Koszovó": 1,
+              "Montenegró": 1,
+              "Albánia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 14,
+            "quality_score": 18,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 9,
+            "raw_engagement": 9,
+            "metrics": {
+              "likes": 8,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "NATO Air Policing is a shared alliance rotation—not charity. Greece already patrols 3 NATO allies' skies (Albania, Montenegro, North Macedonia), fields 214 combat jets (24 Rafales,",
+            "text": "NATO Air Policing is a shared alliance rotation—not charity. Greece already patrols 3 NATO allies' skies (Albania, Montenegro, North Macedonia), fields 214 combat jets (24 Rafales, 60 F-16V Vipers, 20 F-35s ordered), and operates a top-20 navy with 142 ships—13 frigates & 8 subs,",
+            "url": "https://x.com/i/web/status/2128734961234583721",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-04T06:15:39.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Montenegró": 1,
+              "Albánia": 1
             },
             "event_category": "security",
             "event_categories": [
@@ -692,10 +734,10 @@
             "quality_score": 17,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "engagement": 2,
+            "raw_engagement": 2,
             "metrics": {
-              "likes": 0,
+              "likes": 2,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -703,57 +745,24 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "EU Ambassador Michalis Rokas said that although North Macedonia has adopted legal measures and made some progress on reforms, it has yet to achieve tangible results in judicial ind",
-            "text": "EU Ambassador Michalis Rokas said that although North Macedonia has adopted legal measures and made some progress on reforms, it has yet to achieve tangible results in judicial independence and the fight against corruption.",
-            "url": "https://x.com/i/web/status/2128421229921009941",
+            "title": "Have you ever put Ohrid on a map on purpose? A lake. A town that still walks at dusk. A border that takes twenty minutes. North Macedonia isn't a footnote.",
+            "text": "Have you ever put Ohrid on a map on purpose? A lake. A town that still walks at dusk. A border that takes twenty minutes. North Macedonia isn't a footnote.",
+            "url": "https://x.com/i/web/status/2128746394957520898",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-03T09:29:00.000Z",
+            "seen_date": "2026-12-04T07:01:05.000Z",
             "matched_countries": [
-              "Észak-Macedónia"
+              "Észak-Macedónia",
+              "Bosznia-Hercegovina"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5
+              "Észak-Macedónia": 5,
+              "Bosznia-Hercegovina": 3
             },
-            "event_category": "corruption_rule_of_law",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 13,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Prime Minister Hristijan Mickoski spoke again about the government measure aimed at making it easier for newly married couples to secure a home.",
-            "text": "Prime Minister Hristijan Mickoski spoke again about the government measure aimed at making it easier for newly married couples to secure a home.",
-            "url": "https://x.com/i/web/status/2128308388660474246",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-03T02:00:36.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 4
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               }
@@ -781,31 +790,28 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 28,
-        "negative_hits": 21,
-        "positive_hits": 4,
-        "trusted_hits": 2,
-        "engagement_total": 54,
-        "raw_engagement_total": 54,
-        "quality_total": 853,
-        "geopolitical_total": 776,
+        "mentions": 23,
+        "negative_hits": 20,
+        "positive_hits": 2,
+        "trusted_hits": 3,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 768,
+        "geopolitical_total": 694,
         "source_counts": {
           "reddit": 0,
           "mastodon": 22,
-          "x": 6
+          "x": 1
         },
         "category_counts": {
-          "protest": 8,
-          "security": 11,
-          "government_crisis": 5,
-          "foreign_influence": 3,
-          "migration": 1
+          "security": 14,
+          "protest": 7,
+          "foreign_influence": 2
         },
         "tag_counts": {
           "balkans": 15,
           "albania": 7,
-          "Koszovó": 2,
-          "Albánia": 4
+          "Albánia": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -890,24 +896,19 @@
           },
           {
             "title": "",
-            "text": "About yesterday: Day 182 | November 28 under tear gas: drones over protesters, 30 injured \"The protest began peacefully. But in the early hours of the day, the State Police had blocked the entrance in front of the Prime Minister's Office where they met the cordon of citizens, immediately escalating to the throwing of water and large quantities of gas.\" # Alb",
-            "url": "https://eldritch.cafe/@ml/117700682870040157",
+            "text": "Day 187 of anti-corruption protest in Tirana, Albania “Lironi Klevin!”, qytetarët vijojnë marshimin drejt Bllokut të Sigurisë Machine translated: \"Free Klevin!\", the citizens continue the march towards the Security Block News24 reporter Klevin Muka was arrested # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/",
+            "url": "https://eldritch.cafe/@ml/117724075893956264",
             "source": "mastodon",
             "tag": "balkans",
-            "seen_date": "Sun, 29 Nov 2026 16:31:32 +0000",
+            "seen_date": "Thu, 03 Dec 2026 19:40:41 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
-              "Albánia": 1
+              "Albánia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
               {
                 "category": "security",
                 "hits": 1,
@@ -915,61 +916,17 @@
               },
               {
                 "category": "protest",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 46,
-            "quality_score": 49,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "The police have shot protestors with \"rubber\" bullets, blinding some, for weeks. But today they shot an opposition member of parliament...so suddenly it's different. The cop the cops say was responsible for shooting MP Kliti Hoti was suspended. Policia pezullon efektivin që goditi deputetin: Nuk kishte urdhër për të qëlluar me plumba gome Machine translated:",
-            "url": "https://eldritch.cafe/@ml/117700510655319053",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sun, 29 Nov 2026 15:47:44 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
                 "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
                 "weight": 8
               },
               {
                 "category": "corruption_rule_of_law",
-                "hits": 1,
+                "hits": 2,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 46,
-            "quality_score": 49,
+            "geopolitical_score": 44,
+            "quality_score": 47,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -1004,6 +961,50 @@
             ],
             "geopolitical_score": 43,
             "quality_score": 46,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Live Blog: November 29th protest \"After more than two hours of gathering in Skanderbeg Square, the protesters headed towards the Prime Minister's Office. Moments after arriving, clashes and stone-throwing began, as police forces entered the crowd and began pushing and hitting the protesters with rubber batons, as well as using tear gas canisters.\" # Albania ",
+            "url": "https://eldritch.cafe/@ml/117700689902232678",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sun, 29 Nov 2026 16:33:19 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 37,
+            "quality_score": 40,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
