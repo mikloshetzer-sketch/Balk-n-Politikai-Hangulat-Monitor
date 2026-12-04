@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 07:47 UTC",
+  "updated_at": "2026-12-04 09:27 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,79 +12,39 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 11
+    "collected": 10
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 52,
-        "level": "high",
+        "score": 33,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 7,
-        "negative_hits": 3,
-        "positive_hits": 2,
+        "mentions": 5,
+        "negative_hits": 1,
+        "positive_hits": 1,
         "trusted_hits": 3,
-        "engagement_total": 16,
-        "raw_engagement_total": 16,
-        "quality_total": 143,
-        "geopolitical_total": 124,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 100,
+        "geopolitical_total": 83,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 4
+          "x": 2
         },
         "category_counts": {
           "corruption_rule_of_law": 2,
           "foreign_influence": 1,
-          "government_crisis": 4
+          "government_crisis": 2
         },
         "tag_counts": {
           "serbia": 3,
-          "Szerbia": 4
+          "Szerbia": 2
         },
-        "main_topic": "government_crisis",
+        "main_topic": "corruption_rule_of_law",
         "top_posts": [
-          {
-            "title": "BREAKING: The Serbian Progressive Party, Serbia's former right-wing ruling party, has voted unanimously to boycott the presidential election scheduled for December 27. — AP",
-            "text": "BREAKING: The Serbian Progressive Party, Serbia's former right-wing ruling party, has voted unanimously to boycott the presidential election scheduled for December 27. — AP",
-            "url": "https://x.com/i/web/status/2128747734215872557",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-04T07:06:24.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 30,
-            "quality_score": 31,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "Young people across Europe have been let down – I am offering to put their demands to those in power | Alain Berset https://www. theguardian.com/commentisfree/ 2026/dec/03/young-people-across-europe-have-been-let-down-i-am-offering-to-put-their-demands-to-those-in-power # Europe # CouncilOfEurope # YoungPeople # WorldNews # Serbia # France # Germany # Spain ",
@@ -154,46 +114,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🔴 Serbia's SNS votes to boycott presidential election, clearing way for Student List The Serbian Progressive Party (SNS) of former President Aleksandar Vučić voted unanimously on T",
-            "text": "🔴 Serbia's SNS votes to boycott presidential election, clearing way for Student List The Serbian Progressive Party (SNS) of former President Aleksandar Vučić voted unanimously on Thursday to boycott the 27 December presidential election, effectively clearing the path for the",
-            "url": "https://x.com/i/web/status/2128720197053768046",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-04T05:16:59.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 22,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "They endured Bosnia’s worst atrocities. Three decades on, justice has yet to come By Harriet Barberin Tuzla A focus on reconstruction rather than reparation after a brutal war has left thousands of survivors of rape and abuse suffering while perpetrators remain free https://www. theguardian.com/global-develop ment/2026/dec/03/bosnia-survivors-war-crimes-just",
             "url": "https://rssfeed.media/@guardianfeeds/117720652615289431",
@@ -223,6 +143,76 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Serbia: former president Vučić, now opposition leader, go on Informer TV last night with influencers Maša princeza, Tata i 4 brata and Brkati Bradonja. Show name: 'Let's not lie'. ",
+            "text": "Serbia: former president Vučić, now opposition leader, go on Informer TV last night with influencers Maša princeza, Tata i 4 brata and Brkati Bradonja. Show name: 'Let's not lie'. Fact-check group sue them, say they own dis name. Bro, even the title get fact-checked. Respek",
+            "url": "https://x.com/i/web/status/2128774798352298331",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-04T08:53:57.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 18,
+            "quality_score": 19,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Former President Aleksandar Vučić said his right-wing Serbian Progressive Party will not field a candidate in the country’s presidential election this month.",
+            "text": "Former President Aleksandar Vučić said his right-wing Serbian Progressive Party will not field a candidate in the country’s presidential election this month.",
+            "url": "https://x.com/i/web/status/2128771350953144786",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-04T08:40:15.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 6
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 1,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -330,17 +320,17 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 29,
+        "score": 25,
         "level": "medium",
         "scale": "0-60 risk index",
         "mentions": 4,
-        "negative_hits": 2,
+        "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 69,
-        "geopolitical_total": 57,
+        "quality_total": 66,
+        "geopolitical_total": 54,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
@@ -350,7 +340,7 @@
           "protest": 1,
           "migration": 1,
           "foreign_influence": 1,
-          "security": 1
+          "government_crisis": 1
         },
         "tag_counts": {
           "kosovo": 3,
@@ -388,33 +378,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Speaker of the Assembly Albulena Haxhiu welcomed the decision by the Basic Court in Pristina to sentence Grujica Veljoviq to 15 years in prison. He was convicted of raping a girl a",
-            "text": "Speaker of the Assembly Albulena Haxhiu welcomed the decision by the Basic Court in Pristina to sentence Grujica Veljoviq to 15 years in prison. He was convicted of raping a girl at the Istog police station during the war in Kosovo.",
-            "url": "https://x.com/i/web/status/2128687614223859964",
+            "title": "Enver Hoxhaj, a member of the Democratic Party of Kosovo (PDK) and a former foreign minister, has accused Prime Minister Albin Kurti of damaging Kosovo’s relations with the United ",
+            "text": "Enver Hoxhaj, a member of the Democratic Party of Kosovo (PDK) and a former foreign minister, has accused Prime Minister Albin Kurti of damaging Kosovo’s relations with the United States and its key European partners.",
+            "url": "https://x.com/i/web/status/2128781235040227762",
             "source": "x",
             "tag": "Koszovó",
-            "seen_date": "2026-12-04T03:07:30.000Z",
+            "seen_date": "2026-12-04T09:19:31.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
               "Koszovó": 5
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "security",
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
               {
-                "category": "corruption_rule_of_law",
+                "category": "foreign_influence",
                 "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 20,
-            "quality_score": 21,
+            "geopolitical_score": 17,
+            "quality_score": 18,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -491,31 +481,72 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 29,
-        "level": "medium",
+        "score": 51,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 4,
-        "negative_hits": 1,
-        "positive_hits": 0,
+        "mentions": 7,
+        "negative_hits": 3,
+        "positive_hits": 3,
         "trusted_hits": 2,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 72,
-        "geopolitical_total": 56,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 126,
+        "geopolitical_total": 107,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 0
+          "x": 3
         },
         "category_counts": {
           "government_crisis": 2,
-          "security": 2
+          "security": 5
         },
         "tag_counts": {
-          "montenegro": 4
+          "montenegro": 4,
+          "Montenegró": 3
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
+          {
+            "title": "24 years on a temporary deal. The Croatia-Montenegro border at Prevlaka still runs on a 2002 interim protocol. Plenković calls Podgorica's new draft treaty too broad. Zagreb says n",
+            "text": "24 years on a temporary deal. The Croatia-Montenegro border at Prevlaka still runs on a 2002 interim protocol. Plenković calls Podgorica's new draft treaty too broad. Zagreb says no deal, no closed EU talks. Croatia knows the move. Slovenia blocked its talks over a bay in 2008.",
+            "url": "https://x.com/i/web/status/2128758913629565075",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-04T07:50:50.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 22,
+            "quality_score": 23,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "Agenzia Nova: Speciale difesa: Montenegro, presentata legge bilancio 2027, previsti 876 milioni di euro per salari e contributi 01 dic 13:45 - (Agenzia Nova) - Il progetto di legge di bilancio del Montenegro per il 2027, presentato dal governo di Podgorica al Parlamento,... (Seb) Special defense: Montenegro, bill for the 2027 budget presented, with €876 mill",
@@ -580,6 +611,46 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "📝 After 24 years of a provisional border regime, Montenegro has proposed a solution to its dispute with Croatia, a key issue for its EU integration. Will Podgorica’s initiative suc",
+            "text": "📝 After 24 years of a provisional border regime, Montenegro has proposed a solution to its dispute with Croatia, a key issue for its EU integration. Will Podgorica’s initiative succeed? EN🇬🇧 SR🇷🇸 HR🇭🇷 BS🇧🇦 ME🇲🇪 SQ🇦🇱 UA🇺🇦",
+            "url": "https://x.com/i/web/status/2128775853618184389",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-04T08:58:08.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 19,
+            "quality_score": 20,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Montenegro to Seek Arbitration if Border Issues with Croatia Go Unresolved https:// balkaninsight.com/2026/12/02/m ontenegro-to-seek-arbitration-if-border-issues-with-croatia-go-unresolved/bi/",
             "url": "https://balkaninsight.com/2026/12/02/montenegro-to-seek-arbitration-if-border-issues-with-croatia-go-unresolved/bi/",
@@ -607,35 +678,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "EU voting restrictions could open Pandora's box, Montenegro president says https://www. youtube.com/watch?v=UcPoM6Qdkyk # Europe # EU # Montenegro",
-            "url": "https://eldritch.cafe/@ml/117718489930095332",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Wed, 02 Dec 2026 20:00:06 +0000",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -643,70 +685,31 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 17,
+        "score": 12,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 0,
-        "positive_hits": 1,
-        "trusted_hits": 2,
-        "engagement_total": 11,
-        "raw_engagement_total": 11,
-        "quality_total": 45,
-        "geopolitical_total": 36,
+        "positive_hits": 0,
+        "trusted_hits": 1,
+        "engagement_total": 8,
+        "raw_engagement_total": 8,
+        "quality_total": 27,
+        "geopolitical_total": 22,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 3
+          "x": 2
         },
         "category_counts": {
-          "security": 3
+          "security": 2
         },
         "tag_counts": {
-          "Montenegró": 2,
+          "Montenegró": 1,
           "Észak-Macedónia": 1
         },
         "main_topic": "security",
         "top_posts": [
-          {
-            "title": "WESTERN BALKANS IN NATO, EU & EURO BY 2029! 🇪🇺 I call for the full European and transatlantic integration of five Western Balkan nations by 2029: 🇦🇱 Albania 🇲🇪 Montenegro 🇲🇰 North ",
-            "text": "WESTERN BALKANS IN NATO, EU & EURO BY 2029! 🇪🇺 I call for the full European and transatlantic integration of five Western Balkan nations by 2029: 🇦🇱 Albania 🇲🇪 Montenegro 🇲🇰 North Macedonia 🇽🇰 Kosovo 🇧🇦 Bosnia and Herzegovina Albania, Montenegro and North Macedonia are already",
-            "url": "https://x.com/i/web/status/2128561140040884402",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-03T18:44:57.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Bosznia-Hercegovina": 2,
-              "Koszovó": 1,
-              "Montenegró": 1,
-              "Albánia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 14,
-            "quality_score": 18,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 9,
-            "raw_engagement": 9,
-            "metrics": {
-              "likes": 8,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "NATO Air Policing is a shared alliance rotation—not charity. Greece already patrols 3 NATO allies' skies (Albania, Montenegro, North Macedonia), fields 214 combat jets (24 Rafales,",
             "text": "NATO Air Policing is a shared alliance rotation—not charity. Greece already patrols 3 NATO allies' skies (Albania, Montenegro, North Macedonia), fields 214 combat jets (24 Rafales, 60 F-16V Vipers, 20 F-35s ordered), and operates a top-20 navy with 142 ships—13 frigates & 8 subs,",
@@ -734,12 +737,12 @@
             "quality_score": 17,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 2,
-            "raw_engagement": 2,
+            "engagement": 8,
+            "raw_engagement": 8,
             "metrics": {
-              "likes": 2,
-              "reposts": 0,
-              "replies": 0,
+              "likes": 6,
+              "reposts": 1,
+              "replies": 1,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -791,22 +794,23 @@
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 23,
-        "negative_hits": 20,
-        "positive_hits": 2,
-        "trusted_hits": 3,
+        "negative_hits": 19,
+        "positive_hits": 1,
+        "trusted_hits": 2,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 768,
-        "geopolitical_total": 694,
+        "quality_total": 741,
+        "geopolitical_total": 670,
         "source_counts": {
           "reddit": 0,
           "mastodon": 22,
           "x": 1
         },
         "category_counts": {
-          "security": 14,
+          "security": 13,
           "protest": 7,
-          "foreign_influence": 2
+          "foreign_influence": 2,
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkans": 15,
