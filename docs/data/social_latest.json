@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 07:14 UTC",
+  "updated_at": "2026-12-06 14:57 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,34 +12,36 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 6
+    "collected": 11
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 16,
-        "level": "low",
+        "score": 20,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 3,
         "negative_hits": 1,
-        "positive_hits": 0,
+        "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 33,
-        "geopolitical_total": 25,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 44,
+        "geopolitical_total": 35,
         "source_counts": {
           "reddit": 0,
           "mastodon": 2,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
-          "security": 2
+          "security": 2,
+          "government_crisis": 1
         },
         "tag_counts": {
           "serbia": 1,
-          "kosovo": 1
+          "kosovo": 1,
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -102,6 +104,42 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Actually, it’s quite the opposite. Mr. Adem Mavrić, Deputy Speaker of the Serbian Parliament, supports Kosovo and Metohija as an integral part of Serbia, in accordance with the Con",
+            "text": "Actually, it’s quite the opposite. Mr. Adem Mavrić, Deputy Speaker of the Serbian Parliament, supports Kosovo and Metohija as an integral part of Serbia, in accordance with the Constitution of the Republic of Serbia, UN resolutions, and international law. The secession of Serbian",
+            "url": "https://x.com/i/web/status/2129518948836151532",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-06T10:10:56.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Koszovó": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 2,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -109,28 +147,27 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 12,
+        "score": 5,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 1,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 39,
-        "geopolitical_total": 35,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 20,
+        "geopolitical_total": 17,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "security": 2
+          "security": 1
         },
         "tag_counts": {
-          "bosnia": 1,
-          "Montenegró": 1
+          "bosnia": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -167,47 +204,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Prime Minister on visit to Bosnia and Herzegovina. Croatia remains firm on border issue with Montenegro. European Prosecutor looking into procurement of medical equipment.",
-            "text": "Prime Minister on visit to Bosnia and Herzegovina. Croatia remains firm on border issue with Montenegro. European Prosecutor looking into procurement of medical equipment.",
-            "url": "https://x.com/i/web/status/2129161573658681757",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-05T10:30:51.000Z",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 2,
-              "Montenegró": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -215,29 +211,31 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 47,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 3,
-        "positive_hits": 1,
-        "trusted_hits": 5,
+        "mentions": 8,
+        "negative_hits": 4,
+        "positive_hits": 2,
+        "trusted_hits": 6,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 167,
-        "geopolitical_total": 142,
+        "quality_total": 250,
+        "geopolitical_total": 219,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 0
+          "x": 3
         },
         "category_counts": {
           "corruption_rule_of_law": 1,
-          "security": 3,
-          "protest": 1
+          "security": 4,
+          "protest": 1,
+          "government_crisis": 2
         },
         "tag_counts": {
-          "kosovo": 5
+          "kosovo": 5,
+          "Koszovó": 3
         },
         "main_topic": "security",
         "top_posts": [
@@ -275,6 +273,47 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Kosovo–NATO Relations: Shekerinska Says Progress in Serbia Dialogue Is Key to Moving Forward Kosovo NATO RadmilaShekerinska KosovoNATORelations KFOR KosovoSerbiaDialogue Pristina B",
+            "text": "Kosovo–NATO Relations: Shekerinska Says Progress in Serbia Dialogue Is Key to Moving Forward Kosovo NATO RadmilaShekerinska KosovoNATORelations KFOR KosovoSerbiaDialogue Pristina Brussels WesternBalkans MarkRutte Security InternationalRelations",
+            "url": "https://x.com/i/web/status/2129559351505428567",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-06T12:51:29.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5,
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 41,
+            "quality_score": 45,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -342,64 +381,49 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Kosovo Convicts Serbian Ex-Policeman in Absentia for Wartime Rape https:// balkaninsight.com/2026/12/04/k osovo-convicts-serbian-ex-policeman-in-absentia-for-wartime-rape/btj/",
-            "url": "https://balkaninsight.com/2026/12/04/kosovo-convicts-serbian-ex-policeman-in-absentia-for-wartime-rape/btj/",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Fri, 04 Dec 2026 11:36:26 +0000",
+            "title": "Will the EU Be Convinced on the Law on the Specialist Chambers? Here Are the Expectations of Parliamentary Parties Kosovo SpecialistChambers SpecialCourt EuropeanUnion EU Brussels ",
+            "text": "Will the EU Be Convinced on the Law on the Specialist Chambers? Here Are the Expectations of Parliamentary Parties Kosovo SpecialistChambers SpecialCourt EuropeanUnion EU Brussels KosovoAssembly PDK LVV LDK AAK KLA KosovoPolitics RuleOfLaw KosovaNews",
+            "url": "https://x.com/i/web/status/2129560687584088412",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-06T12:56:47.000Z",
             "matched_countries": [
-              "Szerbia",
               "Koszovó"
             ],
             "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
+              "Koszovó": 2
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "security",
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 21,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge https:// balkaninsight.com/2026/12/04/k osovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
-            "url": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Fri, 04 Dec 2026 17:24:51 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 1
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
+              },
               {
                 "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
               }
             ],
-            "geopolitical_score": 12,
-            "quality_score": 17,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 23,
+            "quality_score": 24,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -414,8 +438,8 @@
         "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 3,
-        "engagement_total": 2,
-        "raw_engagement_total": 2,
+        "engagement_total": 3,
+        "raw_engagement_total": 3,
         "quality_total": 101,
         "geopolitical_total": 78,
         "source_counts": {
@@ -550,10 +574,10 @@
             "quality_score": 17,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 2,
-            "raw_engagement": 2,
+            "engagement": 3,
+            "raw_engagement": 3,
             "metrics": {
-              "likes": 2,
+              "likes": 3,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -595,27 +619,29 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 7,
+        "score": 13,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 1,
+        "mentions": 2,
         "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 0,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 25,
-        "geopolitical_total": 22,
+        "quality_total": 48,
+        "geopolitical_total": 44,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
-          "eu_integration": 1
+          "eu_integration": 1,
+          "security": 1
         },
         "tag_counts": {
-          "balkans": 1
+          "balkans": 1,
+          "Észak-Macedónia": 1
         },
         "main_topic": "eu_integration",
         "top_posts": [
@@ -649,6 +675,51 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "H.E. Hristijan Mickoski, Prime Minister of the Republic of North Macedonia, delivers the opening remarks during \"Energy Security in an Age of Disruption: Rebuilding Trust in Global",
+            "text": "H.E. Hristijan Mickoski, Prime Minister of the Republic of North Macedonia, delivers the opening remarks during \"Energy Security in an Age of Disruption: Rebuilding Trust in Global Markets\" at DohaForum26. RedefiningGlobalTrust",
+            "url": "https://x.com/i/web/status/2129563356197445982",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-06T13:07:24.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 9
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 22,
+            "quality_score": 23,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -659,32 +730,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 28,
+        "mentions": 29,
         "negative_hits": 23,
         "positive_hits": 2,
         "trusted_hits": 2,
-        "engagement_total": 2,
-        "raw_engagement_total": 2,
-        "quality_total": 790,
-        "geopolitical_total": 710,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 833,
+        "geopolitical_total": 752,
         "source_counts": {
           "reddit": 0,
           "mastodon": 24,
-          "x": 4
+          "x": 5
         },
         "category_counts": {
-          "security": 15,
+          "security": 14,
           "government_crisis": 2,
-          "protest": 9,
+          "protest": 10,
           "foreign_influence": 1,
-          "migration": 1
+          "migration": 1,
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "balkans": 14,
           "kosovo": 1,
           "albania": 9,
-          "Koszovó": 1,
-          "Albánia": 3
+          "Albánia": 5
         },
         "main_topic": "security",
         "top_posts": [
