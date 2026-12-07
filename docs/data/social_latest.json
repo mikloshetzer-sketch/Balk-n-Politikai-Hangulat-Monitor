@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 07:49 UTC",
+  "updated_at": "2026-12-07 17:59 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,79 +12,77 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 13
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 42,
-        "level": "high",
+        "score": 28,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 3,
+        "mentions": 4,
+        "negative_hits": 1,
         "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 14,
-        "raw_engagement_total": 14,
-        "quality_total": 78,
-        "geopolitical_total": 65,
+        "trusted_hits": 2,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 72,
+        "geopolitical_total": 56,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 3,
-          "x": 2
+          "mastodon": 4,
+          "x": 0
         },
         "category_counts": {
-          "government_crisis": 2,
-          "security": 2,
-          "corruption_rule_of_law": 1
+          "foreign_influence": 1,
+          "government_crisis": 1,
+          "security": 2
         },
         "tag_counts": {
-          "serbia": 2,
-          "kosovo": 1,
-          "Szerbia": 2
+          "serbia": 3,
+          "kosovo": 1
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
           {
-            "title": "\"Within weeks of the election and before the new government has even fully established itself, a journalist has been thrown into prison...\" Former Serbian President Aleksandar Vuči",
-            "text": "\"Within weeks of the election and before the new government has even fully established itself, a journalist has been thrown into prison...\" Former Serbian President Aleksandar Vučić explains why press freedom is under threat and investors are leaving the country ⤵️",
-            "url": "https://x.com/i/web/status/2129833361220776349",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-07T07:00:18.000Z",
+            "title": "",
+            "text": "🇷🇸 Seven people have been indicted in # Serbia for allegedly transporting explosives and drones from # Russia to Serbia and on to European Union countries, a prosecutor said on Monday. https:// apnews.com/article/serbia-russ ia-explosives-drones-eu-851432c258669eabb6429a2535e3c8e0",
+            "url": "https://mastodon.social/@rvps2001/117745676315642660",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 07 Dec 2026 15:13:57 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 9
+              "Szerbia": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "foreign_influence",
             "event_categories": [
               {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
+                "category": "foreign_influence",
                 "hits": 1,
                 "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
-            "geopolitical_score": 20,
-            "quality_score": 21,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 14,
-            "raw_engagement": 14,
-            "metrics": {
-              "likes": 5,
-              "reposts": 2,
-              "replies": 5,
-              "quotes": 2
-            },
-            "quality": "x_api_filtered"
+            "geopolitical_score": 22,
+            "quality_score": 27,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           },
           {
             "title": "",
@@ -116,41 +114,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "I wonder if this means Vucic will finally stand trial especially for what happened in Banjska in 2023. He should be forced to stand in front of a judge for abuse of power, corrupti",
-            "text": "I wonder if this means Vucic will finally stand trial especially for what happened in Banjska in 2023. He should be forced to stand in front of a judge for abuse of power, corruption, and for trying to destabilize the Balkans",
-            "url": "https://x.com/i/web/status/2129840863346106877",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-07T07:30:07.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 11,
-            "quality_score": 12,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -216,31 +179,30 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 21,
+        "score": 23,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 3,
-        "negative_hits": 1,
+        "mentions": 4,
+        "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 44,
-        "geopolitical_total": 37,
+        "quality_total": 53,
+        "geopolitical_total": 41,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
-          "x": 1
+          "mastodon": 4,
+          "x": 0
         },
         "category_counts": {
-          "protest": 1,
-          "security": 1,
-          "government_crisis": 1
+          "protest": 3,
+          "security": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "bosnia": 1,
-          "Észak-Macedónia": 1
+          "bosnia": 2,
+          "albania": 1
         },
         "main_topic": "protest",
         "top_posts": [
@@ -279,43 +241,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Here’s your daily news recap from MKNews Hub: - PM Mickoski in Doha, inviting Qatar’s emir to Skopje. - Celebrating Saint Clement of Ohrid Day on Dec 8. - President Siljanovska hon",
-            "text": "Here’s your daily news recap from MKNews Hub: - PM Mickoski in Doha, inviting Qatar’s emir to Skopje. - Celebrating Saint Clement of Ohrid Day on Dec 8. - President Siljanovska honors 10 at Ability Awards. - Euro 2028 draw tonight for Vardar, Pelister, Alkaloid, and Oh",
-            "url": "https://x.com/i/web/status/2129712854727069782",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-06T23:01:27.000Z",
-            "matched_countries": [
-              "Észak-Macedónia",
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 8,
-              "Bosznia-Hercegovina": 3
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 13,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Repubblica.it: L’Italia ritrova la Bosnia nelle qualificazioni Euro 2028. Nel girone Albania, Finlandia e Andorra Azzurri contro i balcanici dopo lo spareggio mondiale. Evitati i pericoli Svizzera e Svezia. Prime partite a marzo Italy finds itself in Bosnia again in Euro 2028 qualifying. In the group, Albania, Finland, and Andorra. Blues vs. Balkans after th",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117740826333306773",
@@ -345,6 +270,66 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Repubblica.it: Qualificazioni Europei 2028, il calendario: l’Italia debutta con Andorra, a giugno in Bosnia Il 26 marzo in trasferta l’esordio degli azzurri European Qualifiers 2028, the schedule: Italy debuts against Andorra, in June in Bosnia. On March 26th, away, the Azzurri’s debut. # EuropeanQualifiers # Italy # Andorra # Bosnia https://www. repubblica.",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117745118186346665",
+            "source": "mastodon",
+            "tag": "bosnia",
+            "seen_date": "Mon, 07 Dec 2026 12:52:01 +0000",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 1
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 8,
+            "quality_score": 11,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "RaiNews: Euro 2028, l'Italia parte da Andorra: a marzo il debutto nelle qualificazioni La Uefa ha definito il calendario del gruppo K: gli Azzurri esordiranno il 26 marzo in trasferta, tre giorni dopo ospiteranno la Finlandia. A giugno la doppia sfida con Bosnia ed Erzegovina e Albania Euro 2028, Italy starts from Andorra: in March the debut in the qualifier",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117745550490999996",
+            "source": "mastodon",
+            "tag": "albania",
+            "seen_date": "Mon, 07 Dec 2026 14:41:57 +0000",
+            "matched_countries": [
+              "Bosznia-Hercegovina",
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 2,
+              "Albánia": 1
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 8,
+            "quality_score": 11,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -356,29 +341,30 @@
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 9,
-        "negative_hits": 3,
-        "positive_hits": 1,
+        "negative_hits": 4,
+        "positive_hits": 5,
         "trusted_hits": 5,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 211,
-        "geopolitical_total": 182,
+        "engagement_total": 34,
+        "raw_engagement_total": 34,
+        "quality_total": 263,
+        "geopolitical_total": 232,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 5,
-          "x": 4
+          "mastodon": 6,
+          "x": 3
         },
         "category_counts": {
+          "ethnic_tension": 1,
+          "eu_integration": 2,
           "corruption_rule_of_law": 1,
           "security": 3,
-          "protest": 1,
-          "ethnic_tension": 4
+          "government_crisis": 2
         },
         "tag_counts": {
-          "kosovo": 5,
-          "Koszovó": 4
+          "kosovo": 6,
+          "Koszovó": 3
         },
-        "main_topic": "ethnic_tension",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
@@ -452,93 +438,123 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "UN Protests After Kosovo Designates Two Employees ‘Personae Non Grata’ https:// balkaninsight.com/2026/12/03/u n-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
-            "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Thu, 03 Dec 2026 17:00:30 +0000",
+            "title": "With renewed institutional stability and enlargement momentum in the region, we have a real opportunity to take Kosovo’s accession process forward. In Pristina, I met President Jus",
+            "text": "With renewed institutional stability and enlargement momentum in the region, we have a real opportunity to take Kosovo’s accession process forward. In Pristina, I met President Justina Shiroka-Pula, Speaker Albulena Haxhiu, Prime Minister Albin Kurti and representatives of all",
+            "url": "https://x.com/i/web/status/2129991459994792169",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-07T17:28:32.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 1
+              "Koszovó": 9
             },
-            "event_category": "protest",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "protest",
+                "category": "government_crisis",
                 "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 23,
-            "quality_score": 28,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Kosovo Convicts Serbian Ex-Policeman in Absentia for Wartime Rape https:// balkaninsight.com/2026/12/04/k osovo-convicts-serbian-ex-policeman-in-absentia-for-wartime-rape/btj/",
-            "url": "https://balkaninsight.com/2026/12/04/kosovo-convicts-serbian-ex-policeman-in-absentia-for-wartime-rape/btj/",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Fri, 04 Dec 2026 11:36:26 +0000",
-            "matched_countries": [
-              "Szerbia",
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
+                "weight": 9
+              },
               {
                 "category": "security",
                 "hits": 1,
                 "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 2,
+                "weight": 6
               }
             ],
-            "geopolitical_score": 16,
-            "quality_score": 21,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "geopolitical_score": 43,
+            "quality_score": 44,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 32,
+            "raw_engagement": 32,
+            "metrics": {
+              "likes": 15,
+              "reposts": 7,
+              "replies": 9,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
-            "text": "Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge https:// balkaninsight.com/2026/12/04/k osovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
-            "url": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
+            "text": "Agenzia Nova: Kosovo-Ue: Kos, e' giunto momento discutere con Stati membri status Paese candidato 07 dic 14:06 - (Agenzia Nova) - E' giunto il momento di avviare un confronto tra gli Stati membri dell'Unione europea sul riconoscimento dello... (Alt) Kosovo-EU: Kos, it’s time to discuss with member states the status of a candidate country. Dec 7 14:06 - (Agen",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117745307877170960",
             "source": "mastodon",
             "tag": "kosovo",
-            "seen_date": "Fri, 04 Dec 2026 17:24:51 +0000",
+            "seen_date": "Mon, 07 Dec 2026 13:40:15 +0000",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
               "Koszovó": 1
             },
-            "event_category": "corruption_rule_of_law",
+            "event_category": "ethnic_tension",
             "event_categories": [
               {
-                "category": "corruption_rule_of_law",
+                "category": "ethnic_tension",
                 "hits": 1,
-                "weight": 8
+                "weight": 10
+              },
+              {
+                "category": "eu_integration",
+                "hits": 2,
+                "weight": 6
               }
             ],
-            "geopolitical_score": 12,
-            "quality_score": 17,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 23,
+            "quality_score": 26,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Kosovo’s Prime Minister, Albin Kurti, has formally raised the request for the European Union to grant Kosovo candidate country status, emphasizing the need for concrete actions on ",
+            "text": "Kosovo’s Prime Minister, Albin Kurti, has formally raised the request for the European Union to grant Kosovo candidate country status, emphasizing the need for concrete actions on the country’s integration path.",
+            "url": "https://x.com/i/web/status/2129990773034700883",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-07T17:25:48.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 2,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 22,
+            "quality_score": 23,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -546,28 +562,30 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 36,
-        "level": "medium",
+        "score": 42,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 5,
+        "mentions": 6,
         "negative_hits": 1,
         "positive_hits": 0,
-        "trusted_hits": 2,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 84,
-        "geopolitical_total": 65,
+        "trusted_hits": 3,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 100,
+        "geopolitical_total": 77,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "security": 3,
-          "government_crisis": 2
+          "government_crisis": 2,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
-          "montenegro": 5
+          "montenegro": 5,
+          "Montenegró": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -664,6 +682,41 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "4 chapters in one month. That's what Montenegro provisionally closed in November, per the European Commission, taking it to 25 of 33. Eight are left, and Podgorica wants all of the",
+            "text": "4 chapters in one month. That's what Montenegro provisionally closed in November, per the European Commission, taking it to 25 of 33. Eight are left, and Podgorica wants all of them shut at December's accession conferences. The last eight are the heavy ones, including judiciary",
+            "url": "https://x.com/i/web/status/2129902180597432793",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-07T11:33:46.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "corruption_rule_of_law",
+            "event_categories": [
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 16,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "\"Podgorica has offered to turn a 24-year-old interim arrangement around the Prevlaka peninsula into a permanent border, but Croatia’s foreign minister says the proposal is not acceptable in its current form.\" Read my article: https://www. mreast.eu/2026/12/montenegro-s ends-croatia-a-border-proposal-zagreb-says-no/ # Croatia # Montenegro",
             "url": "https://mastodon.social/@dker/117727935660893567",
@@ -691,35 +744,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "EU voting restrictions could open Pandora's box, Montenegro president says https://www. youtube.com/watch?v=UcPoM6Qdkyk # Europe # EU # Montenegro",
-            "url": "https://eldritch.cafe/@ml/117718489930095332",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Wed, 02 Dec 2026 20:00:06 +0000",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -727,32 +751,75 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 22,
+        "score": 28,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 5,
         "negative_hits": 2,
-        "positive_hits": 0,
-        "trusted_hits": 0,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 48,
-        "geopolitical_total": 43,
+        "positive_hits": 2,
+        "trusted_hits": 1,
+        "engagement_total": 11,
+        "raw_engagement_total": 11,
+        "quality_total": 98,
+        "geopolitical_total": 88,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 2
+          "x": 4
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 2
+          "economic_infrastructure": 1,
+          "security": 2,
+          "foreign_influence": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "Észak-Macedónia": 2
+          "Montenegró": 1,
+          "Észak-Macedónia": 3
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
+          {
+            "title": "Working together to strengthen protection sensitive border management 🇲🇰 Today in Skopje, IOM met with the Ministry of Interior and its relevant departments, including the Border P",
+            "text": "Working together to strengthen protection sensitive border management 🇲🇰 Today in Skopje, IOM met with the Ministry of Interior and its relevant departments, including the Border Police, to identify needs and priorities as part of the ongoing border needs assessment.",
+            "url": "https://x.com/i/web/status/2129955009416544713",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-07T15:03:41.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "migration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 24,
+            "quality_score": 25,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "Domani: L’allargamento balcanico dell’Ue è strategico contro i suoi nemici Il Rapporto sul processo di allargamento dell’Unione: il Montenegro è il candidato più vicino al traguardo, seguono l’Albania e la Macedonia del Nord. I candidati lasciati troppo a lungo nell’anticamera hanno spesso sofferto battute d’arresto nelle riforme interne e interferenze econo",
@@ -785,30 +852,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Here’s your daily news recap from MKNews Hub: - PM Mickoski in Doha, inviting Qatar’s emir to Skopje. - Celebrating Saint Clement of Ohrid Day on Dec 8. - President Siljanovska hon",
-            "text": "Here’s your daily news recap from MKNews Hub: - PM Mickoski in Doha, inviting Qatar’s emir to Skopje. - Celebrating Saint Clement of Ohrid Day on Dec 8. - President Siljanovska honors 10 at Ability Awards. - Euro 2028 draw tonight for Vardar, Pelister, Alkaloid, and Oh",
-            "url": "https://x.com/i/web/status/2129712854727069782",
+            "title": "The Ministry of Justice of North Macedonia has asked the Administration for the Execution of Sanctions to provide detailed information on all the circumstances surrounding the inci",
+            "text": "The Ministry of Justice of North Macedonia has asked the Administration for the Execution of Sanctions to provide detailed information on all the circumstances surrounding the incidents that occurred at the Idrizovo Correctional Institution.",
+            "url": "https://x.com/i/web/status/2129959857931313346",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-06T23:01:27.000Z",
+            "seen_date": "2026-12-07T15:22:57.000Z",
             "matched_countries": [
-              "Észak-Macedónia",
-              "Bosznia-Hercegovina"
+              "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 8,
-              "Bosznia-Hercegovina": 3
+              "Észak-Macedónia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "security",
                 "hits": 1,
                 "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
               }
             ],
-            "geopolitical_score": 12,
-            "quality_score": 13,
+            "geopolitical_score": 20,
+            "quality_score": 21,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -822,35 +892,77 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "Prime Minister of North Macedonia Leaves Doha QNA Qatar",
-            "text": "Prime Minister of North Macedonia Leaves Doha QNA Qatar",
-            "url": "https://x.com/i/web/status/2129814426593226761",
+            "title": "Connecting our students with international perspectives, we welcomed H.E. Mme. Jiang Xiaoyan ( ), Ambassador of the People’s Republic of China to North Macedonia, for the Ambassado",
+            "text": "Connecting our students with international perspectives, we welcomed H.E. Mme. Jiang Xiaoyan ( ), Ambassador of the People’s Republic of China to North Macedonia, for the Ambassadorial Lecture Series event “Understanding China: New Development and New Opportunities.”",
+            "url": "https://x.com/i/web/status/2129949960112070761",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-07T05:45:03.000Z",
+            "seen_date": "2026-12-07T14:43:37.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
               "Észak-Macedónia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "foreign_influence",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "foreign_influence",
                 "hits": 1,
-                "weight": 9
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 14,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "The European Commission is releasing approximately €338 million under its Growth Plan for the Western Balkans. • Albania: €185.7m. • Montenegro: €80.8m. • North Macedonia: €70.7m. ",
+            "text": "The European Commission is releasing approximately €338 million under its Growth Plan for the Western Balkans. • Albania: €185.7m. • Montenegro: €80.8m. • North Macedonia: €70.7m. For me, the principal criterion for assessing such programmes is their ability to attract",
+            "url": "https://x.com/i/web/status/2129969936290455907",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-07T16:03:00.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Montenegró": 1,
+              "Albánia": 1
+            },
+            "event_category": "economic_infrastructure",
+            "event_categories": [
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
             "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
+            "quality_score": 13,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 11,
+            "raw_engagement": 11,
             "metrics": {
-              "likes": 1,
-              "reposts": 0,
+              "likes": 9,
+              "reposts": 2,
               "replies": 0,
               "quotes": 0
             },
@@ -865,33 +977,30 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 26,
-        "negative_hits": 21,
-        "positive_hits": 3,
-        "trusted_hits": 2,
-        "engagement_total": 22,
-        "raw_engagement_total": 22,
-        "quality_total": 805,
-        "geopolitical_total": 731,
+        "mentions": 22,
+        "negative_hits": 16,
+        "positive_hits": 2,
+        "trusted_hits": 3,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 706,
+        "geopolitical_total": 638,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 22,
-          "x": 4
+          "mastodon": 20,
+          "x": 2
         },
         "category_counts": {
-          "protest": 8,
-          "government_crisis": 5,
-          "security": 9,
-          "corruption_rule_of_law": 1,
-          "ethnic_tension": 2,
-          "eu_integration": 1
+          "protest": 5,
+          "government_crisis": 4,
+          "security": 12,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
-          "balkans": 14,
+          "balkans": 13,
           "kosovo": 1,
-          "albania": 7,
-          "Montenegró": 1,
-          "Albánia": 3
+          "albania": 6,
+          "Albánia": 2
         },
         "main_topic": "security",
         "top_posts": [
