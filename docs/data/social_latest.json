@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 23:48 UTC",
+  "updated_at": "2026-12-07 05:24 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,87 +12,38 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 10
+    "collected": 3
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 53,
-        "level": "high",
+        "score": 22,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
-        "negative_hits": 4,
-        "positive_hits": 1,
+        "mentions": 3,
+        "negative_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 117,
-        "geopolitical_total": 103,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 45,
+        "geopolitical_total": 34,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 3
+          "x": 0
         },
         "category_counts": {
-          "government_crisis": 2,
-          "security": 2,
-          "protest": 1,
-          "ethnic_tension": 1
+          "government_crisis": 1,
+          "security": 2
         },
         "tag_counts": {
           "serbia": 2,
-          "kosovo": 1,
-          "Szerbia": 2,
-          "Koszovó": 1
+          "kosovo": 1
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
-          {
-            "title": "Vučić repeatedly said that foreign money, including from USAID and other Western donors, was flowing to NGOs and civil-society groups that were active around the protests and oppos",
-            "text": "Vučić repeatedly said that foreign money, including from USAID and other Western donors, was flowing to NGOs and civil-society groups that were active around the protests and opposition activity. A lot of people treated that as a classic authoritarian deflection or conspiracy..",
-            "url": "https://x.com/i/web/status/2129699745174094233",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-06T22:09:21.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 37,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "Kosovo Convicts Serbian Ex-Policeman in Absentia for Wartime Rape https:// balkaninsight.com/2026/12/04/k osovo-convicts-serbian-ex-policeman-in-absentia-for-wartime-rape/btj/",
@@ -125,84 +76,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Muscovites protest against the U.S. air bombings of Serbian positions in Bosnia at the U.S. Embassy in Moscow. 12.04.1994 📸: Vladimir Fedorenko",
-            "text": "Muscovites protest against the U.S. air bombings of Serbian positions in Bosnia at the U.S. Embassy in Moscow. 12.04.1994 📸: Vladimir Fedorenko",
-            "url": "https://x.com/i/web/status/2129704197020881001",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-06T22:27:03.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2,
-              "Bosznia-Hercegovina": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 19,
-            "quality_score": 20,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Holstein: Belgrade-Pristina Dialogue, Mediated by the EU, Is the Path Towards a Solution",
-            "text": "Holstein: Belgrade-Pristina Dialogue, Mediated by the EU, Is the Path Towards a Solution",
-            "url": "https://x.com/i/web/status/2129663885334474971",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-06T19:46:52.000Z",
-            "matched_countries": [
-              "Koszovó",
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Koszovó": 7,
-              "Szerbia": 4
-            },
-            "event_category": "ethnic_tension",
-            "event_categories": [
-              {
-                "category": "ethnic_tension",
-                "hits": 1,
-                "weight": 10
-              }
-            ],
-            "geopolitical_score": 14,
-            "quality_score": 15,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Eastern Serbia, peaceful opposition to the expansion of a copper mining complex https://www. pressenza.com/2026/12/eastern- serbia-peaceful-opposition-to-the-expansion-of-a-copper-mining-complex/",
             "url": "https://www.pressenza.com/2026/12/eastern-serbia-peaceful-opposition-to-the-expansion-of-a-copper-mining-complex/",
@@ -219,6 +92,35 @@
             "event_categories": [
               {
                 "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 12,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "The student-led party of # Serbia , the party that won Serbia's last election, has come out and said there is a genocide taking place in # gaza and will suspend all military exports of all kinds to Israel. 👏 👏 # gazagenocide",
+            "url": "https://veganism.social/@Geri/117736014358039529",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sat, 05 Dec 2026 22:16:48 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               }
@@ -373,31 +275,31 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 60,
+        "score": 54,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 7,
-        "negative_hits": 5,
-        "positive_hits": 3,
+        "mentions": 6,
+        "negative_hits": 3,
+        "positive_hits": 1,
         "trusted_hits": 5,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 202,
-        "geopolitical_total": 175,
+        "quality_total": 178,
+        "geopolitical_total": 152,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
           "corruption_rule_of_law": 1,
-          "security": 4,
+          "security": 3,
           "protest": 1,
           "ethnic_tension": 1
         },
         "tag_counts": {
           "kosovo": 5,
-          "Koszovó": 2
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -533,45 +435,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Serbia's plan to challenge existing Kosovo agreements and abandon EU-mediated dialogue risks increasing tensions with Pristina, undermining regional stability and damaging its own ",
-            "text": "Serbia's plan to challenge existing Kosovo agreements and abandon EU-mediated dialogue risks increasing tensions with Pristina, undermining regional stability and damaging its own EU integration prospects.",
-            "url": "https://x.com/i/web/status/2129688190231433395",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-06T21:23:26.000Z",
+            "title": "",
+            "text": "Kosovo Ex-Guerrilla Appears at Hague Court on Second Obstruction-of-Justice Charge https:// balkaninsight.com/2026/12/04/k osovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
+            "url": "https://balkaninsight.com/2026/12/04/kosovo-ex-guerrilla-appears-at-hague-court-on-second-obstruction-of-justice-charge/btj/",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Fri, 04 Dec 2026 17:24:51 +0000",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 5,
-              "Szerbia": 1
+              "Koszovó": 1
             },
-            "event_category": "security",
+            "event_category": "corruption_rule_of_law",
             "event_categories": [
               {
-                "category": "security",
+                "category": "corruption_rule_of_law",
                 "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
+                "weight": 8
               }
             ],
-            "geopolitical_score": 19,
-            "quality_score": 20,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
+            "geopolitical_score": 12,
+            "quality_score": 17,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
             "engagement": 0,
             "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -760,30 +650,29 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 23,
-        "level": "medium",
+        "score": 17,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 2,
         "positive_hits": 0,
         "trusted_hits": 0,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 61,
-        "geopolitical_total": 56,
+        "quality_total": 38,
+        "geopolitical_total": 34,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 1,
-          "security": 1
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "Észak-Macedónia": 2
+          "Észak-Macedónia": 1
         },
         "main_topic": "eu_integration",
         "top_posts": [
@@ -817,51 +706,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "H.E. Hristijan Mickoski, Prime Minister of the Republic of North Macedonia, delivers the opening remarks during \"Energy Security in an Age of Disruption: Rebuilding Trust in Global",
-            "text": "H.E. Hristijan Mickoski, Prime Minister of the Republic of North Macedonia, delivers the opening remarks during \"Energy Security in an Age of Disruption: Rebuilding Trust in Global Markets\" at DohaForum26. RedefiningGlobalTrust",
-            "url": "https://x.com/i/web/status/2129563356197445982",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-06T13:07:24.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 9
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
-              }
-            ],
-            "geopolitical_score": 22,
-            "quality_score": 23,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "Here’s your daily news recap from MKNews Hub: - PM Mickoski in Doha, inviting Qatar’s emir to Skopje. - Celebrating Saint Clement of Ohrid Day on Dec 8. - President Siljanovska hon",
@@ -909,32 +753,30 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 25,
-        "negative_hits": 22,
-        "positive_hits": 3,
-        "trusted_hits": 3,
+        "mentions": 23,
+        "negative_hits": 20,
+        "positive_hits": 2,
+        "trusted_hits": 2,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 808,
-        "geopolitical_total": 732,
+        "quality_total": 738,
+        "geopolitical_total": 667,
         "source_counts": {
           "reddit": 0,
           "mastodon": 22,
-          "x": 3
+          "x": 1
         },
         "category_counts": {
           "protest": 8,
           "government_crisis": 5,
-          "security": 10,
-          "corruption_rule_of_law": 1,
-          "ethnic_tension": 1
+          "security": 9,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkans": 14,
           "kosovo": 1,
           "albania": 7,
-          "Koszovó": 2,
-          "Albánia": 1
+          "Montenegró": 1
         },
         "main_topic": "security",
         "top_posts": [
