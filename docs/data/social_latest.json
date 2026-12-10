@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 19:47 UTC",
+  "updated_at": "2026-12-10 02:53 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,38 +12,40 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 21
+    "collected": 20
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 58,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 9,
-        "negative_hits": 1,
+        "mentions": 8,
+        "negative_hits": 3,
         "positive_hits": 1,
-        "trusted_hits": 4,
-        "engagement_total": 6,
-        "raw_engagement_total": 6,
-        "quality_total": 186,
-        "geopolitical_total": 158,
+        "trusted_hits": 3,
+        "engagement_total": 47,
+        "raw_engagement_total": 47,
+        "quality_total": 188,
+        "geopolitical_total": 166,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 5,
+          "mastodon": 4,
           "x": 4
         },
         "category_counts": {
           "foreign_influence": 3,
-          "security": 5,
-          "government_crisis": 1
+          "security": 2,
+          "ethnic_tension": 1,
+          "government_crisis": 2
         },
         "tag_counts": {
-          "serbia": 5,
-          "Szerbia": 4
+          "serbia": 4,
+          "Szerbia": 3,
+          "Montenegró": 1
         },
-        "main_topic": "security",
+        "main_topic": "foreign_influence",
         "top_posts": [
           {
             "title": "",
@@ -83,6 +85,46 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Many are outraged at failure of serbian domestic security services in protecting constitutional order, parliamentary democracy & capitalism. But even worse is the failure of ALL fo",
+            "text": "Many are outraged at failure of serbian domestic security services in protecting constitutional order, parliamentary democracy & capitalism. But even worse is the failure of ALL foreign security services operating in the country. Who benefits? Cui bono?",
+            "url": "https://x.com/i/web/status/2130787336808014297",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-09T22:11:03.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -158,84 +200,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "LITHUANIA STOPS TRUCK CARRYING 120 MIGRANTS LRT reported that Lithuanian police stopped a lorry in Pasvalys district overnight into Wednesday carrying 120 migrants who had left an ",
-            "text": "LITHUANIA STOPS TRUCK CARRYING 120 MIGRANTS LRT reported that Lithuanian police stopped a lorry in Pasvalys district overnight into Wednesday carrying 120 migrants who had left an asylum seekers' centre in Latvia, and detained its Serbian driver. Footage released by Lithuania's",
-            "url": "https://x.com/i/web/status/2130741646891397281",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-09T19:09:30.000Z",
+            "title": "",
+            "text": "# Nvidia products have been exported to # russia by over 300 companies from around the world, including the # UAE , # Thailand , # Serbia and especially # China . russia needs # Western # technology to manufacture its # weapons and sustain its war against # Ukraine https:// yle.fi/a/74-20260214",
+            "url": "https://mastodon.social/@uatribune/117746630244423300",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 07 Dec 2026 19:16:33 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 2
+              "Szerbia": 1
             },
-            "event_category": "security",
+            "event_category": "foreign_influence",
             "event_categories": [
               {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "migration",
+                "category": "foreign_influence",
                 "hits": 2,
-                "weight": 6
+                "weight": 8
               }
             ],
-            "geopolitical_score": 21,
+            "geopolitical_score": 19,
             "quality_score": 22,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 5,
-            "raw_engagement": 5,
-            "metrics": {
-              "likes": 4,
-              "reposts": 1,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Lithuania finds 120 migrants packed inside one truck. Border guards stopped it overnight after it crossed from Latvia. They had left a Latvian asylum centre. The driver is a Serbia",
-            "text": "Lithuania finds 120 migrants packed inside one truck. Border guards stopped it overnight after it crossed from Latvia. They had left a Latvian asylum centre. The driver is a Serbian citizen. Who is guarding the borders inside Europe?",
-            "url": "https://x.com/i/web/status/2130743644713844885",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-09T19:17:26.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "migration",
-                "hits": 2,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 22,
-            "source_reliability": 2,
+            "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -243,32 +234,33 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 34,
-        "level": "medium",
+        "score": 41,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 7,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 2,
-        "raw_engagement_total": 2,
-        "quality_total": 90,
-        "geopolitical_total": 74,
+        "engagement_total": 3,
+        "raw_engagement_total": 3,
+        "quality_total": 109,
+        "geopolitical_total": 92,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 1
+          "x": 2
         },
         "category_counts": {
           "protest": 2,
           "foreign_influence": 1,
-          "government_crisis": 1,
+          "government_crisis": 2,
           "security": 2
         },
         "tag_counts": {
           "balkans": 1,
           "bosnia": 4,
-          "Montenegró": 1
+          "Montenegró": 1,
+          "Észak-Macedónia": 1
         },
         "main_topic": "protest",
         "top_posts": [
@@ -332,10 +324,45 @@
             "quality_score": 19,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 2,
-            "raw_engagement": 2,
+            "engagement": 3,
+            "raw_engagement": 3,
             "metrics": {
-              "likes": 2,
+              "likes": 3,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "The Democrat Communist Jihadist Cultists have clamored to do something to change the constitutional requirements that American presidents must be born here to be eligible. This is ",
+            "text": "The Democrat Communist Jihadist Cultists have clamored to do something to change the constitutional requirements that American presidents must be born here to be eligible. This is because of the excitement generated by Ugandan-born Sultan Zohran Mamdani who is easily the most",
+            "url": "https://x.com/i/web/status/2130852143339020616",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-10T02:28:34.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 3
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 18,
+            "quality_score": 19,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -406,37 +433,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Repubblica.it: L’Italia ritrova la Bosnia nelle qualificazioni Euro 2028. Nel girone Albania, Finlandia e Andorra Azzurri contro i balcanici dopo lo spareggio mondiale. Evitati i pericoli Svizzera e Svezia. Prime partite a marzo Italy finds itself in Bosnia again in Euro 2028 qualifying. In the group, Albania, Finland, and Andorra. Blues vs. Balkans after th",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117740826333306773",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sun, 06 Dec 2026 18:40:33 +0000",
-            "matched_countries": [
-              "Bosznia-Hercegovina",
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 1,
-              "Albánia": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 8,
-            "quality_score": 11,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -444,33 +440,32 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 39,
+        "score": 34,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 5,
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 3,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 111,
-        "geopolitical_total": 89,
+        "quality_total": 101,
+        "geopolitical_total": 80,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "government_crisis": 2,
+          "government_crisis": 1,
           "ethnic_tension": 2,
           "eu_integration": 1,
           "corruption_rule_of_law": 1
         },
         "tag_counts": {
-          "kosovo": 5,
-          "Szerbia": 1
+          "kosovo": 5
         },
-        "main_topic": "government_crisis",
+        "main_topic": "ethnic_tension",
         "top_posts": [
           {
             "title": "",
@@ -633,105 +628,32 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 34,
-        "level": "medium",
+        "score": 10,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 2,
+        "mentions": 2,
+        "negative_hits": 1,
         "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 23,
-        "raw_engagement_total": 23,
-        "quality_total": 83,
-        "geopolitical_total": 71,
+        "trusted_hits": 0,
+        "engagement_total": 53,
+        "raw_engagement_total": 53,
+        "quality_total": 23,
+        "geopolitical_total": 19,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
-          "x": 3
+          "mastodon": 1,
+          "x": 1
         },
         "category_counts": {
-          "security": 2,
-          "government_crisis": 2,
+          "security": 1,
           "eu_integration": 1
         },
         "tag_counts": {
-          "montenegro": 2,
-          "Koszovó": 1,
-          "Montenegró": 2
+          "montenegro": 1,
+          "Montenegró": 1
         },
         "main_topic": "security",
         "top_posts": [
-          {
-            "title": "Dragan Krapović, Montenegro’s defence minister, has proposed increasing the number of Montenegrin soldiers in KFOR, NATO’s mission in Kosovo, from a maximum of two to as many as 15",
-            "text": "Dragan Krapović, Montenegro’s defence minister, has proposed increasing the number of Montenegrin soldiers in KFOR, NATO’s mission in Kosovo, from a maximum of two to as many as 15.",
-            "url": "https://x.com/i/web/status/2130724486173385150",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-09T18:01:19.000Z",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 4,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 3,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 31,
-            "quality_score": 35,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Arrested: Danilo Mandić, nephew of Montenegro 🇲🇪 parliament speaker Andrija Mandić, suspected of beating his girlfriend in a Podgorica café. He was earlier sentenced to a year (fir",
-            "text": "Arrested: Danilo Mandić, nephew of Montenegro 🇲🇪 parliament speaker Andrija Mandić, suspected of beating his girlfriend in a Podgorica café. He was earlier sentenced to a year (first instance) for taking a parliament jeep. Yugoslavia Montenegro 🇲🇪 Podgorica",
-            "url": "https://x.com/i/web/status/2130701629271716201",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-09T16:30:29.000Z",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 13,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "\"Podgorica has offered to turn a 24-year-old interim arrangement around the Prevlaka peninsula into a permanent border, but Croatia’s foreign minister says the proposal is not acceptable in its current form.\" Read my article: https://www. mreast.eu/2026/12/montenegro-s ends-croatia-a-border-proposal-zagreb-says-no/ # Croatia # Montenegro",
@@ -749,35 +671,6 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "EU voting restrictions could open Pandora's box, Montenegro president says https://www. youtube.com/watch?v=UcPoM6Qdkyk # Europe # EU # Montenegro",
-            "url": "https://eldritch.cafe/@ml/117718489930095332",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Wed, 02 Dec 2026 20:00:06 +0000",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               }
@@ -815,13 +708,13 @@
             "quality_score": 11,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 22,
-            "raw_engagement": 22,
+            "engagement": 53,
+            "raw_engagement": 53,
             "metrics": {
-              "likes": 13,
-              "reposts": 0,
-              "replies": 8,
-              "quotes": 1
+              "likes": 29,
+              "reposts": 2,
+              "replies": 17,
+              "quotes": 5
             },
             "quality": "x_api_filtered"
           }
@@ -831,31 +724,30 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 43,
-        "level": "high",
+        "score": 28,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
-        "negative_hits": 2,
-        "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 92,
-        "raw_engagement_total": 92,
-        "quality_total": 128,
-        "geopolitical_total": 117,
+        "mentions": 5,
+        "negative_hits": 1,
+        "positive_hits": 3,
+        "trusted_hits": 0,
+        "engagement_total": 132,
+        "raw_engagement_total": 132,
+        "quality_total": 94,
+        "geopolitical_total": 87,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 5
+          "x": 4
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 2,
-          "foreign_influence": 1,
-          "security": 2
+          "government_crisis": 3,
+          "security": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "Észak-Macedónia": 5
+          "Észak-Macedónia": 4
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -894,50 +786,13 @@
             "quality_score": 33,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 65,
-            "raw_engagement": 65,
+            "engagement": 108,
+            "raw_engagement": 108,
             "metrics": {
-              "likes": 50,
-              "reposts": 12,
+              "likes": 83,
+              "reposts": 22,
               "replies": 2,
               "quotes": 1
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "3.65% of GDP. That's Greece's core defence spending in 2026, per NATO's estimates, the highest in Southeast Europe and already above the 3.5% target Allies set for 2035. Türkiye co",
-            "text": "3.65% of GDP. That's Greece's core defence spending in 2026, per NATO's estimates, the highest in Southeast Europe and already above the 3.5% target Allies set for 2035. Türkiye comes next at 2.85%, then Romania at 2.43%. Bulgaria, Montenegro, Albania, North Macedonia and",
-            "url": "https://x.com/i/web/status/2130626756105179268",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T11:32:58.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Montenegró": 1,
-              "Albánia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 22,
-            "quality_score": 26,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 2,
-            "raw_engagement": 2,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
             },
             "quality": "x_api_filtered"
           },
@@ -973,62 +828,22 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Seven countries align with the EU regarding sanctions against Turkey over illegal drilling activities in the Eastern Mediterranean. Albania, Bosnia and Herzegovina, Iceland, Moldov",
-            "text": "Seven countries align with the EU regarding sanctions against Turkey over illegal drilling activities in the Eastern Mediterranean. Albania, Bosnia and Herzegovina, Iceland, Moldova, Montenegro, North Macedonia, and Serbia align themselves with the EU Council decision of Nov 2026",
-            "url": "https://x.com/i/web/status/2130666050572132604",
+            "title": "North Macedonia’s Prime Minister, Hristijan Mickoski, commented today on the State Statistical Office’s GDP figures in response to a question from journalists. 7%, while nominal gr",
+            "text": "North Macedonia’s Prime Minister, Hristijan Mickoski, commented today on the State Statistical Office’s GDP figures in response to a question from journalists. 7%, while nominal growth exceeded 8%.",
+            "url": "https://x.com/i/web/status/2130831716545679485",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T14:09:06.000Z",
+            "seen_date": "2026-12-10T01:07:24.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Bosznia-Hercegovina": 2,
-              "Szerbia": 1,
-              "Montenegró": 1,
-              "Albánia": 1
+              "Észak-Macedónia": 9
             },
-            "event_category": "foreign_influence",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 19,
-            "quality_score": 20,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 24,
-            "raw_engagement": 24,
-            "metrics": {
-              "likes": 21,
-              "reposts": 2,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "North Macedonia faces a political row over coal and fuel oil tenders worth around €100 million, raising questions about energy security and procurement transparency. NorthMacedonia",
-            "text": "North Macedonia faces a political row over coal and fuel oil tenders worth around €100 million, raising questions about energy security and procurement transparency. NorthMacedonia Kosovo EnergySecurity IBNA",
-            "url": "https://x.com/i/web/status/2130629576141525185",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T11:44:10.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
@@ -1038,16 +853,86 @@
                 "weight": 4
               }
             ],
-            "geopolitical_score": 13,
-            "quality_score": 14,
+            "geopolitical_score": 14,
+            "quality_score": 15,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
               "likes": 0,
               "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🇲🇰🇺🇦 This evening in Skopje, I welcomed the heads of delegations at an informal dinner ahead of tomorrow’s Ukraine-Southeastern Europe Ministerial Meeting. 🔹 An opportunity for dia",
+            "text": "🇲🇰🇺🇦 This evening in Skopje, I welcomed the heads of delegations at an informal dinner ahead of tomorrow’s Ukraine-Southeastern Europe Ministerial Meeting. 🔹 An opportunity for dialogue on our shared priorities: support for Ukraine, regional cooperation and European security.",
+            "url": "https://x.com/i/web/status/2130776861454258680",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-09T21:29:26.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 24,
+            "raw_engagement": 24,
+            "metrics": {
+              "likes": 18,
+              "reposts": 4,
               "replies": 1,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Telling the president of North Macedonia that my favorite supervillian is Dog Welder 2",
+            "text": "Telling the president of North Macedonia that my favorite supervillian is Dog Welder 2",
+            "url": "https://x.com/i/web/status/2130728449522507807",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-09T18:17:04.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -1061,33 +946,36 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 26,
+        "mentions": 29,
         "negative_hits": 23,
-        "positive_hits": 0,
+        "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 810,
-        "geopolitical_total": 742,
+        "engagement_total": 97,
+        "raw_engagement_total": 97,
+        "quality_total": 847,
+        "geopolitical_total": 774,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 20,
-          "x": 6
+          "mastodon": 21,
+          "x": 8
         },
         "category_counts": {
-          "corruption_rule_of_law": 3,
-          "protest": 10,
-          "security": 6,
-          "government_crisis": 6,
-          "foreign_influence": 1
+          "corruption_rule_of_law": 4,
+          "protest": 5,
+          "security": 11,
+          "government_crisis": 7,
+          "foreign_influence": 1,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "balkans": 14,
+          "balkans": 15,
           "bosnia": 1,
           "albania": 5,
+          "Szerbia": 1,
+          "Koszovó": 1,
           "Albánia": 6
         },
-        "main_topic": "protest",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
@@ -1178,51 +1066,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "How are people around here coping 🚨 Violence has erupted again in Albania's capital, Tirana, as protesters demanding the resignation of Prime Minister Edi Rama clashed with police.",
-            "text": "How are people around here coping 🚨 Violence has erupted again in Albania's capital, Tirana, as protesters demanding the resignation of Prime Minister Edi Rama clashed with police. Fireworks and stones were thrown as officers responded with tear gas and water cannon. The unrest",
-            "url": "https://x.com/i/web/status/2130747019207532651",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-12-09T19:30:51.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 9
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 46,
-            "quality_score": 47,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Day 191 of anti-corruption protest in Tirana, Albania Nis protesta e 191-të, qytetarët mblidhen para Kryeministrisë Machine translated: The 191st protest begins, citizens gather in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=38GxzBisf8k Moved instances, which m",
             "url": "https://beige.party/@ml/117746744070420161",
@@ -1278,6 +1121,45 @@
             "event_categories": [
               {
                 "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 44,
+            "quality_score": 47,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Day 188 of anti-corruption protest in Tirana, Albania Temp's 4C/39F out there right now. Protesta, policia shtyn protestuesit drejt trotuarve Machine translated: Protests, police push protesters onto the sidewalks # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=OKo47VAcYFc",
+            "url": "https://eldritch.cafe/@ml/117729889229428148",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Fri, 04 Dec 2026 20:19:06 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               },
