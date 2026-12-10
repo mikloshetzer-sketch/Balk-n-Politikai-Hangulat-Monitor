@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 02:53 UTC",
+  "updated_at": "2026-12-10 12:13 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,38 +12,38 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 20
+    "collected": 22
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 60,
+        "score": 52,
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 8,
-        "negative_hits": 3,
-        "positive_hits": 1,
+        "negative_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 3,
-        "engagement_total": 47,
-        "raw_engagement_total": 47,
-        "quality_total": 188,
-        "geopolitical_total": 166,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 158,
+        "geopolitical_total": 134,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 4,
-          "x": 4
+          "mastodon": 5,
+          "x": 3
         },
         "category_counts": {
+          "corruption_rule_of_law": 1,
           "foreign_influence": 3,
-          "security": 2,
-          "ethnic_tension": 1,
-          "government_crisis": 2
+          "security": 3,
+          "government_crisis": 1
         },
         "tag_counts": {
-          "serbia": 4,
-          "Szerbia": 3,
-          "Montenegró": 1
+          "serbia": 5,
+          "Szerbia": 2,
+          "Koszovó": 1
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -85,46 +85,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Many are outraged at failure of serbian domestic security services in protecting constitutional order, parliamentary democracy & capitalism. But even worse is the failure of ALL fo",
-            "text": "Many are outraged at failure of serbian domestic security services in protecting constitutional order, parliamentary democracy & capitalism. But even worse is the failure of ALL foreign security services operating in the country. Who benefits? Cui bono?",
-            "url": "https://x.com/i/web/status/2130787336808014297",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-09T22:11:03.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 27,
-            "quality_score": 28,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -227,6 +187,46 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "The National Assembly (Serbian Parliament) Security Services Control Board will meet on Thursday, December 10, at 15h/3 p.m. At the session, the rules of the Board's work and the w",
+            "text": "The National Assembly (Serbian Parliament) Security Services Control Board will meet on Thursday, December 10, at 15h/3 p.m. At the session, the rules of the Board's work and the way of exercising control over Security Services in the following period, will be discussed.",
+            "url": "https://x.com/i/web/status/2130998092774158385",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-10T12:08:32.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 18,
+            "quality_score": 19,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -234,17 +234,17 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 41,
+        "score": 43,
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 7,
-        "negative_hits": 0,
+        "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 3,
-        "raw_engagement_total": 3,
-        "quality_total": 109,
-        "geopolitical_total": 92,
+        "engagement_total": 58,
+        "raw_engagement_total": 58,
+        "quality_total": 97,
+        "geopolitical_total": 80,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
@@ -252,15 +252,15 @@
         },
         "category_counts": {
           "protest": 2,
-          "foreign_influence": 1,
-          "government_crisis": 2,
+          "foreign_influence": 2,
+          "government_crisis": 1,
           "security": 2
         },
         "tag_counts": {
           "balkans": 1,
           "bosnia": 4,
-          "Montenegró": 1,
-          "Észak-Macedónia": 1
+          "Szerbia": 1,
+          "Montenegró": 1
         },
         "main_topic": "protest",
         "top_posts": [
@@ -299,77 +299,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "A cross-border field exercise on responding to a biological incident was held at the Sitnica–Zupci border crossing between 🇲🇪 Montenegro and 🇧🇦 Bosnia and Herzegovina, as part of t",
-            "text": "A cross-border field exercise on responding to a biological incident was held at the Sitnica–Zupci border crossing between 🇲🇪 Montenegro and 🇧🇦 Bosnia and Herzegovina, as part of the EU CBRN CoE P100 project. ➡️ The exercise tested the readiness of relevant institutions and",
-            "url": "https://x.com/i/web/status/2130719668315025435",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-09T17:42:10.000Z",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 2,
-              "Montenegró": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 3,
-            "raw_engagement": 3,
-            "metrics": {
-              "likes": 3,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "The Democrat Communist Jihadist Cultists have clamored to do something to change the constitutional requirements that American presidents must be born here to be eligible. This is ",
-            "text": "The Democrat Communist Jihadist Cultists have clamored to do something to change the constitutional requirements that American presidents must be born here to be eligible. This is because of the excitement generated by Ugandan-born Sultan Zohran Mamdani who is easily the most",
-            "url": "https://x.com/i/web/status/2130852143339020616",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-10T02:28:34.000Z",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 3
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Agenzia Nova: Turchia: Kallas, bene allineamento con altri Paesi su misure restrittive per attivita' nel Mediterraneo orientale 09 dic 13:31 - (Agenzia Nova) - L'Unione europea \"prende atto dell'impegno e accoglie con favore\" la decisione di Albania, Bosnia-Erzegovina,... (Beb) Turkey: Kallas, good alignment with other countries on restrictive measures for a",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117756396586338825",
@@ -406,6 +335,85 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Türkiye cannot continue to reward backstabbers! A number of Balkan countries with which Ankara has long maintained excellent political, economic, and defense ties — 🇦🇱 Albania, 🇧🇦 ",
+            "text": "Türkiye cannot continue to reward backstabbers! A number of Balkan countries with which Ankara has long maintained excellent political, economic, and defense ties — 🇦🇱 Albania, 🇧🇦 Bosnia and Herzegovina, 🇲🇪 Montenegro, 🇲🇰 Macedonia, and 🇷🇸 Serbia — have chosen to align",
+            "url": "https://x.com/i/web/status/2130964447522902096",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-10T09:54:50.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 2,
+              "Szerbia": 1,
+              "Montenegró": 1,
+              "Észak-Macedónia": 1,
+              "Albánia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 13,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 52,
+            "raw_engagement": 52,
+            "metrics": {
+              "likes": 39,
+              "reposts": 7,
+              "replies": 6,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🚨 INSIDE THE MOVE Where Polymarket changed its mind this week. 3 markets. 7 days. Thousands of trades. Some moves looked like insider flow. The public timeline tells a more complic",
+            "text": "🚨 INSIDE THE MOVE Where Polymarket changed its mind this week. 3 markets. 7 days. Thousands of trades. Some moves looked like insider flow. The public timeline tells a more complicated story 1) ZOHRAN MAMDANI TIME Person of the Year 15.5% -&gt; 86.5% (+71%) $679K volume 776",
+            "url": "https://x.com/i/web/status/2130989341321121824",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-10T11:33:45.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 3
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 13,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 6,
+            "raw_engagement": 6,
+            "metrics": {
+              "likes": 4,
+              "reposts": 0,
+              "replies": 2,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Agenzia Nova: Bosnia-Ungheria: Baka in visita a Sarajevo 08 dic 15:24 - (Agenzia Nova) - I tre esponenti della presidenza della Bosnia Erzegovina hanno incontrato a Sarajevo il presidente ungherese... (Seb) Bosnia-Hungary: Baka visits Sarajevo December 8, 15:24 - (Agenzia Nova) - The three members of the Bosnian Presidency met in Sarajevo with the Hungarian ",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117751166495056259",
@@ -440,30 +448,32 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 34,
-        "level": "medium",
+        "score": 50,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 1,
-        "positive_hits": 1,
+        "mentions": 7,
+        "negative_hits": 2,
+        "positive_hits": 2,
         "trusted_hits": 3,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 101,
-        "geopolitical_total": 80,
+        "engagement_total": 76,
+        "raw_engagement_total": 76,
+        "quality_total": 126,
+        "geopolitical_total": 103,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 0
+          "x": 2
         },
         "category_counts": {
           "government_crisis": 1,
-          "ethnic_tension": 2,
+          "ethnic_tension": 3,
           "eu_integration": 1,
-          "corruption_rule_of_law": 1
+          "corruption_rule_of_law": 1,
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 5
+          "kosovo": 5,
+          "Koszovó": 2
         },
         "main_topic": "ethnic_tension",
         "top_posts": [
@@ -594,33 +604,41 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Agenzia Nova: Kosovo-Croazia: presidente Milanovic in visita ufficiale di due giorni 09 dic 09:02 - (Agenzia Nova) - Il presidente croato Zoran Milanovic arriva oggi in Kosovo per una visita ufficiale di due giorni. La prima... (Seb) Kosovo-Croatia: President Milanovic on a two-day official visit December 9, 9:02 - (Agenzia Nova) - Croatian President Zoran M",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117755334531987569",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Wed, 09 Dec 2026 08:10:10 +0000",
+            "title": "🇽🇰🇲🇰 Kosovo has started exporting coal to North Macedonia to help them produce electricity, amid warnings from PM Kurti that Kosovo citizens could face power blackouts. ​Over 200 t",
+            "text": "🇽🇰🇲🇰 Kosovo has started exporting coal to North Macedonia to help them produce electricity, amid warnings from PM Kurti that Kosovo citizens could face power blackouts. ​Over 200 trucks per day are expected to cross the border under a 36-month, €73.2 million agreement between",
+            "url": "https://x.com/i/web/status/2130964653555511575",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-10T09:55:39.000Z",
             "matched_countries": [
-              "Koszovó"
+              "Koszovó",
+              "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Koszovó": 1
+              "Koszovó": 5,
+              "Észak-Macedónia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               }
             ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
+            "geopolitical_score": 13,
+            "quality_score": 14,
+            "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "engagement": 76,
+            "raw_engagement": 76,
+            "metrics": {
+              "likes": 51,
+              "reposts": 8,
+              "replies": 12,
+              "quotes": 5
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -628,29 +646,27 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 10,
+        "score": 5,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
-        "positive_hits": 1,
+        "mentions": 1,
+        "negative_hits": 0,
+        "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 53,
-        "raw_engagement_total": 53,
-        "quality_total": 23,
-        "geopolitical_total": 19,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 12,
+        "geopolitical_total": 9,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "security": 1,
-          "eu_integration": 1
+          "security": 1
         },
         "tag_counts": {
-          "montenegro": 1,
-          "Montenegró": 1
+          "montenegro": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -682,41 +698,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Tensions between Montenegro and Croatia are escalating. What looked like an easy EU integration success story only a couple of months ago is now at risk of unraveling. Both Croatia",
-            "text": "Tensions between Montenegro and Croatia are escalating. What looked like an easy EU integration success story only a couple of months ago is now at risk of unraveling. Both Croatian and Montenegrin leaders are resorting to the language of ultimatums, pushing us toward a",
-            "url": "https://x.com/i/web/status/2130708487885971959",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-09T16:57:44.000Z",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 4
-            },
-            "event_category": "eu_integration",
-            "event_categories": [
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 10,
-            "quality_score": 11,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 53,
-            "raw_engagement": 53,
-            "metrics": {
-              "likes": 29,
-              "reposts": 2,
-              "replies": 17,
-              "quotes": 5
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -724,45 +705,46 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 28,
-        "level": "medium",
+        "score": 48,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 1,
-        "positive_hits": 3,
-        "trusted_hits": 0,
-        "engagement_total": 132,
-        "raw_engagement_total": 132,
-        "quality_total": 94,
-        "geopolitical_total": 87,
+        "mentions": 7,
+        "negative_hits": 4,
+        "positive_hits": 6,
+        "trusted_hits": 1,
+        "engagement_total": 130,
+        "raw_engagement_total": 130,
+        "quality_total": 161,
+        "geopolitical_total": 149,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 4
+          "x": 6
         },
         "category_counts": {
-          "eu_integration": 1,
-          "government_crisis": 3,
-          "security": 1
+          "eu_integration": 2,
+          "security": 2,
+          "government_crisis": 3
         },
         "tag_counts": {
-          "balkans": 1,
-          "Észak-Macedónia": 4
+          "montenegro": 1,
+          "Koszovó": 1,
+          "Észak-Macedónia": 5
         },
         "main_topic": "government_crisis",
         "top_posts": [
           {
-            "title": "I was glad to meet with my Moldovan colleague, , on our way to Skopje. We followed up on the recent meetings between our presidents and prime ministers and welcomed progress on key",
-            "text": "I was glad to meet with my Moldovan colleague, , on our way to Skopje. We followed up on the recent meetings between our presidents and prime ministers and welcomed progress on key joint infrastructure projects. We addressed common security challenges, particularly",
-            "url": "https://x.com/i/web/status/2130706912878416255",
+            "title": "I was pleased to be received by Prime Minister on the sidelines of today’s Ukraine–Southeastern Europe Ministerial Meeting. I conveyed President ’s warm greetings and thanked North",
+            "text": "I was pleased to be received by Prime Minister on the sidelines of today’s Ukraine–Southeastern Europe Ministerial Meeting. I conveyed President ’s warm greetings and thanked North Macedonia for its steadfast support, including defence assistance",
+            "url": "https://x.com/i/web/status/2130980790095823026",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T16:51:29.000Z",
+            "seen_date": "2026-12-10T10:59:46.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 4
+              "Észak-Macedónia": 5
             },
             "event_category": "government_crisis",
             "event_categories": [
@@ -775,24 +757,59 @@
                 "category": "security",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
               }
             ],
-            "geopolitical_score": 32,
-            "quality_score": 33,
+            "geopolitical_score": 31,
+            "quality_score": 32,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 108,
-            "raw_engagement": 108,
+            "engagement": 40,
+            "raw_engagement": 40,
             "metrics": {
-              "likes": 83,
-              "reposts": 22,
-              "replies": 2,
-              "quotes": 1
+              "likes": 35,
+              "reposts": 4,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "I was pleased to be received by Prime Minister , host of today’s Ukraine–Southeastern Europe Ministerial Meeting. I conveyed President ’s warm greetings and thanked North Macedonia",
+            "text": "I was pleased to be received by Prime Minister , host of today’s Ukraine–Southeastern Europe Ministerial Meeting. I conveyed President ’s warm greetings and thanked North Macedonia for its steadfast support, including defence assistance packages, its newly",
+            "url": "https://x.com/i/web/status/2130975196722962783",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-10T10:37:33.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 31,
+            "quality_score": 32,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 14,
+            "raw_engagement": 14,
+            "metrics": {
+              "likes": 13,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
             },
             "quality": "x_api_filtered"
           },
@@ -801,7 +818,7 @@
             "text": "Domani: L’allargamento balcanico dell’Ue è strategico contro i suoi nemici Il Rapporto sul processo di allargamento dell’Unione: il Montenegro è il candidato più vicino al traguardo, seguono l’Albania e la Macedonia del Nord. I candidati lasciati troppo a lungo nell’anticamera hanno spesso sofferto battute d’arresto nelle riforme interne e interferenze econo",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117727968104501680",
             "source": "mastodon",
-            "tag": "balkans",
+            "tag": "montenegro",
             "seen_date": "Fri, 04 Dec 2026 12:10:32 +0000",
             "matched_countries": [
               "Észak-Macedónia"
@@ -828,87 +845,12 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "North Macedonia’s Prime Minister, Hristijan Mickoski, commented today on the State Statistical Office’s GDP figures in response to a question from journalists. 7%, while nominal gr",
-            "text": "North Macedonia’s Prime Minister, Hristijan Mickoski, commented today on the State Statistical Office’s GDP figures in response to a question from journalists. 7%, while nominal growth exceeded 8%.",
-            "url": "https://x.com/i/web/status/2130831716545679485",
+            "title": "European Commission Vice-President Kaja Kallas: Enlargement is in the benefit of the candidate countries, but also the EU. The EU stands ready to facilitate these talks, but we kno",
+            "text": "European Commission Vice-President Kaja Kallas: Enlargement is in the benefit of the candidate countries, but also the EU. The EU stands ready to facilitate these talks, but we know talks are ongoing with North Macedonia.",
+            "url": "https://x.com/i/web/status/2130984718208581918",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-10T01:07:24.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 9
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
-              }
-            ],
-            "geopolitical_score": 14,
-            "quality_score": 15,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "🇲🇰🇺🇦 This evening in Skopje, I welcomed the heads of delegations at an informal dinner ahead of tomorrow’s Ukraine-Southeastern Europe Ministerial Meeting. 🔹 An opportunity for dia",
-            "text": "🇲🇰🇺🇦 This evening in Skopje, I welcomed the heads of delegations at an informal dinner ahead of tomorrow’s Ukraine-Southeastern Europe Ministerial Meeting. 🔹 An opportunity for dialogue on our shared priorities: support for Ukraine, regional cooperation and European security.",
-            "url": "https://x.com/i/web/status/2130776861454258680",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T21:29:26.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 4
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 10,
-            "quality_score": 11,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 24,
-            "raw_engagement": 24,
-            "metrics": {
-              "likes": 18,
-              "reposts": 4,
-              "replies": 1,
-              "quotes": 1
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Telling the president of North Macedonia that my favorite supervillian is Dog Welder 2",
-            "text": "Telling the president of North Macedonia that my favorite supervillian is Dog Welder 2",
-            "url": "https://x.com/i/web/status/2130728449522507807",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-09T18:17:04.000Z",
+            "seen_date": "2026-12-10T11:15:23.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
@@ -921,10 +863,50 @@
                 "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
               }
             ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
+            "geopolitical_score": 20,
+            "quality_score": 24,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "At the Ukraine–Southeast Europe Ministerial Meeting in Skopje, Minister stressed the importance of supporting Ukraine for the security, stability & future of Europe. Slovenia stand",
+            "text": "At the Ukraine–Southeast Europe Ministerial Meeting in Skopje, Minister stressed the importance of supporting Ukraine for the security, stability & future of Europe. Slovenia stands firmly behind Ukraine and its pursuit of a just and lasting peace.",
+            "url": "https://x.com/i/web/status/2130990697545396557",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-10T11:39:08.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 19,
+            "quality_score": 20,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -946,33 +928,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 29,
-        "negative_hits": 23,
-        "positive_hits": 1,
+        "mentions": 25,
+        "negative_hits": 22,
+        "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 97,
-        "raw_engagement_total": 97,
-        "quality_total": 847,
-        "geopolitical_total": 774,
+        "engagement_total": 4,
+        "raw_engagement_total": 4,
+        "quality_total": 785,
+        "geopolitical_total": 720,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 21,
-          "x": 8
+          "mastodon": 19,
+          "x": 6
         },
         "category_counts": {
           "corruption_rule_of_law": 4,
           "protest": 5,
-          "security": 11,
-          "government_crisis": 7,
+          "security": 9,
+          "government_crisis": 5,
           "foreign_influence": 1,
           "ethnic_tension": 1
         },
         "tag_counts": {
-          "balkans": 15,
+          "balkans": 13,
           "bosnia": 1,
           "albania": 5,
-          "Szerbia": 1,
-          "Koszovó": 1,
           "Albánia": 6
         },
         "main_topic": "security",
@@ -1145,27 +1125,22 @@
           },
           {
             "title": "",
-            "text": "Day 188 of anti-corruption protest in Tirana, Albania Temp's 4C/39F out there right now. Protesta, policia shtyn protestuesit drejt trotuarve Machine translated: Protests, police push protesters onto the sidewalks # Albania # Balkans # Corruption # Europe # Protest # FlamingoRevolution https://www. youtube.com/watch?v=OKo47VAcYFc",
-            "url": "https://eldritch.cafe/@ml/117729889229428148",
+            "text": "Day 191 of anti-corruption protest in Tirana, Albania 🇦🇱 Protesta, qytetarët marshojnë në rrugët e Tiranës Machine translated: Protests, citizens march in the streets of Tirana # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=_3XeQ2um5p8",
+            "url": "https://beige.party/@ml/117746867644242143",
             "source": "mastodon",
             "tag": "balkans",
-            "seen_date": "Fri, 04 Dec 2026 20:19:06 +0000",
+            "seen_date": "Mon, 07 Dec 2026 20:16:56 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
               "Albánia": 5
             },
-            "event_category": "security",
+            "event_category": "protest",
             "event_categories": [
               {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
                 "category": "protest",
-                "hits": 2,
+                "hits": 3,
                 "weight": 8
               },
               {
@@ -1174,8 +1149,8 @@
                 "weight": 8
               }
             ],
-            "geopolitical_score": 44,
-            "quality_score": 47,
+            "geopolitical_score": 43,
+            "quality_score": 46,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
