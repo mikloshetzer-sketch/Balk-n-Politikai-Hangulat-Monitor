@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:24 UTC",
+  "updated_at": "2026-12-12 21:21 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,53 +12,56 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 14
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 54,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 7,
-        "negative_hits": 2,
-        "positive_hits": 0,
-        "trusted_hits": 3,
-        "engagement_total": 7,
-        "raw_engagement_total": 7,
-        "quality_total": 128,
-        "geopolitical_total": 105,
+        "mentions": 16,
+        "negative_hits": 6,
+        "positive_hits": 1,
+        "trusted_hits": 5,
+        "engagement_total": 126,
+        "raw_engagement_total": 477,
+        "quality_total": 373,
+        "geopolitical_total": 327,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 4,
-          "x": 3
+          "mastodon": 8,
+          "x": 8
         },
         "category_counts": {
-          "security": 6,
-          "protest": 1
+          "security": 13,
+          "economic_infrastructure": 1,
+          "protest": 1,
+          "foreign_influence": 1
         },
         "tag_counts": {
-          "serbia": 3,
+          "balkans": 1,
+          "serbia": 6,
           "albania": 1,
-          "Szerbia": 1,
-          "Koszovó": 2
+          "Szerbia": 3,
+          "Koszovó": 3,
+          "Montenegró": 2
         },
         "main_topic": "security",
         "top_posts": [
           {
-            "title": "Feel free to lie yourself if it makes things easier for you. When NATO leaves, the serbian army and police will return to Kosovo. You can lie and insult all you want, but you won't",
-            "text": "Feel free to lie yourself if it makes things easier for you. When NATO leaves, the serbian army and police will return to Kosovo. You can lie and insult all you want, but you won't be able to stop that.",
-            "url": "https://x.com/i/web/status/2131566738160701892",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-12T01:48:07.000Z",
+            "title": "",
+            "text": "https:// youtu.be/mwvM7tKFer8 ⛔️🇪🇺🇷🇸European and NATO ineptitude and refusal to defend against Russian terrorism culpable for sabotage attack in Serbia injuring 1000’s (DW - German Media VIDEO) # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # USA # Serbia # Belgrade # America # France # Germany # UK # U",
+            "url": "https://mastodon.online/@SocraticEthics/117774682034415193",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sat, 12 Dec 2026 18:10:30 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
+              "Szerbia": 5
             },
             "event_category": "security",
             "event_categories": [
@@ -66,47 +69,54 @@
                 "category": "security",
                 "hits": 2,
                 "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
               }
             ],
-            "geopolitical_score": 22,
-            "quality_score": 26,
+            "geopolitical_score": 48,
+            "quality_score": 53,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 5,
-            "raw_engagement": 5,
-            "metrics": {
-              "likes": 2,
-              "reposts": 0,
-              "replies": 3,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           },
           {
             "title": "",
-            "text": "Check out my piece, \"1848 vs 2026: # Nationalism Has the Effect of '#Heroin on the Body and Mind'” https:// nikolaskozloff.substack.com/p/ 1848-vs-2026-nationalism-has-the # protests # france # italy # portugal # hungary # poland # albania # serbia # anarchism # housing # history # revolution # spain # flags # fascism",
-            "url": "https://journa.host/@nikolas/117765342020766727",
+            "text": "🟡 Infrastructure | 7/10 🇷🇸 Explosion at defense facility near Belgrade - possible sabotage Serbian Defense Minister Bratislav Gašić has not ruled out the possibility that explosions at a factory near Belgrade were the result of sabotage. Serbian Military Security Agency has joined the investigation. # OSINT # NewsGroup # Serbia # Sabotage # Defense # Investi",
+            "url": "https://social.vir.group/@analytics/117774643132237347",
             "source": "mastodon",
-            "tag": "albania",
-            "seen_date": "Fri, 11 Dec 2026 02:35:12 +0000",
+            "tag": "serbia",
+            "seen_date": "Sat, 12 Dec 2026 18:00:36 +0000",
             "matched_countries": [
-              "Szerbia",
-              "Albánia"
+              "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 1,
-              "Albánia": 1
+              "Szerbia": 6
             },
-            "event_category": "protest",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
-            "geopolitical_score": 19,
-            "quality_score": 22,
+            "geopolitical_score": 31,
+            "quality_score": 34,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -114,17 +124,17 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "🇷🇸 Sadly, it’s not Russia but #Serbia . An explosion hit the Prva Iskra defence plant. Suggesting Russia might be involved could make you the next country Russia is forced to invade.",
-            "url": "https://fed.brid.gy/r/https://bsky.app/profile/did:plc:exkwti3p75fr75vko3typ65c/post/3n4hiaberuc2h",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Sat, 12 Dec 2026 08:25:17 +0000",
+            "title": "Serbia and the Geopolitical Reconfiguration of the Balkans: Post-Electoral Transition – Russian Influence – NATO – European Integration and the Emerging Architecture of Strategic A",
+            "text": "Serbia and the Geopolitical Reconfiguration of the Balkans: Post-Electoral Transition – Russian Influence – NATO – European Integration and the Emerging Architecture of Strategic Autonomy Serbia After Vučić: European Integration, Russian Rapprochement and the Limits of Strategic",
+            "url": "https://x.com/i/web/status/2131788283776544962",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-12T16:28:28.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 1
+              "Szerbia": 5
             },
             "event_category": "security",
             "event_categories": [
@@ -135,48 +145,18 @@
               },
               {
                 "category": "foreign_influence",
-                "hits": 1,
+                "hits": 2,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 17,
-            "quality_score": 20,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "You can tell the young woman screaming in the background was not yet born when NATO war criminals mass-murdered Serbian civilians all over Serbia-Kosovo in 1999. She saw the explos",
-            "text": "You can tell the young woman screaming in the background was not yet born when NATO war criminals mass-murdered Serbian civilians all over Serbia-Kosovo in 1999. She saw the explosion but was completely surprised and terrorized by the shockwave that followed 3-4 seconds later.",
-            "url": "https://x.com/i/web/status/2131651420092789199",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-12T07:24:37.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 20,
+            "geopolitical_score": 30,
+            "quality_score": 34,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 1,
-            "raw_engagement": 1,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
-              "likes": 1,
+              "likes": 0,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -185,11 +165,40 @@
           },
           {
             "title": "",
-            "text": "UPDATE: 🇷🇸 An explosion at ‌a defence industry facility in # Serbia ⁠injured 700 people and killed others, Luka Causic, the head ‌of ⁠the department for emergency situations ⁠of the interior ministry ⁠said on ⁠Saturday. https://www. reuters.com/world/europe/explo sion-serbia-defence-facility-injures-700-official-says-2026-12-12/",
-            "url": "https://mastodon.social/@rvps2001/117772533806390983",
+            "text": "🟡 Industrial Sabotage / Explosion | 7/10 🇷🇸 Factory explosions near Belgrade - Defense Minister does not rule out sabotage Serbian Defense Minister Bratislav Gašić has not ruled out the possibility that explosions at a factory near Belgrade were the result of sabotage. Only a small number of employees were present at the facility at the time of the incident.",
+            "url": "https://social.vir.group/@analytics/117773117333309527",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sat, 12 Dec 2026 11:32:34 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 6
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 30,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "L'Huffington Post - News, inchieste e approfondimenti HuffPost: L’ombra del sabotaggio. La strage nella fabbrica di armi in Serbia che riforniva Kiev Almeno 11 morti e 1.770 feriti nelle esplosioni di Baric, tre giorni di lutto nazionale. Un secondo incendio in uno stabilimento della difesa alimenta gli interrogativi. Il Wall Street Journal ricostruisce i le",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117774686429473060",
             "source": "mastodon",
             "tag": "serbia",
-            "seen_date": "Sat, 12 Dec 2026 09:04:10 +0000",
+            "seen_date": "Sat, 12 Dec 2026 18:11:37 +0000",
             "matched_countries": [
               "Szerbia"
             ],
@@ -200,14 +209,19 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 1,
+                "hits": 2,
                 "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
               }
             ],
-            "geopolitical_score": 13,
-            "quality_score": 18,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 26,
+            "quality_score": 29,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
@@ -218,29 +232,31 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 22,
+        "score": 30,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 4,
+        "mentions": 5,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 51,
-        "geopolitical_total": 39,
+        "engagement_total": 88,
+        "raw_engagement_total": 88,
+        "quality_total": 62,
+        "geopolitical_total": 49,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 1,
           "government_crisis": 1,
-          "protest": 2
+          "protest": 2,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "bosnia": 4
+          "bosnia": 4,
+          "Észak-Macedónia": 1
         },
         "main_topic": "protest",
         "top_posts": [
@@ -310,6 +326,42 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Serbia | Following the explosion at the Prva Iskra factory in Barič, several countries have offered assistance (at the moment): 🇮🇱 Israel: readiness to assist (FM Lapid) 🟥🟦⬜️ Repub",
+            "text": "Serbia | Following the explosion at the Prva Iskra factory in Barič, several countries have offered assistance (at the moment): 🇮🇱 Israel: readiness to assist (FM Lapid) 🟥🟦⬜️ Republika Srpska: civil protection teams, deminers, search teams and heavy machinery; teams already",
+            "url": "https://x.com/i/web/status/2131749758834298969",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-12T13:55:23.000Z",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 4,
+              "Szerbia": 1
+            },
+            "event_category": "ethnic_tension",
+            "event_categories": [
+              {
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 88,
+            "raw_engagement": 88,
+            "metrics": {
+              "likes": 70,
+              "reposts": 10,
+              "replies": 7,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Repubblica.it: Qualificazioni Europei 2028, il calendario: l’Italia debutta con Andorra, a giugno in Bosnia Il 26 marzo in trasferta l’esordio degli azzurri European Qualifiers 2028, the schedule: Italy debuts against Andorra, in June in Bosnia. On March 26th, away, the Azzurri’s debut. # EuropeanQualifiers # Italy # Andorra # Bosnia https://www. repubblica.",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117745118186346665",
@@ -375,31 +427,29 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 42,
-        "level": "high",
+        "score": 28,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 4,
         "negative_hits": 1,
         "positive_hits": 1,
-        "trusted_hits": 3,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 112,
-        "geopolitical_total": 91,
+        "trusted_hits": 2,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 84,
+        "geopolitical_total": 68,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 2
+          "x": 0
         },
         "category_counts": {
           "government_crisis": 1,
-          "ethnic_tension": 3,
-          "eu_integration": 1,
-          "security": 1
+          "ethnic_tension": 2,
+          "eu_integration": 1
         },
         "tag_counts": {
-          "kosovo": 4,
-          "Koszovó": 2
+          "kosovo": 4
         },
         "main_topic": "ethnic_tension",
         "top_posts": [
@@ -470,41 +520,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "A young girl is amused to find U.S. Army soldiers lined up against the walls of her house in Mitrovica, Kosovo, on Feb. 21, 2000. Soldiers from the U.S. Army's Bravo Company, 3rd B",
-            "text": "A young girl is amused to find U.S. Army soldiers lined up against the walls of her house in Mitrovica, Kosovo, on Feb. 21, 2000. Soldiers from the U.S. Army's Bravo Company, 3rd Battalion, 504th Parachute Infantry Regiment, and United Nations police conduct a house-to-house",
-            "url": "https://x.com/i/web/status/2131676806814003511",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-12T09:05:30.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 13,
-            "quality_score": 17,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -632,105 +647,60 @@
         "score": 9,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 0,
-        "positive_hits": 1,
+        "mentions": 1,
+        "negative_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 29,
-        "geopolitical_total": 27,
+        "engagement_total": 47,
+        "raw_engagement_total": 47,
+        "quality_total": 20,
+        "geopolitical_total": 19,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
-          "government_crisis": 1,
-          "security": 1
+          "foreign_influence": 1
         },
         "tag_counts": {
-          "Koszovó": 1,
           "Észak-Macedónia": 1
         },
-        "main_topic": "government_crisis",
+        "main_topic": "foreign_influence",
         "top_posts": [
           {
-            "title": "President of United States of America Mr Doland Trump has been Signed A Death Agreement with Croatia, Romania, Bosnia, Herzegovinda, Serbia, Montenegro, Kosovo, Bulgaria, North Mac",
-            "text": "President of United States of America Mr Doland Trump has been Signed A Death Agreement with Croatia, Romania, Bosnia, Herzegovinda, Serbia, Montenegro, Kosovo, Bulgaria, North Macedonia, Albania, Greece, Turkiye Government Against Me",
-            "url": "https://x.com/i/web/status/2131587502704373878",
+            "title": "After Albania, Bosnia and Skopje voting for sanctions against Turkey, now Somalian people turn against Turkey. They are not so popular lately 🤣🤣🤣",
+            "text": "After Albania, Bosnia and Skopje voting for sanctions against Turkey, now Somalian people turn against Turkey. They are not so popular lately 🤣🤣🤣",
+            "url": "https://x.com/i/web/status/2131792765289640248",
             "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-12T03:10:38.000Z",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-12T16:46:16.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Szerbia": 1,
+              "Észak-Macedónia": 4,
               "Bosznia-Hercegovina": 1,
-              "Koszovó": 1,
-              "Montenegró": 1,
               "Albánia": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "foreign_influence",
             "event_categories": [
               {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
                 "category": "foreign_influence",
-                "hits": 1,
+                "hits": 2,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
+            "geopolitical_score": 19,
+            "quality_score": 20,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "engagement": 47,
+            "raw_engagement": 47,
             "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "The Financial Police has filed criminal charges with the Basic Public Prosecution in Skopje against a natural person and a legal entity, under suspicion of the criminal offense “Ca",
-            "text": "The Financial Police has filed criminal charges with the Basic Public Prosecution in Skopje against a natural person and a legal entity, under suspicion of the criminal offense “Causing bankruptcy through irresponsible management,” as provided in Article…",
-            "url": "https://x.com/i/web/status/2131595077080252610",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-12T03:40:44.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 4
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
+              "likes": 33,
+              "reposts": 7,
+              "replies": 7,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -744,31 +714,33 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 22,
-        "negative_hits": 17,
+        "mentions": 19,
+        "negative_hits": 13,
         "positive_hits": 0,
         "trusted_hits": 3,
-        "engagement_total": 28,
-        "raw_engagement_total": 28,
-        "quality_total": 599,
-        "geopolitical_total": 531,
+        "engagement_total": 73,
+        "raw_engagement_total": 73,
+        "quality_total": 495,
+        "geopolitical_total": 436,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 20,
+          "mastodon": 17,
           "x": 2
         },
         "category_counts": {
-          "government_crisis": 3,
-          "corruption_rule_of_law": 5,
-          "security": 5,
-          "protest": 7,
-          "foreign_influence": 2
+          "corruption_rule_of_law": 3,
+          "government_crisis": 4,
+          "security": 3,
+          "foreign_influence": 2,
+          "protest": 6,
+          "eu_integration": 1
         },
         "tag_counts": {
-          "balkans": 10,
+          "balkans": 7,
           "bosnia": 2,
           "albania": 8,
-          "Albánia": 2
+          "Montenegró": 1,
+          "Albánia": 1
         },
         "main_topic": "protest",
         "top_posts": [
@@ -818,6 +790,45 @@
           },
           {
             "title": "",
+            "text": "Day 196 of anti-corruption protest in Tirana, Albania 196 ditë revoltë! Pas protestës para Kryeministrisë, qytetarët marshojnë në rrugët e Tiranës Machine translation: 196 days of revolt! After the protest in front of the Prime Minister's Office, citizens march in the streets of Tirana # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest ",
+            "url": "https://beige.party/@ml/117775339263713477",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Sat, 12 Dec 2026 20:57:38 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 44,
+            "quality_score": 47,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Day 195 of anti-corruption protest in Tirana, Albania 195 ditë protesta kundër qeverisë, qytetarët mblidhen sërish para Kryeministrisë Machine-translated: 195 days of protests against the government, citizens gather again in front of the Prime Minister's Office Footage from earlier in the evening, before the cops drove protestors away and protestors retreate",
             "url": "https://beige.party/@ml/117769200135633633",
             "source": "mastodon",
@@ -857,73 +868,34 @@
           },
           {
             "title": "",
-            "text": "Day 192 of anti-corruption protest in Tirana, Albania Vijojnë tensionet në protestë, Agron Shehaj sulmohet me spraj me piper Machine translated: Tensions continue in the protest, Agron Shehaj is attacked with pepper spray Agron Shehaj was formerly in the Democratic Party of Albania (one of the two major parties...it's not ruling at the moment) and is now an ",
-            "url": "https://beige.party/@ml/117751872516580247",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Tue, 08 Dec 2026 17:29:44 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "RaiNews: Meloni alla Camera: \"A Bruxelles chiediamo rispetto per Italia\" e rivendica risultati centri Albania La presidente del Consiglio ha affrontato i temi europei più caldi in vista del Consiglio del 17 e 18 a Bruxelles, sul bilancio Ue dice: \"Non accettiamo pressioni\" Meloni in Parliament: \"To Brussels we ask for respect for Italy\" and claims results wi",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117762109028864725",
+            "text": "Repubblica.it: La Russa: “La Costituzione non è antifascista, è per la libertà”. E difende il sostegno a Kiev Il presidente del Senato ad Atreju rivendica il rispetto della destra per la magistratura, ma attacca le decisioni sui centri in Albania. E su Mattarella: “Stima altissima” La Russa: “The Constitution is not anti-fascist, it’s for freedom.” And it de",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117774882045178629",
             "source": "mastodon",
             "tag": "albania",
-            "seen_date": "Thu, 10 Dec 2026 12:53:01 +0000",
+            "seen_date": "Sat, 12 Dec 2026 19:01:21 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
               "Albánia": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "government_crisis",
-                "hits": 3,
+                "category": "security",
+                "hits": 2,
                 "weight": 9
               },
               {
-                "category": "eu_integration",
+                "category": "government_crisis",
                 "hits": 1,
-                "weight": 6
+                "weight": 9
               }
             ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
+            "geopolitical_score": 35,
+            "quality_score": 40,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
