@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 03:00 UTC",
+  "updated_at": "2026-12-14 13:50 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 7
+    "collected": 12
   },
   "countries": [
     {
@@ -21,33 +21,66 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 14,
-        "negative_hits": 3,
+        "mentions": 11,
+        "negative_hits": 1,
         "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 9,
-        "raw_engagement_total": 9,
-        "quality_total": 240,
-        "geopolitical_total": 208,
+        "trusted_hits": 0,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 247,
+        "geopolitical_total": 218,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 8,
-          "x": 6
+          "mastodon": 9,
+          "x": 2
         },
         "category_counts": {
-          "foreign_influence": 4,
-          "security": 9,
-          "ethnic_tension": 1
+          "foreign_influence": 3,
+          "security": 7,
+          "protest": 1
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "serbia": 6,
-          "Szerbia": 5,
-          "Koszovó": 1
+          "serbia": 7,
+          "Szerbia": 2
         },
         "main_topic": "security",
         "top_posts": [
+          {
+            "title": "",
+            "text": "Russian Z-blogger Shurygin indirectly acknowledges Russia's role in the explosion at Serbia's military factory: His Telegram post says: \"You will ask 'Why?' We will answer 'Because it had to be done.' We have been capturing Serbian ammunition from the Armed Forces of Ukraine for three years now...\" \"I hope this post reaches people in Serbia!\" - Aure # AureFr",
+            "url": "https://mstdn.social/@Free_Press/117783906576742094",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 14 Dec 2026 09:16:25 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 29,
+            "quality_score": 32,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
           {
             "title": "",
             "text": "🟡 Industrial Sabotage / Explosion | 7/10 🇷🇸 Factory explosions near Belgrade - Defense Minister does not rule out sabotage Serbian Defense Minister Bratislav Gašić has not ruled out the possibility that explosions at a factory near Belgrade were the result of sabotage. Only a small number of employees were present at the facility at the time of the incident.",
@@ -78,47 +111,12 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "I sincerely hope the Serbian police and the relevant safety authorities carry out a thorough investigation into what caused this explosion. Was it negligence in the handling and st",
-            "text": "I sincerely hope the Serbian police and the relevant safety authorities carry out a thorough investigation into what caused this explosion. Was it negligence in the handling and storage of hazardous materials? Was there another cause, or was it a deliberate attack? Please get to",
-            "url": "https://x.com/i/web/status/2132304571657760791",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-14T02:40:00.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 22,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
-            "text": "Serbia's Strategic Defense Partnership with Israel: A Call for Prudent Policy 📰 Original title: The Blogs: Serbia Should Think Twice Before Abandoning Its Defence Partnership with Israel 🤖 IA: It's not clickbait ✅ 👥 Users: It's not clickbait ✅ 👇👇👇 https:// en.killbait.com/serbia-s-strat egic-defense-partnership-with-israel-a-call-for-prudent-policy.html?utm_",
-            "url": "https://mastodon.social/@killbait/117780381150696377",
+            "text": "Serbia Tightens Defense Facility Security After Prva Iskra Blasts Serbia has increased security at military and defense industry sites after the deadly Barič factory explosions, as rescue and investigation continue. اقرأ المزيد على موقع الأفضل 👇 # MilitaryNewsAnalysis # Defense_Industry # Emergency_Response # Industrial_Safety # Prva_Iskra # Serbia https:// ",
+            "url": "https://mastodon.social/@alafdel/117783694401489090",
             "source": "mastodon",
             "tag": "serbia",
-            "seen_date": "Sun, 13 Dec 2026 18:19:51 +0000",
+            "seen_date": "Mon, 14 Dec 2026 08:22:27 +0000",
             "matched_countries": [
               "Szerbia"
             ],
@@ -129,12 +127,12 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 2,
+                "hits": 3,
                 "weight": 9
               }
             ],
-            "geopolitical_score": 19,
-            "quality_score": 22,
+            "geopolitical_score": 27,
+            "quality_score": 30,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -142,68 +140,28 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Former Serbian president Aleksandar Vucic says the explosions at two defence factories in Serbia are very suspicious. He says both factories were destroyed with \"mathematical preci",
-            "text": "Former Serbian president Aleksandar Vucic says the explosions at two defence factories in Serbia are very suspicious. He says both factories were destroyed with \"mathematical precision.\"",
-            "url": "https://x.com/i/web/status/2132300259699429561",
+            "title": "Following a meeting of the National Security Council, Serbia decided to strengthen security at all military installations, ammunition and explosives factories, and defense industry",
+            "text": "Following a meeting of the National Security Council, Serbia decided to strengthen security at all military installations, ammunition and explosives factories, and defense industry facilities across Serbian territory Baric",
+            "url": "https://x.com/i/web/status/2132469624470147293",
             "source": "x",
             "tag": "Szerbia",
-            "seen_date": "2026-12-14T02:22:52.000Z",
+            "seen_date": "2026-12-14T13:35:52.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 9
+              "Szerbia": 2
             },
             "event_category": "security",
             "event_categories": [
               {
                 "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
+                "hits": 3,
                 "weight": 9
               }
             ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at an explosives factory killed 14 people, injured more than ",
-            "text": "Serbian authorities said on Sunday that they had tightened security at key defence facilities after a series of blasts at an explosives factory killed 14 people, injured more than 1,700 and severely damaged hundreds of homes in a Belgrade suburb. Read more",
-            "url": "https://x.com/i/web/status/2132305878237774160",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-14T02:45:12.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
+            "geopolitical_score": 27,
+            "quality_score": 28,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -215,6 +173,40 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
+          },
+          {
+            "title": "",
+            "text": "The new wave of struggles in Europe reveals a democracy in the political present that emerges from relations of care and mutual bonds. This democracy is based on shared precariousness that is dependent on housing and reproductive infrastructures. Isabell Lorey shows how these movements disrupt the linear perception of time centered on progress and growth, an",
+            "url": "https://mstdn.social/@berlinergazette/117783889478618287",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Mon, 14 Dec 2026 09:12:04 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 2,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 20,
+            "quality_score": 23,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -222,31 +214,30 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 23,
-        "level": "medium",
+        "score": 16,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 4,
+        "mentions": 3,
         "negative_hits": 0,
         "positive_hits": 1,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 77,
-        "geopolitical_total": 63,
+        "quality_total": 66,
+        "geopolitical_total": 55,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 4,
+          "mastodon": 3,
           "x": 0
         },
         "category_counts": {
           "security": 1,
           "foreign_influence": 1,
-          "government_crisis": 1,
-          "protest": 1
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "bosnia": 3
+          "bosnia": 2
         },
         "main_topic": "security",
         "top_posts": [
@@ -353,35 +344,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Repubblica.it: Qualificazioni Europei 2028, il calendario: l’Italia debutta con Andorra, a giugno in Bosnia Il 26 marzo in trasferta l’esordio degli azzurri European Qualifiers 2028, the schedule: Italy debuts against Andorra, in June in Bosnia. On March 26th, away, the Azzurri’s debut. # EuropeanQualifiers # Italy # Andorra # Bosnia https://www. repubblica.",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117745118186346665",
-            "source": "mastodon",
-            "tag": "bosnia",
-            "seen_date": "Mon, 07 Dec 2026 12:52:01 +0000",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 8,
-            "quality_score": 11,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -389,32 +351,73 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 28,
+        "score": 29,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 4,
-        "negative_hits": 1,
-        "positive_hits": 1,
-        "trusted_hits": 2,
+        "mentions": 3,
+        "negative_hits": 2,
+        "positive_hits": 0,
+        "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 84,
-        "geopolitical_total": 68,
+        "quality_total": 73,
+        "geopolitical_total": 64,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 4,
-          "x": 0
+          "mastodon": 2,
+          "x": 1
         },
         "category_counts": {
           "government_crisis": 1,
-          "ethnic_tension": 2,
-          "eu_integration": 1
+          "ethnic_tension": 1,
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 4
+          "kosovo": 2,
+          "Koszovó": 1
         },
-        "main_topic": "ethnic_tension",
+        "main_topic": "government_crisis",
         "top_posts": [
+          {
+            "title": "KOSOVO IS MOVING FROM WEAPONS PROCUREMENT TOWARDS TOTAL DEFENCE The war in Ukraine has changed the meaning of defence preparedness: money does not guarantee access to military supp",
+            "text": "KOSOVO IS MOVING FROM WEAPONS PROCUREMENT TOWARDS TOTAL DEFENCE The war in Ukraine has changed the meaning of defence preparedness: money does not guarantee access to military supplies during a crisis. In an interview published on 13 December, Prime Minister Albin Kurti",
+            "url": "https://x.com/i/web/status/2132448015407296724",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-14T12:10:00.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 30,
+            "quality_score": 31,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "North Kosovo’s Serb Mayors Face Sanctions for Not Appointing Minority Deputies https:// balkaninsight.com/2026/12/08/n orth-kosovos-serb-mayors-face-sanctions-for-not-appointing-minority-deputies/bi/",
@@ -443,69 +446,6 @@
             ],
             "geopolitical_score": 25,
             "quality_score": 30,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Agenzia Nova: Kosovo-Ue: Kos, e' giunto momento discutere con Stati membri status Paese candidato 07 dic 14:06 - (Agenzia Nova) - E' giunto il momento di avviare un confronto tra gli Stati membri dell'Unione europea sul riconoscimento dello... (Alt) Kosovo-EU: Kos, it’s time to discuss with member states the status of a candidate country. Dec 7 14:06 - (Agen",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117745307877170960",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Mon, 07 Dec 2026 13:40:15 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 1
-            },
-            "event_category": "ethnic_tension",
-            "event_categories": [
-              {
-                "category": "ethnic_tension",
-                "hits": 1,
-                "weight": 10
-              },
-              {
-                "category": "eu_integration",
-                "hits": 2,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 23,
-            "quality_score": 26,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Agenzia Nova: Kosovo: Kurti, Ue riconosca nostri progressi e conceda status di candidato 07 dic 14:09 - (Agenzia Nova) - L'Unione europea deve riconoscere i progressi compiuti dal Kosovo nell'ultimo decennio e concedere al Paese... (Alt) Kosovo: Kurti, EU recognize our progress and grant candidate status 14 Dec 14:09 - (Agenzia Nova) - The European Union mus",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117745229039916270",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Mon, 07 Dec 2026 13:20:13 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "eu_integration",
-            "event_categories": [
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 11,
-            "quality_score": 16,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
@@ -547,30 +487,77 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 6,
+        "score": 13,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 1,
+        "mentions": 2,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 18,
-        "geopolitical_total": 13,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 42,
+        "geopolitical_total": 36,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
-          "government_crisis": 1
+          "government_crisis": 1,
+          "security": 1
         },
         "tag_counts": {
-          "montenegro": 1
+          "montenegro": 1,
+          "Montenegró": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
+          {
+            "title": "🚨 Montenegro 🇲🇪 special police are raiding the villa complex of Azerbaijani billionaire Telman Ismailov near Podgorica. Russia 🇷🇺 wants him for allegedly ordering two murders, but ",
+            "text": "🚨 Montenegro 🇲🇪 special police are raiding the villa complex of Azerbaijani billionaire Telman Ismailov near Podgorica. Russia 🇷🇺 wants him for allegedly ordering two murders, but Montenegro 🇲🇪 granted him political asylum in 2021. Yugoslavia Montenegro 🇲🇪 Ismailov",
+            "url": "https://x.com/i/web/status/2132401652808437954",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-14T09:05:46.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "migration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 23,
+            "quality_score": 24,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "Orbán is gone, but Montenegro could still pay the price for his veto tactics https://www. euronews.com/2026/12/10/orban- is-gone-but-montenegro-could-still-pay-the-price-for-his-veto-tactics # Euronews # news # europa # Montenegro",
@@ -606,26 +593,215 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 0,
-        "level": "low",
+        "score": 26,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 0,
-        "negative_hits": 0,
-        "positive_hits": 0,
+        "mentions": 5,
+        "negative_hits": 1,
+        "positive_hits": 2,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 0,
-        "geopolitical_total": 0,
+        "engagement_total": 28,
+        "raw_engagement_total": 28,
+        "quality_total": 61,
+        "geopolitical_total": 56,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 0
+          "x": 5
         },
-        "category_counts": {},
-        "tag_counts": {},
-        "main_topic": "nincs adat",
-        "top_posts": []
+        "category_counts": {
+          "foreign_influence": 2,
+          "government_crisis": 2,
+          "security": 1
+        },
+        "tag_counts": {
+          "Észak-Macedónia": 5
+        },
+        "main_topic": "foreign_influence",
+        "top_posts": [
+          {
+            "title": "Interesting interview with ex-U.S. ambassador to North Macedonia 🇲🇰 Aggeler, who was recalled by the Trump administration before the end of her mandate. She advises the government ",
+            "text": "Interesting interview with ex-U.S. ambassador to North Macedonia 🇲🇰 Aggeler, who was recalled by the Trump administration before the end of her mandate. She advises the government to enact the constitutional changes to put the ball back in the EU's court:",
+            "url": "https://x.com/i/web/status/2132416899925614740",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-14T10:06:21.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 17,
+            "quality_score": 18,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 3,
+            "raw_engagement": 3,
+            "metrics": {
+              "likes": 2,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Former North Macedonia PM Gruevski seeks U.S. sanctions relief through a $1.1 million legal deal North Macedonia media have publicly questioned how he is able to finance the campai",
+            "text": "Former North Macedonia PM Gruevski seeks U.S. sanctions relief through a $1.1 million legal deal North Macedonia media have publicly questioned how he is able to finance the campaign",
+            "url": "https://x.com/i/web/status/2132467740560556319",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-14T13:28:23.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 13,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Among the many Hanukkah celebrations held across Europe last week, the Jewish community of North Macedonia brought together government officials, diplomats and religious leaders in",
+            "text": "Among the many Hanukkah celebrations held across Europe last week, the Jewish community of North Macedonia brought together government officials, diplomats and religious leaders in Skopje. Jewish community President Pepo Levi, Skopje Mayor Orce Gjorgjievski and representatives",
+            "url": "https://x.com/i/web/status/2132442121755898097",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-14T11:46:35.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 9
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 22,
+            "raw_engagement": 22,
+            "metrics": {
+              "likes": 18,
+              "reposts": 2,
+              "replies": 2,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "A large amount of cocaine was found overnight in a car at the Tabanovce crossing, entering North Macedonia 🇲🇰 from Serbia 🇷🇸. Police are raiding several locations nationwide, hunti",
+            "text": "A large amount of cocaine was found overnight in a car at the Tabanovce crossing, entering North Macedonia 🇲🇰 from Serbia 🇷🇸. Police are raiding several locations nationwide, hunting others linked to the case. Yugoslavia NorthMacedonia 🇲🇰 Serbia 🇷🇸 BalkanRoute",
+            "url": "https://x.com/i/web/status/2132402253009178691",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-14T09:08:09.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "PM of North Macedonia offers the deepest condolences to all those suffering in Baric, Serbia🇷🇸. The loss of life, more than thousand injured, and the scale of destruction is devast",
+            "text": "PM of North Macedonia offers the deepest condolences to all those suffering in Baric, Serbia🇷🇸. The loss of life, more than thousand injured, and the scale of destruction is devastating. The Government of 🇲🇰 joined the first responders and offered its support to those in need.",
+            "url": "https://x.com/i/web/status/2132406603991453932",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-14T09:25:27.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Szerbia": 1
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          }
+        ]
       }
     },
     {
@@ -635,25 +811,24 @@
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 16,
-        "negative_hits": 12,
-        "positive_hits": 0,
+        "negative_hits": 11,
+        "positive_hits": 1,
         "trusted_hits": 1,
-        "engagement_total": 7,
-        "raw_engagement_total": 7,
-        "quality_total": 449,
-        "geopolitical_total": 403,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 438,
+        "geopolitical_total": 392,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
           "x": 2
         },
         "category_counts": {
-          "government_crisis": 4,
+          "government_crisis": 6,
           "corruption_rule_of_law": 2,
-          "security": 3,
+          "security": 2,
           "foreign_influence": 3,
-          "protest": 3,
-          "ethnic_tension": 1
+          "protest": 3
         },
         "tag_counts": {
           "balkans": 7,
