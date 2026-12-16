@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 18:18 UTC",
+  "updated_at": "2026-12-16 08:31 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,41 +12,38 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 15
+    "collected": 8
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 60,
+        "score": 51,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 16,
-        "negative_hits": 7,
-        "positive_hits": 0,
-        "trusted_hits": 4,
-        "engagement_total": 30,
-        "raw_engagement_total": 30,
-        "quality_total": 357,
-        "geopolitical_total": 310,
+        "mentions": 6,
+        "negative_hits": 3,
+        "positive_hits": 1,
+        "trusted_hits": 3,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 184,
+        "geopolitical_total": 163,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 11,
-          "x": 5
+          "mastodon": 4,
+          "x": 2
         },
         "category_counts": {
-          "foreign_influence": 4,
-          "security": 8,
-          "government_crisis": 2,
-          "ethnic_tension": 1,
-          "protest": 1
+          "foreign_influence": 2,
+          "security": 3,
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkan": 1,
-          "balkans": 1,
-          "serbia": 9,
-          "Szerbia": 3,
-          "Koszovó": 2
+          "serbia": 3,
+          "Szerbia": 1,
+          "Montenegró": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -90,76 +87,54 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🇷🇸🇦🇱 From Belgrade to Tirana, anti-corruption protests are testing the Western Balkans, and exposing the EU’s awkward habit of preferring incumbent strongmen over grassroots democr",
-            "text": "🇷🇸🇦🇱 From Belgrade to Tirana, anti-corruption protests are testing the Western Balkans, and exposing the EU’s awkward habit of preferring incumbent strongmen over grassroots democratic movements. Discover what Serbia’s Student List victory means for Albania, Kosovo, and",
-            "url": "https://x.com/i/web/status/2132869816138502388",
+            "title": "Russia has extended Serbia's gas supply deal for just one month, leaving Belgrade facing fresh energy uncertainty as its presidential race narrows. Greece's Predator spyware scanda",
+            "text": "Russia has extended Serbia's gas supply deal for just one month, leaving Belgrade facing fresh energy uncertainty as its presidential race narrows. Greece's Predator spyware scandal has sparked renewed demands for Prime Minister Kyriakos Mitsotakis to resign, while Slovenia's NLB",
+            "url": "https://x.com/i/web/status/2132973390189191435",
             "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-15T16:06:05.000Z",
-            "matched_countries": [
-              "Szerbia",
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Szerbia": 5,
-              "Albánia": 5,
-              "Koszovó": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 35,
-            "quality_score": 36,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 2,
-            "raw_engagement": 2,
-            "metrics": {
-              "likes": 1,
-              "reposts": 1,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "",
-            "text": "🟡 Industrial Sabotage / Explosion | 7/10 🇷🇸 Factory explosions near Belgrade - Defense Minister does not rule out sabotage Serbian Defense Minister Bratislav Gašić has not ruled out the possibility that explosions at a factory near Belgrade were the result of sabotage. Only a small number of employees were present at the facility at the time of the incident.",
-            "url": "https://social.vir.group/@analytics/117773117333309527",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sat, 12 Dec 2026 11:32:34 +0000",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-15T22:57:39.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 6
+              "Szerbia": 5
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "security",
-                "hits": 3,
+                "category": "government_crisis",
+                "hits": 2,
                 "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
-            "geopolitical_score": 27,
-            "quality_score": 30,
-            "source_reliability": 3,
+            "geopolitical_score": 42,
+            "quality_score": 43,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -196,12 +171,41 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "A Serbian explosives supplier to NATO arms makers has blown up. Sabotage not ruled out. Labour promised six munitions factories 18 months ago. Not a spade in the ground. Burnham wa",
-            "text": "A Serbian explosives supplier to NATO arms makers has blown up. Sabotage not ruled out. Labour promised six munitions factories 18 months ago. Not a spade in the ground. Burnham warns of war within 1000 days, then flip-flops on Russia at the G20 dressed like he doesn't care.",
-            "url": "https://x.com/i/web/status/2132901172117987672",
+            "title": "",
+            "text": "RaiNews: Esplosione nella fabbrica a Baric, il giorno dopo: le immagini dal drone della città distrutta Salito il bilancio delle vittime, due ritrovate stamane tra le macerie della fabbrica a sudovest di Belgrado. Mobilitato l'intero paese. Gli inquirenti indagano: nessuna ipotesi esclusa. Si muove la macchina degli aiuti nazionali e balcanici Explosion in t",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117779403693292648",
+            "source": "mastodon",
+            "tag": "balkan",
+            "seen_date": "Sun, 13 Dec 2026 14:11:16 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 4
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 16,
+            "quality_score": 19,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "The fiery destruction of a Serbian explosives factory leaves NATO with just one major producer -- the Nitro-Chem plant in Poland. The situation exposes a strategic bottleneck for t",
+            "text": "The fiery destruction of a Serbian explosives factory leaves NATO with just one major producer -- the Nitro-Chem plant in Poland. The situation exposes a strategic bottleneck for the alliance as it ramps up artillery production.",
+            "url": "https://x.com/i/web/status/2133099320194879520",
             "source": "x",
             "tag": "Szerbia",
-            "seen_date": "2026-12-15T18:10:41.000Z",
+            "seen_date": "2026-12-16T07:18:03.000Z",
             "matched_countries": [
               "Szerbia"
             ],
@@ -214,22 +218,17 @@
                 "category": "security",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
               }
             ],
-            "geopolitical_score": 24,
-            "quality_score": 28,
+            "geopolitical_score": 13,
+            "quality_score": 17,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 25,
-            "raw_engagement": 25,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
-              "likes": 21,
-              "reposts": 4,
+              "likes": 0,
+              "reposts": 0,
               "replies": 0,
               "quotes": 0
             },
@@ -357,19 +356,20 @@
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 42,
-        "geopolitical_total": 34,
+        "quality_total": 48,
+        "geopolitical_total": 42,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
-          "x": 0
+          "mastodon": 1,
+          "x": 1
         },
         "category_counts": {
           "security": 1,
           "government_crisis": 1
         },
         "tag_counts": {
-          "kosovo": 2
+          "kosovo": 1,
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -403,17 +403,17 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Agenzia Nova: Kosovo-Croazia: presidente Milanovic in visita ufficiale di due giorni 09 dic 09:02 - (Agenzia Nova) - Il presidente croato Zoran Milanovic arriva oggi in Kosovo per una visita ufficiale di due giorni. La prima... (Seb) Kosovo-Croatia: President Milanovic on a two-day official visit December 9, 9:02 - (Agenzia Nova) - Croatian President Zoran M",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117755334531987569",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Wed, 09 Dec 2026 08:10:10 +0000",
+            "title": "Kosovo Prime Minister Albin Kurti met with Daniel J. Lawton, the U.S. Deputy Assistant Secretary of State for European and Eurasian Affairs. Lawton was accompanied by Anu Prattipat",
+            "text": "Kosovo Prime Minister Albin Kurti met with Daniel J. Lawton, the U.S. Deputy Assistant Secretary of State for European and Eurasian Affairs. Lawton was accompanied by Anu Prattipati, Chargé d’Affaires at the U.S. Embassy in Kosovo.",
+            "url": "https://x.com/i/web/status/2133066890880684265",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-16T05:09:11.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 1
+              "Koszovó": 5
             },
             "event_category": "government_crisis",
             "event_categories": [
@@ -421,15 +421,26 @@
                 "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
               }
             ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
+            "geopolitical_score": 17,
+            "quality_score": 18,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -437,28 +448,30 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 19,
-        "level": "low",
+        "score": 22,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 4,
         "negative_hits": 0,
-        "positive_hits": 0,
+        "positive_hits": 1,
         "trusted_hits": 3,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 52,
-        "geopolitical_total": 37,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 63,
+        "geopolitical_total": 47,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 2,
-          "government_crisis": 1
+          "government_crisis": 1,
+          "security": 1
         },
         "tag_counts": {
-          "montenegro": 3
+          "montenegro": 3,
+          "Montenegró": 1
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -552,6 +565,41 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Montenegro 🇲🇪 offers Croatia 🇭🇷 a border deal: Zagreb keeps the land at Prevlaka, Podgorica gets the sea in the Bay of Kotor, making the 2002 interim regime permanent. Croatia 🇭🇷 s",
+            "text": "Montenegro 🇲🇪 offers Croatia 🇭🇷 a border deal: Zagreb keeps the land at Prevlaka, Podgorica gets the sea in the Bay of Kotor, making the 2002 interim regime permanent. Croatia 🇭🇷 says no, not in this form. Yugoslavia Montenegro 🇲🇪 Prevlaka",
+            "url": "https://x.com/i/web/status/2132982537576493103",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-15T23:34:00.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -559,39 +607,38 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 29,
-        "level": "medium",
+        "score": 10,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 1,
-        "positive_hits": 4,
-        "trusted_hits": 2,
-        "engagement_total": 3,
-        "raw_engagement_total": 3,
-        "quality_total": 109,
-        "geopolitical_total": 98,
+        "mentions": 2,
+        "negative_hits": 0,
+        "positive_hits": 0,
+        "trusted_hits": 0,
+        "engagement_total": 6,
+        "raw_engagement_total": 6,
+        "quality_total": 24,
+        "geopolitical_total": 22,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 5
+          "x": 2
         },
         "category_counts": {
           "security": 1,
-          "corruption_rule_of_law": 1,
-          "government_crisis": 3
+          "government_crisis": 1
         },
         "tag_counts": {
-          "Észak-Macedónia": 5
+          "Észak-Macedónia": 2
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
           {
-            "title": "NORTH MACEDONIA IS CONTRIBUTING TO NATO DETERRENCE BEYOND THE BALKANS North Macedonia's NATO membership is becoming more significant as the Alliance increasingly relies on smaller ",
-            "text": "NORTH MACEDONIA IS CONTRIBUTING TO NATO DETERRENCE BEYOND THE BALKANS North Macedonia's NATO membership is becoming more significant as the Alliance increasingly relies on smaller allies to share the burden of collective defence. On 14 December, Romanian President Nicusor Dan,",
-            "url": "https://x.com/i/web/status/2132897979824554443",
+            "title": "Bulgaria leads procurement of cross-border railway tunnel to North Macedonia dlvr.​it/TWkdG6 Infrastructure RailNews Railfreight RailMarket",
+            "text": "Bulgaria leads procurement of cross-border railway tunnel to North Macedonia dlvr.​it/TWkdG6 Infrastructure RailNews Railfreight RailMarket",
+            "url": "https://x.com/i/web/status/2132962731888353519",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-15T17:58:00.000Z",
+            "seen_date": "2026-12-15T22:15:18.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
@@ -602,62 +649,17 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
               {
-                "category": "eu_integration",
+                "category": "economic_infrastructure",
                 "hits": 1,
-                "weight": 6
+                "weight": 4
               }
             ],
-            "geopolitical_score": 38,
-            "quality_score": 42,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "The Amb. of Greece Yannis Maloukos met with Afrim Gashi President of the Assembly of North Macedonia. Discussion focused on strengthening parliamentary cooperation.He reaffirmed Gr",
-            "text": "The Amb. of Greece Yannis Maloukos met with Afrim Gashi President of the Assembly of North Macedonia. Discussion focused on strengthening parliamentary cooperation.He reaffirmed Greece’s support for EU enlargement to the Western Balkans and North Macedonia’s European perspective.",
-            "url": "https://x.com/i/web/status/2132837998215749983",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-15T13:59:39.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 25,
-            "quality_score": 26,
+            "geopolitical_score": 13,
+            "quality_score": 14,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -671,82 +673,12 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "The OSCE Mission to Skopje, the State Election Commission and the State Commission for the Prevention of Corruption supported two training sessions to help election staff apply int",
-            "text": "The OSCE Mission to Skopje, the State Election Commission and the State Commission for the Prevention of Corruption supported two training sessions to help election staff apply integrity rules and prevent corruption in their everyday work.",
-            "url": "https://x.com/i/web/status/2132862542871752934",
+            "title": "🇹🇷🇲🇰🇪🇺 We are continuing our meetings in Ankara on the second day of the visit by , Deputy Prime Minister and Minister of European Affairs of the Republic of North Macedonia, and h",
+            "text": "🇹🇷🇲🇰🇪🇺 We are continuing our meetings in Ankara on the second day of the visit by , Deputy Prime Minister and Minister of European Affairs of the Republic of North Macedonia, and his accompanying high-level delegation. During the meeting held at our Directorate, we",
+            "url": "https://x.com/i/web/status/2132918828774424907",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-15T15:37:11.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 4
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 20,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "🇲🇰🇬🇷 I met the newly appointed Ambassador of Greece to North Macedonia, , H.E. Ioannis Maloukos. We exchanged views on strengthening bilateral relations, deepening parliamentary co",
-            "text": "🇲🇰🇬🇷 I met the newly appointed Ambassador of Greece to North Macedonia, , H.E. Ioannis Maloukos. We exchanged views on strengthening bilateral relations, deepening parliamentary cooperation and advancing political dialogue. We also discussed North Macedonia’s EU",
-            "url": "https://x.com/i/web/status/2132807572713361461",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-15T11:58:45.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 10,
-            "quality_score": 11,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 2,
-            "raw_engagement": 2,
-            "metrics": {
-              "likes": 2,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "A Middle Finger for the Prime Minister. One gesture, hours of questioning and questions about the limits of political power in North Macedonia. Opinion by Erol Rizaov on IBNA. IBNA",
-            "text": "A Middle Finger for the Prime Minister. One gesture, hours of questioning and questions about the limits of political power in North Macedonia. Opinion by Erol Rizaov on IBNA. IBNA NorthMacedonia FreedomOfExpression",
-            "url": "https://x.com/i/web/status/2132812299681611811",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-15T12:17:32.000Z",
+            "seen_date": "2026-12-15T19:20:51.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
@@ -765,11 +697,11 @@
             "quality_score": 10,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
+            "engagement": 6,
+            "raw_engagement": 6,
             "metrics": {
-              "likes": 0,
-              "reposts": 0,
+              "likes": 4,
+              "reposts": 1,
               "replies": 1,
               "quotes": 0
             },
@@ -784,34 +716,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 22,
-        "negative_hits": 15,
-        "positive_hits": 1,
-        "trusted_hits": 5,
-        "engagement_total": 3,
-        "raw_engagement_total": 3,
-        "quality_total": 652,
-        "geopolitical_total": 587,
+        "mentions": 18,
+        "negative_hits": 12,
+        "positive_hits": 0,
+        "trusted_hits": 3,
+        "engagement_total": 5,
+        "raw_engagement_total": 5,
+        "quality_total": 531,
+        "geopolitical_total": 475,
         "source_counts": {
           "reddit": 0,
           "mastodon": 16,
-          "x": 6
+          "x": 2
         },
         "category_counts": {
           "government_crisis": 8,
-          "corruption_rule_of_law": 2,
+          "corruption_rule_of_law": 3,
           "foreign_influence": 4,
-          "protest": 4,
-          "security": 3,
-          "ethnic_tension": 1
+          "security": 1,
+          "protest": 2
         },
         "tag_counts": {
-          "balkans": 6,
+          "balkans": 7,
           "bosnia": 1,
           "montenegro": 2,
-          "albania": 7,
-          "Koszovó": 2,
-          "Albánia": 4
+          "albania": 6,
+          "Albánia": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -868,51 +798,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Prime Minister Edi Rama has commented on opposition protests and calls for his government to step down, warning that a disruption to the government’s work at this stage could harm ",
-            "text": "Prime Minister Edi Rama has commented on opposition protests and calls for his government to step down, warning that a disruption to the government’s work at this stage could harm Albania’s EU accession process. Albania Rama",
-            "url": "https://x.com/i/web/status/2132887264590278886",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-12-15T17:15:25.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 2,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 50,
-            "quality_score": 51,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -989,34 +874,78 @@
           },
           {
             "title": "",
-            "text": "Repubblica.it: La Russa: “La Costituzione non è antifascista, è per la libertà”. E difende il sostegno a Kiev Il presidente del Senato ad Atreju rivendica il rispetto della destra per la magistratura, ma attacca le decisioni sui centri in Albania. E su Mattarella: “Stima altissima” La Russa: “The Constitution is not anti-fascist, it’s for freedom.” And it de",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117774882045178629",
+            "text": "Day 199 of anti-corruption protest in Tirana, Albania Nis protesta e 199-të kundër qeverisë, qytetarët mblidhen para Kryeministrisë Machine translated: The 199th protest against the government begins, citizens gather in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch",
+            "url": "https://beige.party/@ml/117792342615993094",
             "source": "mastodon",
-            "tag": "albania",
-            "seen_date": "Sat, 12 Dec 2026 19:01:21 +0000",
+            "tag": "balkans",
+            "seen_date": "Tue, 15 Dec 2026 21:01:49 +0000",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
-              "Albánia": 1
+              "Albánia": 5
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              },
               {
                 "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
               }
             ],
-            "geopolitical_score": 35,
-            "quality_score": 40,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 36,
+            "quality_score": 39,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Day 198 of anti-corruption protest in Tirana, Albania Protestuesit mbërrijnë para parlamentit, vijojnë thirrjet e tyre kundër qeverisë Machine translated: Protesters arrive in front of the parliament, continue their calls against the government # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=HKt3ab9-e",
+            "url": "https://beige.party/@ml/117786401423514669",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Mon, 14 Dec 2026 19:50:53 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 36,
+            "quality_score": 39,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
