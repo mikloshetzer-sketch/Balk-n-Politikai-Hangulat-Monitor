@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 20:40 UTC",
+  "updated_at": "2026-12-16 21:02 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,80 +12,41 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 8
+    "collected": 6
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 44,
-        "level": "high",
+        "score": 38,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 7,
+        "mentions": 6,
         "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 2,
-        "raw_engagement_total": 2,
-        "quality_total": 107,
-        "geopolitical_total": 88,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 88,
+        "geopolitical_total": 70,
         "source_counts": {
           "reddit": 0,
           "mastodon": 5,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 2,
-          "security": 4,
-          "protest": 1
+          "security": 2,
+          "protest": 1,
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkan": 1,
           "serbia": 4,
-          "Szerbia": 2
+          "Szerbia": 1
         },
-        "main_topic": "security",
+        "main_topic": "foreign_influence",
         "top_posts": [
-          {
-            "title": "Chinese President Xi Jinping on Monday sent a message of condolence to Aleksandar Cupic, Serbia's acting president, over a deadly Serbian military factory explosion.",
-            "text": "Chinese President Xi Jinping on Monday sent a message of condolence to Aleksandar Cupic, Serbia's acting president, over a deadly Serbian military factory explosion.",
-            "url": "https://x.com/i/web/status/2133289684029890890",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-16T19:54:29.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "RaiNews: Esplosione nella fabbrica a Baric, il giorno dopo: le immagini dal drone della città distrutta Salito il bilancio delle vittime, due ritrovate stamane tra le macerie della fabbrica a sudovest di Belgrado. Mobilitato l'intero paese. Gli inquirenti indagano: nessuna ipotesi esclusa. Si muove la macchina degli aiuti nazionali e balcanici Explosion in t",
@@ -201,6 +162,35 @@
             ],
             "geopolitical_score": 11,
             "quality_score": 14,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Today: Esplosioni in Serbia, almeno 14 morti:\"Due giorni dopo era prevista una spedizione di esplosivi verso l'Ucraina\" Due giorni dopo l’esplosione che ha ucciso almeno 14 persone (e ferito almeno 1800) nella fabbrica serba di esplosivi militari Prva Iskra, dall’impianto sarebbe dovuto partire un carico di 16 tonnellate di pentolite, un alto esplosivo compo",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117796078536439770",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Wed, 16 Dec 2026 12:51:54 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 12,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -360,30 +350,28 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 20,
-        "level": "medium",
+        "score": 16,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 3,
+        "mentions": 2,
         "negative_hits": 1,
-        "positive_hits": 1,
+        "positive_hits": 0,
         "trusted_hits": 1,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 68,
-        "geopolitical_total": 59,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 41,
+        "geopolitical_total": 33,
         "source_counts": {
           "reddit": 0,
           "mastodon": 2,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
           "foreign_influence": 1,
-          "security": 1,
-          "government_crisis": 1
+          "security": 1
         },
         "tag_counts": {
-          "kosovo": 2,
-          "Koszovó": 1
+          "kosovo": 2
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -415,46 +403,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "Kosovo President Justina Shiroka Pula has asked the United States to resume strategic dialogue. She made the request at a meeting with Daniel J. S. S. Embassy in Pristina. The Pres",
-            "text": "Kosovo President Justina Shiroka Pula has asked the United States to resume strategic dialogue. She made the request at a meeting with Daniel J. S. S. Embassy in Pristina. The Presidency announced the meeting on Wednesday.",
-            "url": "https://x.com/i/web/status/2133258346501177847",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-16T17:49:58.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 26,
-            "quality_score": 27,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -718,8 +666,8 @@
         "negative_hits": 13,
         "positive_hits": 1,
         "trusted_hits": 4,
-        "engagement_total": 7,
-        "raw_engagement_total": 7,
+        "engagement_total": 19,
+        "raw_engagement_total": 19,
         "quality_total": 633,
         "geopolitical_total": 572,
         "source_counts": {
