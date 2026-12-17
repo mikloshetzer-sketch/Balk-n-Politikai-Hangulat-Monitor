@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 05:39 UTC",
+  "updated_at": "2026-12-17 12:10 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,40 +12,115 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 7
+    "collected": 12
   },
   "countries": [
     {
       "name": "Szerbia",
       "social_signal": {
-        "score": 43,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 7,
-        "negative_hits": 1,
+        "mentions": 10,
+        "negative_hits": 2,
         "positive_hits": 0,
-        "trusted_hits": 1,
+        "trusted_hits": 2,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 109,
-        "geopolitical_total": 86,
+        "quality_total": 175,
+        "geopolitical_total": 146,
         "source_counts": {
           "reddit": 0,
           "mastodon": 7,
-          "x": 0
+          "x": 3
         },
         "category_counts": {
           "foreign_influence": 3,
-          "government_crisis": 1,
-          "security": 2,
+          "government_crisis": 2,
+          "security": 4,
           "protest": 1
         },
         "tag_counts": {
           "balkan": 1,
-          "serbia": 6
+          "serbia": 6,
+          "Szerbia": 2,
+          "Koszovó": 1
         },
-        "main_topic": "foreign_influence",
+        "main_topic": "security",
         "top_posts": [
+          {
+            "title": "Serbian Parliament Speaker and acting president of state Aleksandar Cupic said on Dec. 16 that he expects to have the name of the person he can nominate as prime minister designate",
+            "text": "Serbian Parliament Speaker and acting president of state Aleksandar Cupic said on Dec. 16 that he expects to have the name of the person he can nominate as prime minister designate on his desk by the morning of Dec. 23.",
+            "url": "https://x.com/i/web/status/2133529178582786088",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-17T11:46:09.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Gen. Wesley Clark, a war criminal and a war profiteer, who made his blody money in Serbian Kosovo, stolen by Albanian Islamic terrorists with the help of NATO bombs. You can deciev",
+            "text": "Gen. Wesley Clark, a war criminal and a war profiteer, who made his blody money in Serbian Kosovo, stolen by Albanian Islamic terrorists with the help of NATO bombs. You can decieve many people for a long time but you can't deceive entire world all the time. Kosovo is Serbia 🇷🇸",
+            "url": "https://x.com/i/web/status/2133517783820276158",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T11:00:53.000Z",
+            "matched_countries": [
+              "Szerbia",
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Albánia": 2,
+              "Koszovó": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 16,
+            "quality_score": 20,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "RaiNews: Esplosione nella fabbrica a Baric, il giorno dopo: le immagini dal drone della città distrutta Salito il bilancio delle vittime, due ritrovate stamane tra le macerie della fabbrica a sudovest di Belgrado. Mobilitato l'intero paese. Gli inquirenti indagano: nessuna ipotesi esclusa. Si muove la macchina degli aiuti nazionali e balcanici Explosion in t",
@@ -105,163 +180,33 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Strage nella fabbrica serba: “Stava per esportare 16 tonnellate di esplosivo destinato all’Ucraina” https://www. ilfattoquotidiano.it/2026/12/1 6/esplosione-baric-serbia-esplosivo-ucraina-notizie/8604613/",
-            "url": "https://www.ilfattoquotidiano.it/2026/12/16/esplosione-baric-serbia-esplosivo-ucraina-notizie/8604613/",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Wed, 16 Dec 2026 14:09:43 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 13,
-            "quality_score": 18,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "A blast killed 14 people at Serbia’s Prva Iskra plant near Belgrade two days before a scheduled shipment of 16 tons of explosives, The Times reports. Czech firm STV Group, which supplies ammunition to Ukraine, was to handle transport, but the Serbian government document cited by The Times did not name the final recipient. Serbian authorities have not ruled o",
-            "url": "https://mstdn.social/@noelreports/117796235200248650",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Wed, 16 Dec 2026 13:31:45 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
-              }
-            ],
-            "geopolitical_score": 12,
-            "quality_score": 15,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "\"The multiple blasts does lean towards sabotage!\" 🤔 From https:// t.me/pravdaGerashchenko_en Director of the explosives factory in # Serbia leans towards sabotage as the cause of the explosion: \"The technology was safe; everything was safe. Simply put, apart from a lightning strike or sabotage, the explosives prepared for our customers could not have caused ",
-            "url": "https://mastodon.online/@kardinal691/117795594731711850",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Wed, 16 Dec 2026 10:48:52 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "protest",
-            "event_categories": [
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 11,
-            "quality_score": 14,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Bosznia-Hercegovina",
-      "social_signal": {
-        "score": 16,
-        "level": "low",
-        "scale": "0-60 risk index",
-        "mentions": 3,
-        "negative_hits": 0,
-        "positive_hits": 2,
-        "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 87,
-        "geopolitical_total": 78,
-        "source_counts": {
-          "reddit": 0,
-          "mastodon": 2,
-          "x": 1
-        },
-        "category_counts": {
-          "foreign_influence": 1,
-          "security": 2
-        },
-        "tag_counts": {
-          "bosnia": 2,
-          "Montenegró": 1
-        },
-        "main_topic": "security",
-        "top_posts": [
-          {
-            "title": "Brussels commits €55 million to strengthening Western Balkan defence The EU approved €22 million in defence assistance for Bosnia and Herzegovina and €33 million for Montenegro on ",
-            "text": "Brussels commits €55 million to strengthening Western Balkan defence The EU approved €22 million in defence assistance for Bosnia and Herzegovina and €33 million for Montenegro on 15 December. The funding will strengthen military capabilities, including cybersecurity and",
-            "url": "https://x.com/i/web/status/2133271943545757921",
+            "title": "The Public Prosecutor’s Office for Organized Crime has confirmed it questioned Caretaker Defense Minister Bratislav Gasic regarding the Dec. 12 explosion that destroyed the Prva Is",
+            "text": "The Public Prosecutor’s Office for Organized Crime has confirmed it questioned Caretaker Defense Minister Bratislav Gasic regarding the Dec. 12 explosion that destroyed the Prva Iskra munitions factory in Baric, near Belgrade.",
+            "url": "https://x.com/i/web/status/2133528987645481143",
             "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-16T18:44:00.000Z",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-17T11:45:24.000Z",
             "matched_countries": [
-              "Bosznia-Hercegovina"
+              "Szerbia"
             ],
             "country_confidence": {
-              "Bosznia-Hercegovina": 2,
-              "Montenegró": 1
+              "Szerbia": 4
             },
             "event_category": "security",
             "event_categories": [
               {
                 "category": "security",
-                "hits": 3,
+                "hits": 1,
                 "weight": 9
               },
               {
-                "category": "eu_integration",
+                "category": "corruption_rule_of_law",
                 "hits": 1,
-                "weight": 6
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
+                "weight": 8
               }
             ],
-            "geopolitical_score": 38,
-            "quality_score": 39,
+            "geopolitical_score": 17,
+            "quality_score": 18,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -273,7 +218,38 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bosznia-Hercegovina",
+      "social_signal": {
+        "score": 10,
+        "level": "low",
+        "scale": "0-60 risk index",
+        "mentions": 2,
+        "negative_hits": 0,
+        "positive_hits": 1,
+        "trusted_hits": 1,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 48,
+        "geopolitical_total": 40,
+        "source_counts": {
+          "reddit": 0,
+          "mastodon": 2,
+          "x": 0
+        },
+        "category_counts": {
+          "foreign_influence": 1,
+          "security": 1
+        },
+        "tag_counts": {
+          "bosnia": 2
+        },
+        "main_topic": "foreign_influence",
+        "top_posts": [
           {
             "title": "",
             "text": "🇧🇦 Western # Balkans ministers and senior officials from the European Commission, # Georgia , # Moldova and # Ukraine met in # Sarajevo on 11 December for the 10th # Transport Community Ministerial Council, chaired by # Bosnia and # Herzegovina . The Council endorsed 2026 reports on transport reforms, # EU legislative alignment and infrastructure development",
@@ -348,33 +324,104 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 24,
-        "level": "medium",
+        "score": 60,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 3,
-        "negative_hits": 1,
-        "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 98,
-        "raw_engagement_total": 98,
-        "quality_total": 60,
-        "geopolitical_total": 51,
+        "mentions": 8,
+        "negative_hits": 5,
+        "positive_hits": 2,
+        "trusted_hits": 2,
+        "engagement_total": 117,
+        "raw_engagement_total": 117,
+        "quality_total": 204,
+        "geopolitical_total": 185,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 2,
-          "x": 1
+          "mastodon": 3,
+          "x": 5
         },
         "category_counts": {
-          "foreign_influence": 1,
-          "security": 1,
-          "government_crisis": 1
+          "security": 4,
+          "foreign_influence": 2,
+          "government_crisis": 2
         },
         "tag_counts": {
-          "kosovo": 2,
-          "Koszovó": 1
+          "kosovo": 3,
+          "Koszovó": 5
         },
-        "main_topic": "foreign_influence",
+        "main_topic": "security",
         "top_posts": [
+          {
+            "title": "",
+            "text": "# israel # palestine # liberia # morocco # kosovo # albania # uganda : # gaza / # uspeaceplan / # externalcontrol / # isf „Liberia is weighing whether to send military personnel to participate in a multinational peacekeeping mission for Gaza backed by US President Donald Trump's # BoardofPeace , and has dispatched an eight-person delegation to Israel to cond",
+            "url": "https://mastodon.social/@Gerd_Brodowski/117801355694989415",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Thu, 17 Dec 2026 11:13:57 +0000",
+            "matched_countries": [
+              "Koszovó",
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Koszovó": 1,
+              "Albánia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 36,
+            "quality_score": 39,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "🇽🇰 Tensions escalated in Kosovo’s parliament. Opposition MP Time Kadriaj threw water at PM Albin Kurti. Former PM Ramush Haradinaj slapped ruling party MP Sali Zyba.",
+            "text": "🇽🇰 Tensions escalated in Kosovo’s parliament. Opposition MP Time Kadriaj threw water at PM Albin Kurti. Former PM Ramush Haradinaj slapped ruling party MP Sali Zyba.",
+            "url": "https://x.com/i/web/status/2133513420150395344",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T10:43:32.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 30,
+            "quality_score": 31,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 113,
+            "raw_engagement": 113,
+            "metrics": {
+              "likes": 77,
+              "reposts": 4,
+              "replies": 24,
+              "quotes": 8
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "Kosovo Serb Sentenced Over 2023 Attack on NATO Peacekeepers https:// balkaninsight.com/2026/12/15/k osovo-serb-sentenced-over-2023-attack-on-nato-peacekeepers/bi/",
@@ -405,69 +452,84 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Kosova’s Prime Minister, Albin Kurti, delivered a history lesson to a seemingly confused opposition MP who attempted to sound philosophical in front of one of the most well-read al",
-            "text": "Kosova’s Prime Minister, Albin Kurti, delivered a history lesson to a seemingly confused opposition MP who attempted to sound philosophical in front of one of the most well-read albanian prime ministers: “Please, do not say ‘Ancient Greece,’ because it did not exist, but ancient",
-            "url": "https://x.com/i/web/status/2133338192858230861",
+            "title": "🚨🇽🇰🇷🇺 DIPLOMATIC ROW ERUPTS: KOSOVO EXPELS TWO UN OFFICIALS AND A RUSSIAN REPRESENTATIVE — MOSCOW FAILS TO SECURE UN SECURITY COUNCIL SUPPORT. Tensions between Kosovo, Russia and t",
+            "text": "🚨🇽🇰🇷🇺 DIPLOMATIC ROW ERUPTS: KOSOVO EXPELS TWO UN OFFICIALS AND A RUSSIAN REPRESENTATIVE — MOSCOW FAILS TO SECURE UN SECURITY COUNCIL SUPPORT. Tensions between Kosovo, Russia and the United Nations are escalating after Pristina ordered three foreign officials to leave the",
+            "url": "https://x.com/i/web/status/2133521600171397514",
             "source": "x",
             "tag": "Koszovó",
-            "seen_date": "2026-12-16T23:07:15.000Z",
+            "seen_date": "2026-12-17T11:16:03.000Z",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 5,
-              "Albánia": 2
+              "Koszovó": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "government_crisis",
-                "hits": 2,
+                "category": "security",
+                "hits": 1,
                 "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 98,
-            "raw_engagement": 98,
-            "metrics": {
-              "likes": 83,
-              "reposts": 2,
-              "replies": 12,
-              "quotes": 1
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "",
-            "text": "Stuttgart (ots) - Auf Antrag der Französischen Republik führen die Generalstaatsanwaltschaft Stuttgart und die Staatsanwaltschaft Stuttgart im Zusammenhang mit einem Handgranatenanschlag am 5. August 2026 in Nancy Rechtshilfeverfahren: Zwei ... https://www. presseportal.de/blaulicht/pm/1 10977/6411454 # Anklage # Behörden # Beweismittel # Deutschland # Ermit",
-            "url": "https://freie-re.de/@blaulicht/117795572232720680",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Wed, 16 Dec 2026 10:43:09 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 1
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
+              },
               {
                 "category": "foreign_influence",
                 "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 8,
-            "quality_score": 11,
-            "source_reliability": 3,
+            "geopolitical_score": 25,
+            "quality_score": 29,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Rule of Law and Good Governance Team + friends at U.S. Embassy Pristina, Kosovo & Kusa Kosovo Networking Event Good company, open conversations & a warm reception ♥️",
+            "text": "Rule of Law and Good Governance Team + friends at U.S. Embassy Pristina, Kosovo & Kusa Kosovo Networking Event Good company, open conversations & a warm reception ♥️",
+            "url": "https://x.com/i/web/status/2133504068895101205",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T10:06:23.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -475,28 +537,30 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 23,
+        "score": 27,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 4,
+        "mentions": 5,
         "negative_hits": 0,
-        "positive_hits": 1,
+        "positive_hits": 2,
         "trusted_hits": 3,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 77,
-        "geopolitical_total": 59,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 94,
+        "geopolitical_total": 75,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "government_crisis": 2,
-          "foreign_influence": 2
+          "foreign_influence": 2,
+          "security": 1
         },
         "tag_counts": {
-          "montenegro": 4
+          "montenegro": 4,
+          "Montenegró": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -566,6 +630,46 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Croatia remains sole obstacle to Montenegro’s EU accession Plenković insists land border must be confirmed under 2002 protocol while urging Podgorica to defer sea delimitation; all",
+            "text": "Croatia remains sole obstacle to Montenegro’s EU accession Plenković insists land border must be confirmed under 2002 protocol while urging Podgorica to defer sea delimitation; all other member states support closing talks",
+            "url": "https://x.com/i/web/status/2133481142414405933",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-17T08:35:17.000Z",
+            "matched_countries": [
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Montenegró": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 16,
+            "quality_score": 17,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 0,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Far-right leader to present his plans for Saxony-Anhalt – Europe live By Jakub Krupa AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state https://www. theguardian.com/world/live/202 6/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-upd",
             "url": "https://rssfeed.media/@guardianfeeds/117789544274793885",
@@ -633,26 +737,66 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 0,
+        "score": 5,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 0,
+        "mentions": 1,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 0,
-        "geopolitical_total": 0,
+        "engagement_total": 14,
+        "raw_engagement_total": 14,
+        "quality_total": 10,
+        "geopolitical_total": 9,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 0
+          "x": 1
         },
-        "category_counts": {},
-        "tag_counts": {},
-        "main_topic": "nincs adat",
-        "top_posts": []
+        "category_counts": {
+          "government_crisis": 1
+        },
+        "tag_counts": {
+          "Észak-Macedónia": 1
+        },
+        "main_topic": "government_crisis",
+        "top_posts": [
+          {
+            "title": "Minister of Foreign Affairs met with Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara.",
+            "text": "Minister of Foreign Affairs met with Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara.",
+            "url": "https://x.com/i/web/status/2133527764443562125",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-17T11:40:32.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 14,
+            "raw_engagement": 14,
+            "metrics": {
+              "likes": 9,
+              "reposts": 4,
+              "replies": 0,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          }
+        ]
       }
     },
     {
@@ -661,29 +805,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 17,
-        "negative_hits": 13,
-        "positive_hits": 1,
+        "mentions": 19,
+        "negative_hits": 14,
+        "positive_hits": 2,
         "trusted_hits": 4,
-        "engagement_total": 28,
-        "raw_engagement_total": 28,
-        "quality_total": 586,
-        "geopolitical_total": 530,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 646,
+        "geopolitical_total": 584,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 15,
+          "mastodon": 17,
           "x": 2
         },
         "category_counts": {
           "government_crisis": 7,
-          "security": 6,
+          "security": 7,
           "foreign_influence": 3,
-          "corruption_rule_of_law": 1
+          "protest": 1,
+          "migration": 1
         },
         "tag_counts": {
           "balkans": 10,
+          "kosovo": 1,
           "montenegro": 3,
-          "albania": 2,
+          "albania": 3,
           "Koszovó": 1,
           "Albánia": 1
         },
