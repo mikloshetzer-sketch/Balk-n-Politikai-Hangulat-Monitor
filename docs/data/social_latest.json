@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:10 UTC",
+  "updated_at": "2026-12-17 12:52 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 11
   },
   "countries": [
     {
@@ -21,74 +21,39 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 10,
-        "negative_hits": 2,
+        "mentions": 9,
+        "negative_hits": 3,
         "positive_hits": 0,
         "trusted_hits": 2,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 175,
-        "geopolitical_total": 146,
+        "quality_total": 142,
+        "geopolitical_total": 114,
         "source_counts": {
           "reddit": 0,
           "mastodon": 7,
-          "x": 3
+          "x": 2
         },
         "category_counts": {
           "foreign_influence": 3,
-          "government_crisis": 2,
+          "government_crisis": 1,
           "security": 4,
           "protest": 1
         },
         "tag_counts": {
           "balkan": 1,
           "serbia": 6,
-          "Szerbia": 2,
-          "Koszovó": 1
+          "Szerbia": 1,
+          "Albánia": 1
         },
         "main_topic": "security",
         "top_posts": [
-          {
-            "title": "Serbian Parliament Speaker and acting president of state Aleksandar Cupic said on Dec. 16 that he expects to have the name of the person he can nominate as prime minister designate",
-            "text": "Serbian Parliament Speaker and acting president of state Aleksandar Cupic said on Dec. 16 that he expects to have the name of the person he can nominate as prime minister designate on his desk by the morning of Dec. 23.",
-            "url": "https://x.com/i/web/status/2133529178582786088",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-17T11:46:09.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 3,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 27,
-            "quality_score": 28,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "Gen. Wesley Clark, a war criminal and a war profiteer, who made his blody money in Serbian Kosovo, stolen by Albanian Islamic terrorists with the help of NATO bombs. You can deciev",
             "text": "Gen. Wesley Clark, a war criminal and a war profiteer, who made his blody money in Serbian Kosovo, stolen by Albanian Islamic terrorists with the help of NATO bombs. You can decieve many people for a long time but you can't deceive entire world all the time. Kosovo is Serbia 🇷🇸",
             "url": "https://x.com/i/web/status/2133517783820276158",
             "source": "x",
-            "tag": "Koszovó",
+            "tag": "Albánia",
             "seen_date": "2026-12-17T11:00:53.000Z",
             "matched_countries": [
               "Szerbia",
@@ -180,17 +145,17 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "The Public Prosecutor’s Office for Organized Crime has confirmed it questioned Caretaker Defense Minister Bratislav Gasic regarding the Dec. 12 explosion that destroyed the Prva Is",
-            "text": "The Public Prosecutor’s Office for Organized Crime has confirmed it questioned Caretaker Defense Minister Bratislav Gasic regarding the Dec. 12 explosion that destroyed the Prva Iskra munitions factory in Baric, near Belgrade.",
-            "url": "https://x.com/i/web/status/2133528987645481143",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-17T11:45:24.000Z",
+            "title": "",
+            "text": "Strage nella fabbrica serba: “Stava per esportare 16 tonnellate di esplosivo destinato all’Ucraina” https://www. ilfattoquotidiano.it/2026/12/1 6/esplosione-baric-serbia-esplosivo-ucraina-notizie/8604613/",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/16/esplosione-baric-serbia-esplosivo-ucraina-notizie/8604613/",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Wed, 16 Dec 2026 14:09:43 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 4
+              "Szerbia": 1
             },
             "event_category": "security",
             "event_categories": [
@@ -198,26 +163,49 @@
                 "category": "security",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
               }
             ],
-            "geopolitical_score": 17,
+            "geopolitical_score": 13,
             "quality_score": 18,
-            "source_reliability": 2,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "A blast killed 14 people at Serbia’s Prva Iskra plant near Belgrade two days before a scheduled shipment of 16 tons of explosives, The Times reports. Czech firm STV Group, which supplies ammunition to Ukraine, was to handle transport, but the Serbian government document cited by The Times did not name the final recipient. Serbian authorities have not ruled o",
+            "url": "https://mstdn.social/@noelreports/117796235200248650",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Wed, 16 Dec 2026 13:31:45 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 6
+            },
+            "event_category": "foreign_influence",
+            "event_categories": [
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 12,
+            "quality_score": 15,
+            "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -324,33 +312,73 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 60,
+        "score": 41,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 8,
-        "negative_hits": 5,
-        "positive_hits": 2,
-        "trusted_hits": 2,
-        "engagement_total": 117,
-        "raw_engagement_total": 117,
-        "quality_total": 204,
-        "geopolitical_total": 185,
+        "mentions": 5,
+        "negative_hits": 2,
+        "positive_hits": 0,
+        "trusted_hits": 1,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 129,
+        "geopolitical_total": 116,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 5
+          "x": 2
         },
         "category_counts": {
-          "security": 4,
-          "foreign_influence": 2,
+          "security": 2,
+          "foreign_influence": 1,
           "government_crisis": 2
         },
         "tag_counts": {
           "kosovo": 3,
-          "Koszovó": 5
+          "Koszovó": 2
         },
         "main_topic": "security",
         "top_posts": [
+          {
+            "title": "WATCH | A brawl erupted in Kosovo’s parliament after opposition lawmaker Ramush Haradinaj slapped ruling-party MP Salih Zyba. Footage shows water being thrown towards Prime Ministe",
+            "text": "WATCH | A brawl erupted in Kosovo’s parliament after opposition lawmaker Ramush Haradinaj slapped ruling-party MP Salih Zyba. Footage shows water being thrown towards Prime Minister Albin Kurti before Haradinaj strikes Zyba during the session in Pristina.",
+            "url": "https://x.com/i/web/status/2133538814656397786",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T12:24:27.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 9
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 38,
+            "quality_score": 39,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "# israel # palestine # liberia # morocco # kosovo # albania # uganda : # gaza / # uspeaceplan / # externalcontrol / # isf „Liberia is weighing whether to send military personnel to participate in a multinational peacekeeping mission for Gaza backed by US President Donald Trump's # BoardofPeace , and has dispatched an eight-person delegation to Israel to cond",
@@ -388,41 +416,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🇽🇰 Tensions escalated in Kosovo’s parliament. Opposition MP Time Kadriaj threw water at PM Albin Kurti. Former PM Ramush Haradinaj slapped ruling party MP Sali Zyba.",
-            "text": "🇽🇰 Tensions escalated in Kosovo’s parliament. Opposition MP Time Kadriaj threw water at PM Albin Kurti. Former PM Ramush Haradinaj slapped ruling party MP Sali Zyba.",
-            "url": "https://x.com/i/web/status/2133513420150395344",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-17T10:43:32.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 3,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 30,
-            "quality_score": 31,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 113,
-            "raw_engagement": 113,
-            "metrics": {
-              "likes": 77,
-              "reposts": 4,
-              "replies": 24,
-              "quotes": 8
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Kosovo Serb Sentenced Over 2023 Attack on NATO Peacekeepers https:// balkaninsight.com/2026/12/15/k osovo-serb-sentenced-over-2023-attack-on-nato-peacekeepers/bi/",
             "url": "https://balkaninsight.com/2026/12/15/kosovo-serb-sentenced-over-2023-attack-on-nato-peacekeepers/bi/",
@@ -452,81 +445,65 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🚨🇽🇰🇷🇺 DIPLOMATIC ROW ERUPTS: KOSOVO EXPELS TWO UN OFFICIALS AND A RUSSIAN REPRESENTATIVE — MOSCOW FAILS TO SECURE UN SECURITY COUNCIL SUPPORT. Tensions between Kosovo, Russia and t",
-            "text": "🚨🇽🇰🇷🇺 DIPLOMATIC ROW ERUPTS: KOSOVO EXPELS TWO UN OFFICIALS AND A RUSSIAN REPRESENTATIVE — MOSCOW FAILS TO SECURE UN SECURITY COUNCIL SUPPORT. Tensions between Kosovo, Russia and the United Nations are escalating after Pristina ordered three foreign officials to leave the",
-            "url": "https://x.com/i/web/status/2133521600171397514",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-17T11:16:03.000Z",
+            "title": "",
+            "text": "Stuttgart (ots) - Auf Antrag der Französischen Republik führen die Generalstaatsanwaltschaft Stuttgart und die Staatsanwaltschaft Stuttgart im Zusammenhang mit einem Handgranatenanschlag am 5. August 2026 in Nancy Rechtshilfeverfahren: Zwei ... https://www. presseportal.de/blaulicht/pm/1 10977/6411454 # Anklage # Behörden # Beweismittel # Deutschland # Ermit",
+            "url": "https://freie-re.de/@blaulicht/117795572232720680",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Wed, 16 Dec 2026 10:43:09 +0000",
             "matched_countries": [
               "Koszovó"
             ],
             "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 25,
-            "quality_score": 29,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Rule of Law and Good Governance Team + friends at U.S. Embassy Pristina, Kosovo & Kusa Kosovo Networking Event Good company, open conversations & a warm reception ♥️",
-            "text": "Rule of Law and Good Governance Team + friends at U.S. Embassy Pristina, Kosovo & Kusa Kosovo Networking Event Good company, open conversations & a warm reception ♥️",
-            "url": "https://x.com/i/web/status/2133504068895101205",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-17T10:06:23.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
+              "Koszovó": 1
             },
             "event_category": "foreign_influence",
             "event_categories": [
               {
                 "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 27,
-            "quality_score": 28,
-            "source_reliability": 2,
+            "geopolitical_score": 8,
+            "quality_score": 11,
+            "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "🇽🇰 PM Albin Kurti hit in the head with a bottle cap thrown by opposition MP.",
+            "text": "🇽🇰 PM Albin Kurti hit in the head with a bottle cap thrown by opposition MP.",
+            "url": "https://x.com/i/web/status/2133545097220202903",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T12:49:25.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 4
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
             "metrics": {
-              "likes": 0,
+              "likes": 1,
               "reposts": 0,
-              "replies": 0,
+              "replies": 1,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -537,30 +514,30 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 27,
+        "score": 31,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 5,
+        "mentions": 6,
         "negative_hits": 0,
-        "positive_hits": 2,
+        "positive_hits": 3,
         "trusted_hits": 3,
         "engagement_total": 1,
         "raw_engagement_total": 1,
-        "quality_total": 94,
-        "geopolitical_total": 75,
+        "quality_total": 105,
+        "geopolitical_total": 85,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 1
+          "x": 2
         },
         "category_counts": {
           "government_crisis": 2,
           "foreign_influence": 2,
-          "security": 1
+          "security": 2
         },
         "tag_counts": {
           "montenegro": 4,
-          "Montenegró": 1
+          "Montenegró": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -737,30 +714,69 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 5,
+        "score": 14,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 1,
+        "mentions": 3,
         "negative_hits": 0,
-        "positive_hits": 0,
+        "positive_hits": 1,
         "trusted_hits": 0,
-        "engagement_total": 14,
-        "raw_engagement_total": 14,
-        "quality_total": 10,
-        "geopolitical_total": 9,
+        "engagement_total": 29,
+        "raw_engagement_total": 29,
+        "quality_total": 31,
+        "geopolitical_total": 28,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 1
+          "x": 3
         },
         "category_counts": {
-          "government_crisis": 1
+          "security": 1,
+          "government_crisis": 2
         },
         "tag_counts": {
-          "Észak-Macedónia": 1
+          "Montenegró": 1,
+          "Észak-Macedónia": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
+          {
+            "title": "Defence Attaché Lt Col Denise McMahon joined fellow Defence Attachés and members of the Army of the Republic of North Macedonia in a tree-planting initiative in the Strachinci area",
+            "text": "Defence Attaché Lt Col Denise McMahon joined fellow Defence Attachés and members of the Army of the Republic of North Macedonia in a tree-planting initiative in the Strachinci area of Skopska Crna Gora. The initiative, organised in cooperation with National Forests, supports",
+            "url": "https://x.com/i/web/status/2133542645632737513",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-17T12:39:40.000Z",
+            "matched_countries": [
+              "Észak-Macedónia",
+              "Montenegró"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Montenegró": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 10,
+            "quality_score": 11,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "Minister of Foreign Affairs met with Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara.",
             "text": "Minister of Foreign Affairs met with Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara.",
@@ -786,13 +802,48 @@
             "quality_score": 10,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 14,
-            "raw_engagement": 14,
+            "engagement": 24,
+            "raw_engagement": 24,
             "metrics": {
-              "likes": 9,
-              "reposts": 4,
-              "replies": 0,
+              "likes": 17,
+              "reposts": 5,
+              "replies": 1,
               "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Turkish Foreign Minister Hakan Fidan meets Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara",
+            "text": "Turkish Foreign Minister Hakan Fidan meets Bekim Sali, First Deputy Prime Minister and Minister for European Affairs of North Macedonia, in Ankara",
+            "url": "https://x.com/i/web/status/2133536858856681767",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-17T12:16:41.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 5,
+            "raw_engagement": 5,
+            "metrics": {
+              "likes": 5,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
             },
             "quality": "x_api_filtered"
           }
@@ -805,22 +856,22 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 19,
+        "mentions": 20,
         "negative_hits": 14,
         "positive_hits": 2,
         "trusted_hits": 4,
         "engagement_total": 1,
         "raw_engagement_total": 1,
-        "quality_total": 646,
-        "geopolitical_total": 584,
+        "quality_total": 671,
+        "geopolitical_total": 608,
         "source_counts": {
           "reddit": 0,
           "mastodon": 17,
-          "x": 2
+          "x": 3
         },
         "category_counts": {
           "government_crisis": 7,
-          "security": 7,
+          "security": 8,
           "foreign_influence": 3,
           "protest": 1,
           "migration": 1
@@ -830,10 +881,9 @@
           "kosovo": 1,
           "montenegro": 3,
           "albania": 3,
-          "Koszovó": 1,
-          "Albánia": 1
+          "Albánia": 3
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
