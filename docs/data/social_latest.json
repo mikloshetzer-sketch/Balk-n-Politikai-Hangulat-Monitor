@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 22:00 UTC",
+  "updated_at": "2026-12-18 03:21 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 10
+    "collected": 17
   },
   "countries": [
     {
@@ -21,29 +21,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 14,
-        "negative_hits": 2,
-        "positive_hits": 4,
-        "trusted_hits": 5,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 289,
-        "geopolitical_total": 243,
+        "mentions": 17,
+        "negative_hits": 6,
+        "positive_hits": 5,
+        "trusted_hits": 7,
+        "engagement_total": 17,
+        "raw_engagement_total": 17,
+        "quality_total": 385,
+        "geopolitical_total": 330,
         "source_counts": {
           "reddit": 0,
           "mastodon": 10,
-          "x": 4
+          "x": 7
         },
         "category_counts": {
-          "foreign_influence": 5,
+          "foreign_influence": 6,
           "security": 4,
-          "government_crisis": 5
+          "government_crisis": 5,
+          "eu_integration": 1,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkan": 1,
           "serbia": 8,
           "kosovo": 1,
-          "Szerbia": 4
+          "Szerbia": 7
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -87,6 +89,126 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "In Brussels’ vocabulary, \"flexibility\" over Growth Plan loans usually masks political conditions, from sanctions to Serbia’s resources and territorial integrity. Serbian citizens f",
+            "text": "In Brussels’ vocabulary, \"flexibility\" over Growth Plan loans usually masks political conditions, from sanctions to Serbia’s resources and territorial integrity. Serbian citizens fought for rule of law and free media on their own, not for conditional EU tranches.",
+            "url": "https://x.com/i/web/status/2133753606855704979",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-18T02:37:57.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "corruption_rule_of_law",
+            "event_categories": [
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 30,
+            "quality_score": 31,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Former Serbian president Aleksandar Vucic was elected president of the Serbian Progressive Party (SNS) on Thursday, returning to the helm of the former ruling party and pledging sw",
+            "text": "Former Serbian president Aleksandar Vucic was elected president of the Serbian Progressive Party (SNS) on Thursday, returning to the helm of the former ruling party and pledging sweeping reforms following its recent parliamentary election defeat. Serbia",
+            "url": "https://x.com/i/web/status/2133756826646966651",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-18T02:50:45.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 9
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 28,
+            "quality_score": 29,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "What sort of reassurance? Feels like voting out Vucic and having industries supplying Ukraine weaponry might get some unexplained disasters? Feels like NATO might be about to expan",
+            "text": "What sort of reassurance? Feels like voting out Vucic and having industries supplying Ukraine weaponry might get some unexplained disasters? Feels like NATO might be about to expand more, or the EU. Putin will say that's an attack?",
+            "url": "https://x.com/i/web/status/2133744917985759481",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-18T02:03:26.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 25,
+            "quality_score": 29,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "The sanctions package introduces a further 163 listings and activates the visa ban for current and former # Russian combatants. ▪️ The # EU is imposing asset freezes on six more # Russian banks, in addition to the more than 160 already under sanctions. # Brussels is also banning transactions with a further 63 # Russian credit and financial institutions, as w",
             "url": "https://mastodon.online/@kardinal691/117801748610408578",
@@ -114,110 +236,6 @@
             ],
             "geopolitical_score": 25,
             "quality_score": 28,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "New Government, Old Strategy: Russia Backs the Student List with a UN Initiative Against Kosovo Russia’s announced initiative in the United Nations Security Council (UNSC) to put a",
-            "text": "New Government, Old Strategy: Russia Backs the Student List with a UN Initiative Against Kosovo Russia’s announced initiative in the United Nations Security Council (UNSC) to put an end to what the Russian Ambassador to Belgrade, Aleksandar Botsan-Kharchenko, claims are",
-            "url": "https://x.com/i/web/status/2133682989439627393",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-17T21:57:21.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 25,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "",
-            "text": "In November, Ukraine received medical humanitarian aid worth more than UAH 166 million; UAH 106.7 million from Serbia As of November 30, 2026, under the coordination of the Ministry of Health of Ukraine, more than 18.8 thousand tons of medical humanitarian and charitable aid with a total cost of almost UAH 22.5 billion were received. In particular, during No",
-            "url": "https://piefed.social/c/europe@feddit.org/p/2739874/in-november-ukraine-received-medical-humanitarian-aid-worth-more-than-uah-166-million-u",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Thu, 17 Dec 2026 17:37:13 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 24,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "RaiNews: Esplosione nella fabbrica a Baric, il giorno dopo: le immagini dal drone della città distrutta Salito il bilancio delle vittime, due ritrovate stamane tra le macerie della fabbrica a sudovest di Belgrado. Mobilitato l'intero paese. Gli inquirenti indagano: nessuna ipotesi esclusa. Si muove la macchina degli aiuti nazionali e balcanici Explosion in t",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117779403693292648",
-            "source": "mastodon",
-            "tag": "balkan",
-            "seen_date": "Sun, 13 Dec 2026 14:11:16 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
-              {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 19,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -329,31 +347,169 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 24,
-        "level": "medium",
+        "score": 60,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 3,
-        "negative_hits": 1,
-        "positive_hits": 0,
+        "mentions": 9,
+        "negative_hits": 4,
+        "positive_hits": 2,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 80,
-        "geopolitical_total": 69,
+        "engagement_total": 7,
+        "raw_engagement_total": 7,
+        "quality_total": 296,
+        "geopolitical_total": 279,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 0
+          "x": 6
         },
         "category_counts": {
-          "security": 2,
-          "foreign_influence": 1
+          "security": 3,
+          "foreign_influence": 1,
+          "government_crisis": 3,
+          "ethnic_tension": 2
         },
         "tag_counts": {
-          "kosovo": 3
+          "kosovo": 3,
+          "Koszovó": 6
         },
         "main_topic": "security",
         "top_posts": [
+          {
+            "title": "🚨BREAKING: A police station in Pristina, Kosovo, was set on fire during violent protests demanding the release of former Prime Minister Ramush Haradinaj. Haradinaj was later releas",
+            "text": "🚨BREAKING: A police station in Pristina, Kosovo, was set on fire during violent protests demanding the release of former Prime Minister Ramush Haradinaj. Haradinaj was later released following a court hearing, according to local media. The unrest followed his detention after a",
+            "url": "https://x.com/i/web/status/2133723199720288609",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-18T00:37:08.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 3,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 53,
+            "quality_score": 54,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 3,
+            "raw_engagement": 3,
+            "metrics": {
+              "likes": 2,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🔴KOSOVO 🇽🇰| A fire was set Thursday 17 night at a police station in Pristina, which had been swarmed by a crowd of supporters of former Prime Minister Ramush Haradinaj, arrested ea",
+            "text": "🔴KOSOVO 🇽🇰| A fire was set Thursday 17 night at a police station in Pristina, which had been swarmed by a crowd of supporters of former Prime Minister Ramush Haradinaj, arrested earlier for slapping MP Sali Zyba—a member of the ruling party—during a tense session in Parliament.",
+            "url": "https://x.com/i/web/status/2133753804189278436",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-18T02:38:44.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 49,
+            "quality_score": 50,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 1,
+            "raw_engagement": 1,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Protesters clash with riot police outside a police station in Pristina, demanding the release of former Kosovo Prime Minister Ramush Haradinaj, who was detained for 48 hours follow",
+            "text": "Protesters clash with riot police outside a police station in Pristina, demanding the release of former Kosovo Prime Minister Ramush Haradinaj, who was detained for 48 hours following a brawl in parliament.",
+            "url": "https://x.com/i/web/status/2133698406258217407",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-17T22:58:36.000Z",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 46,
+            "quality_score": 47,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 3,
+            "raw_engagement": 3,
+            "metrics": {
+              "likes": 0,
+              "reposts": 1,
+              "replies": 1,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "",
             "text": "# israel # palestine # liberia # morocco # kosovo # albania # uganda : # gaza / # uspeaceplan / # externalcontrol / # isf „Liberia is weighing whether to send military personnel to participate in a multinational peacekeeping mission for Gaza backed by US President Donald Trump's # BoardofPeace , and has dispatched an eight-person delegation to Israel to cond",
@@ -415,35 +571,6 @@
             "quality_score": 30,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Stuttgart (ots) - Auf Antrag der Französischen Republik führen die Generalstaatsanwaltschaft Stuttgart und die Staatsanwaltschaft Stuttgart im Zusammenhang mit einem Handgranatenanschlag am 5. August 2026 in Nancy Rechtshilfeverfahren: Zwei ... https://www. presseportal.de/blaulicht/pm/1 10977/6411454 # Anklage # Behörden # Beweismittel # Deutschland # Ermit",
-            "url": "https://freie-re.de/@blaulicht/117795572232720680",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Wed, 16 Dec 2026 10:43:09 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 1
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 8,
-            "quality_score": 11,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
@@ -612,30 +739,66 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 5,
+        "score": 10,
         "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 1,
+        "mentions": 2,
         "negative_hits": 0,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 10,
-        "geopolitical_total": 9,
+        "engagement_total": 4,
+        "raw_engagement_total": 4,
+        "quality_total": 20,
+        "geopolitical_total": 18,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 1
+          "x": 2
         },
         "category_counts": {
-          "government_crisis": 1
+          "government_crisis": 2
         },
         "tag_counts": {
-          "Észak-Macedónia": 1
+          "Észak-Macedónia": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
+          {
+            "title": "🇲🇰🇷🇸 North Macedonian Prime Minister Hristijan Mickoski stated that he expects the gas interconnector with Serbia to be operational by the end of 2028. \"Two gas pipeline interconne",
+            "text": "🇲🇰🇷🇸 North Macedonian Prime Minister Hristijan Mickoski stated that he expects the gas interconnector with Serbia to be operational by the end of 2028. \"Two gas pipeline interconnectors are currently under construction—one with Greece and one with Serbia.",
+            "url": "https://x.com/i/web/status/2133720230237008363",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-18T00:25:20.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 9,
+              "Szerbia": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 3,
+            "raw_engagement": 3,
+            "metrics": {
+              "likes": 1,
+              "reposts": 1,
+              "replies": 1,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
           {
             "title": "🇹🇷🇲🇰🇪🇺 We have concluded our intensive and productive programme of visits in Ankara with , Deputy Prime Minister and Minister of European Affairs of the Republic of North Macedonia",
             "text": "🇹🇷🇲🇰🇪🇺 We have concluded our intensive and productive programme of visits in Ankara with , Deputy Prime Minister and Minister of European Affairs of the Republic of North Macedonia, and his accompanying high-level delegation. During our meeting with our Minister of",
@@ -680,32 +843,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 20,
-        "negative_hits": 12,
-        "positive_hits": 3,
-        "trusted_hits": 4,
-        "engagement_total": 82,
-        "raw_engagement_total": 82,
-        "quality_total": 678,
-        "geopolitical_total": 615,
+        "mentions": 19,
+        "negative_hits": 13,
+        "positive_hits": 2,
+        "trusted_hits": 3,
+        "engagement_total": 57,
+        "raw_engagement_total": 57,
+        "quality_total": 664,
+        "geopolitical_total": 605,
         "source_counts": {
           "reddit": 0,
           "mastodon": 17,
-          "x": 3
+          "x": 2
         },
         "category_counts": {
           "protest": 2,
-          "government_crisis": 8,
-          "security": 6,
-          "foreign_influence": 3,
-          "ethnic_tension": 1
+          "government_crisis": 7,
+          "security": 7,
+          "foreign_influence": 3
         },
         "tag_counts": {
           "balkans": 11,
           "kosovo": 1,
           "montenegro": 3,
           "albania": 2,
-          "Albánia": 3
+          "Albánia": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
