@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 03:16 UTC",
+  "updated_at": "2026-12-19 04:56 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 5
+    "collected": 9
   },
   "countries": [
     {
@@ -21,30 +21,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 12,
-        "negative_hits": 4,
+        "mentions": 13,
+        "negative_hits": 5,
         "positive_hits": 3,
         "trusted_hits": 4,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 286,
-        "geopolitical_total": 242,
+        "engagement_total": 4,
+        "raw_engagement_total": 4,
+        "quality_total": 299,
+        "geopolitical_total": 254,
         "source_counts": {
           "reddit": 0,
           "mastodon": 12,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "foreign_influence": 3,
           "security": 4,
           "eu_integration": 1,
           "protest": 1,
-          "government_crisis": 3
+          "government_crisis": 4
         },
         "tag_counts": {
           "balkan": 1,
           "serbia": 9,
-          "kosovo": 2
+          "kosovo": 2,
+          "Szerbia": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -779,24 +780,24 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 17,
-        "negative_hits": 12,
+        "mentions": 21,
+        "negative_hits": 13,
         "positive_hits": 3,
         "trusted_hits": 3,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 591,
-        "geopolitical_total": 536,
+        "engagement_total": 44,
+        "raw_engagement_total": 44,
+        "quality_total": 668,
+        "geopolitical_total": 609,
         "source_counts": {
           "reddit": 0,
           "mastodon": 16,
-          "x": 1
+          "x": 5
         },
         "category_counts": {
           "corruption_rule_of_law": 1,
           "protest": 3,
-          "government_crisis": 5,
-          "security": 6,
+          "government_crisis": 7,
+          "security": 8,
           "foreign_influence": 2
         },
         "tag_counts": {
@@ -804,7 +805,7 @@
           "kosovo": 1,
           "montenegro": 3,
           "albania": 2,
-          "Albánia": 1
+          "Albánia": 5
         },
         "main_topic": "security",
         "top_posts": [
@@ -892,6 +893,51 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Prime Minister Edi Rama attacked the opposition protests, describing them as part of a pressure strategy aimed at sowing fear and uncertainty among citizens.",
+            "text": "Prime Minister Edi Rama attacked the opposition protests, describing them as part of a pressure strategy aimed at sowing fear and uncertainty among citizens.",
+            "url": "https://x.com/i/web/status/2134126380631658975",
+            "source": "x",
+            "tag": "Albánia",
+            "seen_date": "2026-12-19T03:19:13.000Z",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 4
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 46,
+            "quality_score": 47,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Day 200 of anti-corruption protest in Tirana, Albania Edhe në temperatura të ulëta! Protestuesit ndalen tek Drejtoria e Policisë në Tiranë, më pas… Machine translated: Even at low temperatures! The protesters stop at the Police Directorate in Tirana, then... # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/wat",
             "url": "https://beige.party/@ml/117798087627288073",
@@ -947,45 +993,6 @@
             "event_categories": [
               {
                 "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 199 of anti-corruption protest in Tirana, Albania Nis protesta e 199-të kundër qeverisë, qytetarët mblidhen para Kryeministrisë Machine translated: The 199th protest against the government begins, citizens gather in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch",
-            "url": "https://beige.party/@ml/117792342615993094",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Tue, 15 Dec 2026 21:01:49 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
