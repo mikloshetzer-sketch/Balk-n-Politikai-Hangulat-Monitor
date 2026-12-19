@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 04:56 UTC",
+  "updated_at": "2026-12-19 11:19 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 9
+    "collected": 15
   },
   "countries": [
     {
@@ -21,31 +21,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 13,
+        "mentions": 16,
         "negative_hits": 5,
         "positive_hits": 3,
-        "trusted_hits": 4,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 299,
-        "geopolitical_total": 254,
+        "trusted_hits": 5,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 359,
+        "geopolitical_total": 307,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 12,
-          "x": 1
+          "mastodon": 13,
+          "x": 3
         },
         "category_counts": {
+          "security": 5,
           "foreign_influence": 3,
-          "security": 4,
           "eu_integration": 1,
-          "protest": 1,
-          "government_crisis": 4
+          "protest": 2,
+          "government_crisis": 4,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "balkan": 1,
+          "balkan": 2,
           "serbia": 9,
           "kosovo": 2,
-          "Szerbia": 1
+          "Szerbia": 3
         },
         "main_topic": "security",
         "top_posts": [
@@ -157,6 +158,47 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Cracks Emerge Within Serbia’s Student List Before Government Is Even Formed Serbia StudentList SerbianPolitics AleksandarVucic StudentProtests PoliticalCrisis Kosovo Russia Europea",
+            "text": "Cracks Emerge Within Serbia’s Student List Before Government Is Even Formed Serbia StudentList SerbianPolitics AleksandarVucic StudentProtests PoliticalCrisis Kosovo Russia EuropeanUnion WesternBalkans Balkans RadioFreeEurope",
+            "url": "https://x.com/i/web/status/2134213969250247070",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-19T09:07:16.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 6,
+              "Koszovó": 1
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 27,
+            "quality_score": 28,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "In November, Ukraine received medical humanitarian aid worth more than UAH 166 million; UAH 106.7 million from Serbia As of November 30, 2026, under the coordination of the Ministry of Health of Ukraine, more than 18.8 thousand tons of medical humanitarian and charitable aid with a total cost of almost UAH 22.5 billion were received. In particular, during No",
             "url": "https://piefed.social/c/europe@feddit.org/p/2739874/in-november-ukraine-received-medical-humanitarian-aid-worth-more-than-uah-166-million-u",
@@ -184,35 +226,6 @@
             ],
             "geopolitical_score": 21,
             "quality_score": 24,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "RaiNews: Esplosione nella fabbrica a Baric, il giorno dopo: le immagini dal drone della città distrutta Salito il bilancio delle vittime, due ritrovate stamane tra le macerie della fabbrica a sudovest di Belgrado. Mobilitato l'intero paese. Gli inquirenti indagano: nessuna ipotesi esclusa. Si muove la macchina degli aiuti nazionali e balcanici Explosion in t",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117779403693292648",
-            "source": "mastodon",
-            "tag": "balkan",
-            "seen_date": "Sun, 13 Dec 2026 14:11:16 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
-              {
-                "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 19,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -667,29 +680,29 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 10,
-        "level": "low",
+        "score": 21,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 2,
+        "mentions": 4,
         "negative_hits": 0,
         "positive_hits": 1,
         "trusted_hits": 0,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 33,
-        "geopolitical_total": 31,
+        "quality_total": 61,
+        "geopolitical_total": 57,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 2
+          "x": 4
         },
         "category_counts": {
-          "security": 1,
-          "government_crisis": 1
+          "security": 2,
+          "government_crisis": 2
         },
         "tag_counts": {
-          "Koszovó": 1,
-          "Észak-Macedónia": 1
+          "Szerbia": 1,
+          "Észak-Macedónia": 3
         },
         "main_topic": "security",
         "top_posts": [
@@ -698,7 +711,7 @@
             "text": "Brussels has promised €60 million to help Serbia recover from the deadly Barič factory explosions and approved a record €20 million military assistance package for North Macedonia. Albania has closed another EU accession chapter, but Montenegro faces a year-end setback over its",
             "url": "https://x.com/i/web/status/2134036522550628645",
             "source": "x",
-            "tag": "Koszovó",
+            "tag": "Észak-Macedónia",
             "seen_date": "2026-12-18T21:22:10.000Z",
             "matched_countries": [
               "Észak-Macedónia"
@@ -737,12 +750,88 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "Prime Minister Hristijan Mickoski said today, during a briefing with journalists, that the government faces a major financial challenge at the end of the year.",
-            "text": "Prime Minister Hristijan Mickoski said today, during a briefing with journalists, that the government faces a major financial challenge at the end of the year.",
-            "url": "https://x.com/i/web/status/2133965866735718438",
+            "title": "🌱 What does the energy transition mean for workers in coal-dependent regions? Žarko Kraus, President of the SSERI trade union at ESM, speaks about the challenges facing REK Bitola ",
+            "text": "🌱 What does the energy transition mean for workers in coal-dependent regions? Žarko Kraus, President of the SSERI trade union at ESM, speaks about the challenges facing REK Bitola employees as North Macedonia moves away from coal. 🔗Read our reportage:",
+            "url": "https://x.com/i/web/status/2134227242192720252",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-18T16:41:24.000Z",
+            "seen_date": "2026-12-19T10:00:01.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 2,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 17,
+            "quality_score": 18,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "MORE JOBS, LESS SECURITY: THE BALKAN EMPLOYMENT PARADOX 🇲🇰 North Macedonia’s unemployment rate fell from nearly 25% in 2016 to 12.3% in 2024. Yet temporary employment remains wides",
+            "text": "MORE JOBS, LESS SECURITY: THE BALKAN EMPLOYMENT PARADOX 🇲🇰 North Macedonia’s unemployment rate fell from nearly 25% in 2016 to 12.3% in 2024. Yet temporary employment remains widespread: 🇲🇰 North Macedonia: 19% 🇷🇸 Serbia: 18.3% Perhaps the most alarming finding: 97% of",
+            "url": "https://x.com/i/web/status/2134241811371598209",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-19T10:57:54.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "I REMIND THE SLAVS IS ONLY SLAVS The biggest Counterfeiters in the history pof the Balkans are the Slavs of Skopje, wrote the former Prime Minister and current leader of the VMRO-P",
+            "text": "I REMIND THE SLAVS IS ONLY SLAVS The biggest Counterfeiters in the history pof the Balkans are the Slavs of Skopje, wrote the former Prime Minister and current leader of the VMRO-People's Party of Skopje, Ljubco Georgievski in his book \"This is me",
+            "url": "https://x.com/i/web/status/2134215959938306206",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-19T09:15:11.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
@@ -780,24 +869,24 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 21,
-        "negative_hits": 13,
-        "positive_hits": 3,
+        "mentions": 22,
+        "negative_hits": 12,
+        "positive_hits": 2,
         "trusted_hits": 3,
-        "engagement_total": 44,
-        "raw_engagement_total": 44,
-        "quality_total": 668,
-        "geopolitical_total": 609,
+        "engagement_total": 43,
+        "raw_engagement_total": 43,
+        "quality_total": 640,
+        "geopolitical_total": 580,
         "source_counts": {
           "reddit": 0,
           "mastodon": 16,
-          "x": 5
+          "x": 6
         },
         "category_counts": {
           "corruption_rule_of_law": 1,
           "protest": 3,
-          "government_crisis": 7,
-          "security": 8,
+          "government_crisis": 6,
+          "security": 10,
           "foreign_influence": 2
         },
         "tag_counts": {
@@ -805,7 +894,7 @@
           "kosovo": 1,
           "montenegro": 3,
           "albania": 2,
-          "Albánia": 5
+          "Albánia": 6
         },
         "main_topic": "security",
         "top_posts": [
@@ -893,51 +982,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Prime Minister Edi Rama attacked the opposition protests, describing them as part of a pressure strategy aimed at sowing fear and uncertainty among citizens.",
-            "text": "Prime Minister Edi Rama attacked the opposition protests, describing them as part of a pressure strategy aimed at sowing fear and uncertainty among citizens.",
-            "url": "https://x.com/i/web/status/2134126380631658975",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-12-19T03:19:13.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 4
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 46,
-            "quality_score": 47,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Day 200 of anti-corruption protest in Tirana, Albania Edhe në temperatura të ulëta! Protestuesit ndalen tek Drejtoria e Policisë në Tiranë, më pas… Machine translated: Even at low temperatures! The protesters stop at the Police Directorate in Tirana, then... # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/wat",
             "url": "https://beige.party/@ml/117798087627288073",
@@ -993,6 +1037,45 @@
             "event_categories": [
               {
                 "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 36,
+            "quality_score": 39,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Day 199 of anti-corruption protest in Tirana, Albania Nis protesta e 199-të kundër qeverisë, qytetarët mblidhen para Kryeministrisë Machine translated: The 199th protest against the government begins, citizens gather in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch",
+            "url": "https://beige.party/@ml/117792342615993094",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Tue, 15 Dec 2026 21:01:49 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
