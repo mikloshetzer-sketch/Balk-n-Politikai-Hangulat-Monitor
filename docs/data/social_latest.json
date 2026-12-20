@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 04:46 UTC",
+  "updated_at": "2026-12-20 11:28 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 24
+    "collected": 17
   },
   "countries": [
     {
@@ -21,34 +21,113 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 22,
-        "negative_hits": 5,
+        "mentions": 21,
+        "negative_hits": 7,
         "positive_hits": 0,
-        "trusted_hits": 3,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 396,
-        "geopolitical_total": 332,
+        "trusted_hits": 1,
+        "engagement_total": 26,
+        "raw_engagement_total": 26,
+        "quality_total": 403,
+        "geopolitical_total": 346,
         "source_counts": {
           "reddit": 0,
           "mastodon": 17,
-          "x": 5
+          "x": 4
         },
         "category_counts": {
-          "security": 11,
+          "security": 9,
           "foreign_influence": 9,
           "ethnic_tension": 1,
-          "government_crisis": 1
+          "government_crisis": 1,
+          "protest": 1
         },
         "tag_counts": {
           "balkan": 2,
           "serbia": 13,
           "kosovo": 2,
-          "Szerbia": 4,
-          "Koszovó": 1
+          "Szerbia": 4
         },
         "main_topic": "security",
         "top_posts": [
+          {
+            "title": "Russia controls Serbian energy sector, security agencies, church, much of its political establishment. This is the reality of today. So even with Russia conducting an unprecedented",
+            "text": "Russia controls Serbian energy sector, security agencies, church, much of its political establishment. This is the reality of today. So even with Russia conducting an unprecedented terrorist attack in Serbia, it is still possible that Russia will keep its strategic control of",
+            "url": "https://x.com/i/web/status/2134604554133962837",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-20T10:59:19.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 33,
+            "quality_score": 34,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 20,
+            "raw_engagement": 20,
+            "metrics": {
+              "likes": 14,
+              "reposts": 4,
+              "replies": 2,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "",
+            "text": "RE: https:// journa.host/@ScottLucas/117817 085989785645 US intell: # Russia military intell service GRU behind demolition of # Serbia ’s Prva Iskra defense plant on Dec 12, killing 16+ and injuring almost 1,800 Serbian authorities have not cited a cause - Defense Minister: Investigators have not yet ruled out sabotage # Ukraine # UkraineWar",
+            "url": "https://journa.host/@ScottLucas/117817097139926766",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sun, 20 Dec 2026 05:57:13 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 29,
+            "quality_score": 32,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
           {
             "title": "",
             "text": "Maria Popova: \" If russian sabotage is confirmed, I see a counterintuitive implication— russia sees pro-russian societal attitudes as a permissive environment to attack and use for its purposes. Being friendly and obsequious to russia and hoping it would spare you is not a defence strategy. ...\" # Russia # Serbia # Sabotage https://www. nytimes.com/2026/12/1",
@@ -118,87 +197,17 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "OF course, attacks against NATO Romanian ships , French aircraft factories, Serbian explosive factories, ARE LOOKING WEAK.",
-            "text": "OF course, attacks against NATO Romanian ships , French aircraft factories, Serbian explosive factories, ARE LOOKING WEAK.",
-            "url": "https://x.com/i/web/status/2134506382527242401",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-20T04:29:13.000Z",
+            "title": "",
+            "text": "# UkraineWar , Day 1,760: # Russia Behind Blast at # Serbia Defense Plant — US Intelligence # Ukraine # PrvaIskra https:// eaworldview.com/2026/12/ukrain e-war-serbia-russia-behind-blast-at-defense-plant-us-intelligence/",
+            "url": "https://journa.host/@ScottLucas/117817085989785645",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Sun, 20 Dec 2026 05:54:23 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 25,
-            "quality_score": 29,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Serbia exposes how the EU weaponizes sovereignty it once shattered. The same capitals that bombed Belgrade in 1999 without a UN mandate now lecture it on Ukraine’s borders under th",
-            "text": "Serbia exposes how the EU weaponizes sovereignty it once shattered. The same capitals that bombed Belgrade in 1999 without a UN mandate now lecture it on Ukraine’s borders under the banner of European security. Small states are not partners here; they are pressure points, open",
-            "url": "https://x.com/i/web/status/2134488110863921224",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-20T03:16:37.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 22,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "I do think this is a good idea for the new government. I think it was a Netanyahu and Zelenskyy attack. The attack could have been by the other Serbian political party, Israel, Ukr",
-            "text": "I do think this is a good idea for the new government. I think it was a Netanyahu and Zelenskyy attack. The attack could have been by the other Serbian political party, Israel, Ukraine, Iran, I guess possibly Russia. I do not think it’s Russia or Iran because Russia & Iran want",
-            "url": "https://x.com/i/web/status/2134505791101325790",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-20T04:26:52.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
+              "Szerbia": 1
             },
             "event_category": "security",
             "event_categories": [
@@ -214,18 +223,12 @@
               }
             ],
             "geopolitical_score": 20,
-            "quality_score": 21,
-            "source_reliability": 2,
+            "quality_score": 23,
+            "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -233,34 +236,31 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 38,
+        "score": 21,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 3,
         "negative_hits": 1,
-        "positive_hits": 2,
+        "positive_hits": 1,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 138,
-        "geopolitical_total": 124,
+        "quality_total": 75,
+        "geopolitical_total": 64,
         "source_counts": {
           "reddit": 0,
           "mastodon": 3,
-          "x": 3
+          "x": 0
         },
         "category_counts": {
           "foreign_influence": 2,
-          "security": 4
+          "security": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "bosnia": 2,
-          "Szerbia": 1,
-          "Koszovó": 1,
-          "Montenegró": 1
+          "bosnia": 2
         },
-        "main_topic": "security",
+        "main_topic": "foreign_influence",
         "top_posts": [
           {
             "title": "",
@@ -302,47 +302,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Hungarian Prime Minister Péter Magyar has announced that he will visit Kosovo and Sarajevo on Sunday, December 20. He said on X that he will be accompanied by the defense minister ",
-            "text": "Hungarian Prime Minister Péter Magyar has announced that he will visit Kosovo and Sarajevo on Sunday, December 20. He said on X that he will be accompanied by the defense minister and the chief of the General Staff of the Hungarian Armed Forces.",
-            "url": "https://x.com/i/web/status/2134477999441375551",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-20T02:36:26.000Z",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 4,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 27,
-            "quality_score": 28,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "RaiNews: Bosnia-Erzegovina, separatismo e influenza russa: ambasciatrice Castellani sulle sfide dei Balcani Il ruolo che può svolgere l'Italia nel processo di allargamento dell'Unione europea e la tenuta dell'assetto istituzionale bosniaco, a trent'anni dagli accordi di Dayton che posero fine alla guerra Bosnia-Herzegovina, separatism, and Russian influence:",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117814241550330417",
@@ -375,53 +334,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "THE END OF THE SLAVIC BROTHERHOOD MYTH ⚡️⚡️ If reports of Russian GRU involvement in the explosion at Serbia’s military factory are confirmed, Serbia should urgently pursue members",
-            "text": "THE END OF THE SLAVIC BROTHERHOOD MYTH ⚡️⚡️ If reports of Russian GRU involvement in the explosion at Serbia’s military factory are confirmed, Serbia should urgently pursue membership. The same applies to Bosnia and Herzegovina and Kosovo.",
-            "url": "https://x.com/i/web/status/2134508017941139732",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-20T04:35:43.000Z",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 2,
-              "Szerbia": 1,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 24,
-            "quality_score": 25,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -458,30 +370,30 @@
     {
       "name": "Koszovó",
       "social_signal": {
-        "score": 60,
+        "score": 51,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 7,
-        "negative_hits": 5,
+        "mentions": 6,
+        "negative_hits": 3,
         "positive_hits": 0,
         "trusted_hits": 2,
-        "engagement_total": 1,
-        "raw_engagement_total": 1,
-        "quality_total": 148,
-        "geopolitical_total": 127,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 126,
+        "geopolitical_total": 104,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 5,
-          "x": 2
+          "mastodon": 6,
+          "x": 0
         },
         "category_counts": {
-          "protest": 3,
-          "security": 3,
+          "government_crisis": 1,
+          "protest": 2,
+          "security": 2,
           "foreign_influence": 1
         },
         "tag_counts": {
-          "kosovo": 5,
-          "Koszovó": 2
+          "kosovo": 6
         },
         "main_topic": "protest",
         "top_posts": [
@@ -551,41 +463,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Kosovo Police have interviewed five suspects in connection with a physical attack on two people in Prishtina, including LGBTI+ community activist Lend Mustafa.",
-            "text": "Kosovo Police have interviewed five suspects in connection with a physical attack on two people in Prishtina, including LGBTI+ community activist Lend Mustafa.",
-            "url": "https://x.com/i/web/status/2134470395877048559",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-20T02:06:13.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 22,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Pelea entre diputados en Kosovo: detienen a Haradinaj y hay protestas en Pristina https:// es.euronews.com/video/2026/12/ 18/pelea-entre-diputados-en-kosovo-detienen-a-haradinaj-y-hay-protestas-en-pristina # euronews # news # Kosovo # Haradinaj # Pristina",
             "url": "https://twitoot.com/@euronews/117806248190526404",
@@ -642,6 +519,35 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "KOSOVO - ANNIVERSAIRE - Justina Shiroka Pula, un seul veto https:// epocinfo.fr # Anniversaire # EPOC # Kosovo # Pula",
+            "url": "https://epsilon.social/@EpocInfo/117817582896299370",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Sun, 20 Dec 2026 08:00:45 +0000",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 12,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -649,32 +555,31 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 39,
+        "score": 33,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 5,
         "negative_hits": 1,
         "positive_hits": 1,
         "trusted_hits": 3,
-        "engagement_total": 15,
-        "raw_engagement_total": 15,
-        "quality_total": 100,
-        "geopolitical_total": 80,
+        "engagement_total": 33,
+        "raw_engagement_total": 33,
+        "quality_total": 90,
+        "geopolitical_total": 71,
         "source_counts": {
           "reddit": 0,
           "mastodon": 4,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
           "corruption_rule_of_law": 1,
           "government_crisis": 1,
           "foreign_influence": 2,
-          "ethnic_tension": 1,
-          "security": 1
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "montenegro": 4,
-          "Montenegró": 2
+          "Montenegró": 1
         },
         "main_topic": "foreign_influence",
         "top_posts": [
@@ -830,13 +735,13 @@
             "quality_score": 11,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 15,
-            "raw_engagement": 15,
+            "engagement": 33,
+            "raw_engagement": 33,
             "metrics": {
-              "likes": 13,
+              "likes": 23,
               "reposts": 1,
-              "replies": 1,
-              "quotes": 0
+              "replies": 4,
+              "quotes": 5
             },
             "quality": "x_api_filtered"
           }
@@ -849,27 +754,27 @@
         "score": 33,
         "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 1,
+        "mentions": 4,
+        "negative_hits": 2,
         "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 15,
-        "raw_engagement_total": 15,
-        "quality_total": 86,
-        "geopolitical_total": 78,
+        "trusted_hits": 2,
+        "engagement_total": 17,
+        "raw_engagement_total": 17,
+        "quality_total": 78,
+        "geopolitical_total": 68,
         "source_counts": {
           "reddit": 0,
           "mastodon": 0,
-          "x": 5
+          "x": 4
         },
         "category_counts": {
-          "government_crisis": 3,
-          "security": 2
+          "security": 3,
+          "government_crisis": 1
         },
         "tag_counts": {
-          "Észak-Macedónia": 5
+          "Észak-Macedónia": 4
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "It is how mistakes work. Would the warning to prepare for war by vice- Macedonian be possible, if North Macedonia is not a NATO state? Would Russian movements near Finnish and Esto",
@@ -912,35 +817,30 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "🌱 What does the energy transition mean for workers in coal-dependent regions? Žarko Kraus, President of the SSERI trade union at ESM, speaks about the challenges facing REK Bitola ",
-            "text": "🌱 What does the energy transition mean for workers in coal-dependent regions? Žarko Kraus, President of the SSERI trade union at ESM, speaks about the challenges facing REK Bitola employees as North Macedonia moves away from coal. 🔗Read our reportage:",
-            "url": "https://x.com/i/web/status/2134227242192720252",
+            "title": "This silly moo, Radmila Shekerinska, a former councillor and leader of a postage stamp nation ( North Macedonia ) of only 1.8 Million people is now making threats to the most power",
+            "text": "This silly moo, Radmila Shekerinska, a former councillor and leader of a postage stamp nation ( North Macedonia ) of only 1.8 Million people is now making threats to the most powerful Nuclear Power on earth. How did she become deputy leader of NATO? How?",
+            "url": "https://x.com/i/web/status/2134597669645369548",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-19T10:00:01.000Z",
+            "seen_date": "2026-12-20T10:31:58.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
               "Észak-Macedónia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "security",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 2,
-                "weight": 4
               }
             ],
-            "geopolitical_score": 17,
-            "quality_score": 18,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
+            "geopolitical_score": 16,
+            "quality_score": 20,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
             "engagement": 0,
             "raw_engagement": 0,
             "metrics": {
@@ -977,10 +877,10 @@
             "quality_score": 11,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 11,
-            "raw_engagement": 11,
+            "engagement": 13,
+            "raw_engagement": 13,
             "metrics": {
-              "likes": 11,
+              "likes": 13,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
@@ -1022,41 +922,6 @@
               "quotes": 0
             },
             "quality": "x_api_filtered"
-          },
-          {
-            "title": "I REMIND THE SLAVS IS ONLY SLAVS The biggest Counterfeiters in the history pof the Balkans are the Slavs of Skopje, wrote the former Prime Minister and current leader of the VMRO-P",
-            "text": "I REMIND THE SLAVS IS ONLY SLAVS The biggest Counterfeiters in the history pof the Balkans are the Slavs of Skopje, wrote the former Prime Minister and current leader of the VMRO-People's Party of Skopje, Ljubco Georgievski in his book \"This is me",
-            "url": "https://x.com/i/web/status/2134215959938306206",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-19T09:15:11.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 4
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -1067,24 +932,24 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 25,
-        "negative_hits": 19,
+        "mentions": 22,
+        "negative_hits": 15,
         "positive_hits": 3,
-        "trusted_hits": 3,
-        "engagement_total": 8,
-        "raw_engagement_total": 8,
-        "quality_total": 777,
-        "geopolitical_total": 710,
+        "trusted_hits": 4,
+        "engagement_total": 2,
+        "raw_engagement_total": 2,
+        "quality_total": 730,
+        "geopolitical_total": 663,
         "source_counts": {
           "reddit": 0,
           "mastodon": 18,
-          "x": 7
+          "x": 4
         },
         "category_counts": {
-          "government_crisis": 6,
+          "government_crisis": 7,
           "corruption_rule_of_law": 1,
-          "protest": 6,
-          "security": 9,
+          "protest": 3,
+          "security": 8,
           "foreign_influence": 2,
           "eu_integration": 1
         },
@@ -1093,7 +958,7 @@
           "kosovo": 1,
           "montenegro": 3,
           "albania": 4,
-          "Albánia": 7
+          "Albánia": 4
         },
         "main_topic": "security",
         "top_posts": [
