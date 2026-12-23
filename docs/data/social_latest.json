@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 05:50 UTC",
+  "updated_at": "2026-12-23 12:57 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 15
+    "collected": 16
   },
   "countries": [
     {
@@ -21,71 +21,117 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 12,
-        "negative_hits": 5,
-        "positive_hits": 1,
-        "trusted_hits": 4,
-        "engagement_total": 131,
-        "raw_engagement_total": 1196,
-        "quality_total": 246,
-        "geopolitical_total": 208,
+        "mentions": 21,
+        "negative_hits": 8,
+        "positive_hits": 0,
+        "trusted_hits": 8,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 475,
+        "geopolitical_total": 412,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 8,
-          "x": 4
+          "mastodon": 13,
+          "x": 8
         },
         "category_counts": {
-          "security": 5,
-          "foreign_influence": 4,
-          "government_crisis": 2,
+          "security": 8,
+          "government_crisis": 6,
+          "foreign_influence": 3,
+          "protest": 2,
+          "ethnic_tension": 1,
           "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "serbia": 5,
+          "serbia": 10,
           "kosovo": 1,
-          "Szerbia": 2,
-          "Montenegró": 1,
-          "Észak-Macedónia": 1
+          "Szerbia": 7,
+          "Montenegró": 1
         },
         "main_topic": "security",
         "top_posts": [
           {
-            "title": "Serbia's anti-corruption investigations reached Belgrade City Hall with the detention of Mayor Aleksandar Šapić, as the country prepared for Sunday's presidential election. The Eur",
-            "text": "Serbia's anti-corruption investigations reached Belgrade City Hall with the detention of Mayor Aleksandar Šapić, as the country prepared for Sunday's presidential election. The European Commission expressed concern over intelligence reports suggesting possible Russian involvement",
-            "url": "https://x.com/i/web/status/2135430514991370624",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-22T17:41:23.000Z",
+            "title": "",
+            "text": "Il Fatto Quotidiano: Serbia, l’ex governatore della Banca nazionale Dejan Soskic è il nuovo premier scelto dagli Studenti A due mesi circa dalla stupefacente vittoria alle ultime elezioni parlamentari serbe, la Lista degli Studenti ha scelto il nome del nuovo primo ministro. E ha deciso di affidarsi a uno dei più importanti economisti del Paese: Dejan Soskic",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117835357830521372",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Wed, 23 Dec 2026 11:21:09 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 5
+              "Szerbia": 6,
+              "Koszovó": 1
             },
             "event_category": "government_crisis",
             "event_categories": [
               {
                 "category": "government_crisis",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               },
               {
                 "category": "corruption_rule_of_law",
-                "hits": 2,
+                "hits": 1,
                 "weight": 8
               },
               {
-                "category": "foreign_influence",
+                "category": "eu_integration",
+                "hits": 2,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 64,
+            "quality_score": 69,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "🇷🇸 Serbian police have arrested former Prime Minister Milos Vucevic and eight others in a corruption investigation. Belgrade’s mayor has also been detained, while former President ",
+            "text": "🇷🇸 Serbian police have arrested former Prime Minister Milos Vucevic and eight others in a corruption investigation. Belgrade’s mayor has also been detained, while former President Aleksandar Vucic says he could be next",
+            "url": "https://x.com/i/web/status/2135720258577309793",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-23T12:52:44.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 10
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 40,
-            "quality_score": 44,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 38,
+            "quality_score": 39,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "metrics": {
@@ -136,12 +182,57 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Obliterated by Russia. This is how Russia treats a historical ally. A country that thinks is has ethnic, cultural and religious links to Russia. Russian drone attack caused blast a",
+            "text": "Obliterated by Russia. This is how Russia treats a historical ally. A country that thinks is has ethnic, cultural and religious links to Russia. Russian drone attack caused blast at Serbian explosives factory.",
+            "url": "https://x.com/i/web/status/2135721111228711007",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-23T12:56:07.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2
+            },
+            "event_category": "ethnic_tension",
+            "event_categories": [
+              {
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 30,
+            "quality_score": 31,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
-            "text": "Russian military intelligence appears to have ordered armed drones to hit a Serbian TNT plant, Western officials say. https://www. nytimes.com/2026/12/22/world/e urope/serbia-explosions-russia-drones.html # Ukraine # Russia # Serbia",
-            "url": "https://mastodon.social/@hanse_mina/117832871331059973",
+            "text": "🇷🇺 🇷🇸 # Russia 's military intelligence service is suspected of using drones to orchestrate a massive blast at # Serbia 's Prva Iskra defense plant on Dec. 12, the New York Times reported on Dec. 22, citing Western officials with knowledge of the investigation. https:// kyivindependent.com/russia-sus pected-of-directing-drones-at-serbian-defense-plant-ahead-",
+            "url": "https://mastodon.social/@rvps2001/117834377633851406",
             "source": "mastodon",
             "tag": "serbia",
-            "seen_date": "Wed, 23 Dec 2026 00:48:48 +0000",
+            "seen_date": "Wed, 23 Dec 2026 07:11:52 +0000",
             "matched_countries": [
               "Szerbia"
             ],
@@ -168,77 +259,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Russian Drone Suspected As Cause Of Devastating Serbian Arms Plant Blast Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700. https://www. rferl.org/a/33926004.html # TopNews # News # Moscow # Russia # Serbia",
-            "url": "https://mastodon.social/@top_news/117832612521320925",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Tue, 22 Dec 2026 23:42:59 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 6
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 24,
-            "quality_score": 29,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "On Easter Monday 1999, NATO warplanes fired missiles at international passenger train No. 393 (Belgrade-Skopje) as it crossed the Bistrica Bridge near Grdelica. The explosion and t",
-            "text": "On Easter Monday 1999, NATO warplanes fired missiles at international passenger train No. 393 (Belgrade-Skopje) as it crossed the Bistrica Bridge near Grdelica. The explosion and the ensuing fire killed 55 passengers, among them children, and left dozens seriously injured.",
-            "url": "https://x.com/i/web/status/2135432706276143554",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-22T17:50:06.000Z",
-            "matched_countries": [
-              "Szerbia",
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4,
-              "Észak-Macedónia": 4
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 20,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 120,
-            "raw_engagement": 1185,
-            "metrics": {
-              "likes": 987,
-              "reposts": 173,
-              "replies": 12,
-              "quotes": 13
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -307,16 +327,16 @@
           },
           {
             "title": "",
-            "text": "Agenzia Nova: Bosnia: in vigore nuovo sistema di tracciatura dei carburanti, a rischio le forniture 16 dic 09:57 - (Agenzia Nova) - Circa 150 autocisterne di carburante non potranno entrare oggi in Bosnia Erzegovina a causa delle difficolta'... (Seb) Bosnia: new fuel tracking system in effect, supply at risk Dec 16 09:57 - (Agenzia Nova) - Approximately 150 ",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117795285534661312",
+            "text": "Agenzia Nova: Bosnia: societa' mineraria DpMetals primo esportatore nel 2026, acciaieria Zenica fuori dalla top 10 (2) 23 dic 11:00 - (Agenzia Nova) - Nell'elenco non e' inclusa Koksara Lukavac, un produttore di coke che si era classificato decimo nei primi... (Seb) Bosnia: mining company DpMetals to be the first exporter in 2026, Zenica steel mill outside t",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117835078765572307",
             "source": "mastodon",
             "tag": "bosnia",
-            "seen_date": "Wed, 16 Dec 2026 09:30:14 +0000",
+            "seen_date": "Wed, 23 Dec 2026 10:10:11 +0000",
             "matched_countries": [
               "Bosznia-Hercegovina"
             ],
             "country_confidence": {
-              "Bosznia-Hercegovina": 2
+              "Bosznia-Hercegovina": 1
             },
             "event_category": "foreign_influence",
             "event_categories": [
@@ -344,30 +364,30 @@
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 13,
-        "negative_hits": 3,
+        "negative_hits": 4,
         "positive_hits": 5,
-        "trusted_hits": 4,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 244,
-        "geopolitical_total": 201,
+        "trusted_hits": 5,
+        "engagement_total": 11,
+        "raw_engagement_total": 11,
+        "quality_total": 264,
+        "geopolitical_total": 217,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 11,
-          "x": 2
+          "mastodon": 12,
+          "x": 1
         },
         "category_counts": {
           "security": 6,
+          "protest": 3,
           "corruption_rule_of_law": 1,
           "economic_infrastructure": 1,
           "foreign_influence": 1,
-          "government_crisis": 2,
-          "protest": 2
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkan": 1,
-          "kosovo": 10,
-          "Koszovó": 2
+          "kosovo": 11,
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -406,6 +426,40 @@
             ],
             "geopolitical_score": 39,
             "quality_score": 44,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Kosovo in 2026: Thaci Conviction Stirs Up Protests for Limit to Hague Court’s Powers https:// balkaninsight.com/2026/12/23/k osovo-in-2026-thaci-conviction-stirs-up-protests-for-limit-to-hague-courts-powers/btj/",
+            "url": "https://balkaninsight.com/2026/12/23/kosovo-in-2026-thaci-conviction-stirs-up-protests-for-limit-to-hague-courts-powers/btj/",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Wed, 23 Dec 2026 06:53:02 +0000",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 1
+            },
+            "event_category": "protest",
+            "event_categories": [
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 31,
+            "quality_score": 36,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
@@ -508,35 +562,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Kosovo Court Acquits Wartime Village Massacre Suspect https:// balkaninsight.com/2026/12/22/k osovo-court-acquits-wartime-village-massacre-suspect/btj/",
-            "url": "https://balkaninsight.com/2026/12/22/kosovo-court-acquits-wartime-village-massacre-suspect/btj/",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Tue, 22 Dec 2026 15:19:24 +0000",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 1
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 15,
-            "quality_score": 20,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -544,30 +569,29 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 44,
-        "level": "high",
+        "score": 38,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 7,
+        "mentions": 6,
         "negative_hits": 2,
         "positive_hits": 3,
         "trusted_hits": 1,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 139,
-        "geopolitical_total": 118,
+        "quality_total": 120,
+        "geopolitical_total": 100,
         "source_counts": {
           "reddit": 0,
           "mastodon": 6,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "security": 2,
+          "security": 1,
           "government_crisis": 3,
           "corruption_rule_of_law": 2
         },
         "tag_counts": {
-          "montenegro": 6,
-          "Montenegró": 1
+          "montenegro": 6
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -700,203 +724,20 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Criminal clans and classified intelligence: Montenegro’s security vulnerability On 22 December, Vijesti identified 11 dismissed Montenegrin police officers, including former senior",
-            "text": "Criminal clans and classified intelligence: Montenegro’s security vulnerability On 22 December, Vijesti identified 11 dismissed Montenegrin police officers, including former senior official Dalibor Medojevic, accused of disclosing confidential police information to criminal",
-            "url": "https://x.com/i/web/status/2135465900581310800",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-22T20:02:00.000Z",
+            "title": "",
+            "text": "Agenzia Nova: Montenegro: rinviata seduta su programma Euro model, manca sostegno Partito bosgnacco e gruppi albanesi 21 dic 18:06 - (Agenzia Nova) - E' stata rinviata la seduta del Parlamento montenegrino nella quale si sarebbe dovuto discutere del programma... (Seb) Montenegro: postponed sitting on the Euro model program, lacking support from the Bosniak P",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117825484622557976",
+            "source": "mastodon",
+            "tag": "montenegro",
+            "seen_date": "Mon, 21 Dec 2026 17:30:16 +0000",
             "matched_countries": [
-              "Montenegró"
+              "Montenegró",
+              "Albánia"
             ],
             "country_confidence": {
-              "Montenegró": 4
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 2,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 18,
-            "quality_score": 19,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          }
-        ]
-      }
-    },
-    {
-      "name": "Észak-Macedónia",
-      "social_signal": {
-        "score": 45,
-        "level": "high",
-        "scale": "0-60 risk index",
-        "mentions": 5,
-        "negative_hits": 4,
-        "positive_hits": 1,
-        "trusted_hits": 1,
-        "engagement_total": 129,
-        "raw_engagement_total": 1194,
-        "quality_total": 89,
-        "geopolitical_total": 81,
-        "source_counts": {
-          "reddit": 0,
-          "mastodon": 0,
-          "x": 5
-        },
-        "category_counts": {
-          "government_crisis": 1,
-          "security": 3,
-          "eu_integration": 1
-        },
-        "tag_counts": {
-          "Észak-Macedónia": 5
-        },
-        "main_topic": "security",
-        "top_posts": [
-          {
-            "title": "An organized crime prosecutor in North Macedonia 🇲🇰 was arrested in a Skopje police sting. Faton Azizi — who prosecuted major graft cases — is suspected of taking tens of thousands",
-            "text": "An organized crime prosecutor in North Macedonia 🇲🇰 was arrested in a Skopje police sting. Faton Azizi — who prosecuted major graft cases — is suspected of taking tens of thousands of euros in bribes to influence cases. Yugoslavia NorthMacedonia 🇲🇰 Skopje",
-            "url": "https://x.com/i/web/status/2135497912050450909",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-22T22:09:12.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 9
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 28,
-            "quality_score": 29,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "On Easter Monday 1999, NATO warplanes fired missiles at international passenger train No. 393 (Belgrade-Skopje) as it crossed the Bistrica Bridge near Grdelica. The explosion and t",
-            "text": "On Easter Monday 1999, NATO warplanes fired missiles at international passenger train No. 393 (Belgrade-Skopje) as it crossed the Bistrica Bridge near Grdelica. The explosion and the ensuing fire killed 55 passengers, among them children, and left dozens seriously injured.",
-            "url": "https://x.com/i/web/status/2135432706276143554",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-22T17:50:06.000Z",
-            "matched_countries": [
-              "Szerbia",
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Szerbia": 4,
-              "Észak-Macedónia": 4
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 20,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 120,
-            "raw_engagement": 1185,
-            "metrics": {
-              "likes": 987,
-              "reposts": 173,
-              "replies": 12,
-              "quotes": 13
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Kosovo, North Macedonia and Bosnia and Herzegovina are among the countries that have made little or no progress toward joining the European Union, according to EU Enlargement Commi",
-            "text": "Kosovo, North Macedonia and Bosnia and Herzegovina are among the countries that have made little or no progress toward joining the European Union, according to EU Enlargement Commissioner Marta Kos.",
-            "url": "https://x.com/i/web/status/2135496971573957072",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-22T22:05:28.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Bosznia-Hercegovina": 2,
-              "Koszovó": 1
-            },
-            "event_category": "eu_integration",
-            "event_categories": [
-              {
-                "category": "eu_integration",
-                "hits": 2,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 16,
-            "quality_score": 17,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "Parliament has extended the state of crisis in several areas of North Macedonia because of the high risk of increased migrant arrivals and transit through the country.",
-            "text": "Parliament has extended the state of crisis in several areas of North Macedonia because of the high risk of increased migrant arrivals and transit through the country.",
-            "url": "https://x.com/i/web/status/2135588278820569397",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-23T04:08:17.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5
+              "Montenegró": 4,
+              "Albánia": 2,
+              "Bosznia-Hercegovina": 1
             },
             "event_category": "government_crisis",
             "event_categories": [
@@ -906,8 +747,83 @@
                 "weight": 9
               }
             ],
-            "geopolitical_score": 12,
+            "geopolitical_score": 10,
             "quality_score": 13,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Észak-Macedónia",
+      "social_signal": {
+        "score": 18,
+        "level": "low",
+        "scale": "0-60 risk index",
+        "mentions": 3,
+        "negative_hits": 0,
+        "positive_hits": 0,
+        "trusted_hits": 0,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 53,
+        "geopolitical_total": 50,
+        "source_counts": {
+          "reddit": 0,
+          "mastodon": 0,
+          "x": 3
+        },
+        "category_counts": {
+          "government_crisis": 2,
+          "security": 1
+        },
+        "tag_counts": {
+          "Észak-Macedónia": 3
+        },
+        "main_topic": "government_crisis",
+        "top_posts": [
+          {
+            "title": "🇱🇹 Lithuanian Ambassador presented her Credentials to the President of North Macedonia 🇲🇰 . Discussions focused on EU enlargement, security and strengthening bilateral relations. A",
+            "text": "🇱🇹 Lithuanian Ambassador presented her Credentials to the President of North Macedonia 🇲🇰 . Discussions focused on EU enlargement, security and strengthening bilateral relations. Ambassador thanked North Macedonia for opening its Embassy in Vilnius.",
+            "url": "https://x.com/i/web/status/2135665083900702928",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-23T09:13:29.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 32,
+            "quality_score": 33,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -921,22 +837,22 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "🇹🇷⚡️Türkiye's Baykar has delivered two additional KIZILELMA unmanned combat aircraft to the country's security forces, bringing the total number in service to five. Baykar Chairman",
-            "text": "🇹🇷⚡️Türkiye's Baykar has delivered two additional KIZILELMA unmanned combat aircraft to the country's security forces, bringing the total number in service to five. Baykar Chairman Selçuk Bayraktar announced the upcoming handover during a visit to Skopje, with the delivery",
-            "url": "https://x.com/i/web/status/2135449697011806288",
+            "title": "North Macedonia marked 21 December Turkish Language Education Day with a high-level reception in Skopje attended by President Gordana Siljanovska-Davkova. Speakers highlighted Turk",
+            "text": "North Macedonia marked 21 December Turkish Language Education Day with a high-level reception in Skopje attended by President Gordana Siljanovska-Davkova. Speakers highlighted Turkish-language education, cultural identity and centuries of multicultural coexistence.",
+            "url": "https://x.com/i/web/status/2135707610108006459",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-22T18:57:37.000Z",
+            "seen_date": "2026-12-23T12:02:28.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 4
+              "Észak-Macedónia": 9
             },
-            "event_category": "security",
+            "event_category": "government_crisis",
             "event_categories": [
               {
-                "category": "security",
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               }
@@ -945,11 +861,46 @@
             "quality_score": 10,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 8,
-            "raw_engagement": 8,
+            "engagement": 0,
+            "raw_engagement": 0,
             "metrics": {
-              "likes": 6,
-              "reposts": 2,
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "From January 1, 2027, citizens will pay more for electricity. Prime Minister Hristijan Mickoski says, however, that the price they pay will remain far below the actual market price",
+            "text": "From January 1, 2027, citizens will pay more for electricity. Prime Minister Hristijan Mickoski says, however, that the price they pay will remain far below the actual market price.",
+            "url": "https://x.com/i/web/status/2135703346518389051",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-23T11:45:31.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 4
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 9,
+            "quality_score": 10,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
               "replies": 0,
               "quotes": 0
             },
@@ -964,34 +915,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 19,
-        "negative_hits": 11,
-        "positive_hits": 3,
-        "trusted_hits": 4,
-        "engagement_total": 63,
-        "raw_engagement_total": 63,
-        "quality_total": 525,
-        "geopolitical_total": 467,
+        "mentions": 21,
+        "negative_hits": 12,
+        "positive_hits": 6,
+        "trusted_hits": 7,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 590,
+        "geopolitical_total": 520,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 15,
+          "mastodon": 17,
           "x": 4
         },
         "category_counts": {
           "government_crisis": 8,
           "protest": 3,
           "security": 5,
-          "corruption_rule_of_law": 1,
-          "migration": 1,
-          "ethnic_tension": 1
+          "corruption_rule_of_law": 2,
+          "migration": 3
         },
         "tag_counts": {
           "balkans": 9,
           "kosovo": 1,
           "montenegro": 2,
-          "albania": 3,
-          "Koszovó": 2,
-          "Albánia": 2
+          "albania": 5,
+          "Albánia": 4
         },
         "main_topic": "government_crisis",
         "top_posts": [
