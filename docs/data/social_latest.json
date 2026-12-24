@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:43 UTC",
+  "updated_at": "2026-12-24 22:24 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 13
+    "collected": 15
   },
   "countries": [
     {
@@ -21,30 +21,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 14,
-        "negative_hits": 5,
+        "mentions": 16,
+        "negative_hits": 11,
         "positive_hits": 1,
-        "trusted_hits": 6,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 397,
-        "geopolitical_total": 347,
+        "trusted_hits": 7,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 463,
+        "geopolitical_total": 408,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 12,
-          "x": 2
+          "mastodon": 11,
+          "x": 5
         },
         "category_counts": {
-          "security": 9,
+          "security": 12,
           "foreign_influence": 2,
-          "government_crisis": 3
+          "government_crisis": 1,
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "serbia": 8,
+          "serbia": 7,
           "kosovo": 2,
-          "Szerbia": 2
+          "Szerbia": 4,
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -95,11 +97,55 @@
           },
           {
             "title": "",
-            "text": "⛔️🇷🇸New York Times reports explosions at Serbian factory may have been caused by drones launched by Russian intelligence agents (more) https://www. pravda.com.ua/eng/news/2026/12 /23/8069001/ # Ukraine # Press # Kyiv # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Berlin # Brussels # Serbia # USA # America # France # Germany # UK # US # PACE # Co",
-            "url": "https://mastodon.online/@SocraticEthics/117836410873644725",
+            "text": "https:// youtu.be/eWCwRPSi4J0 ⚡️🇵🇱World News Tonight: Russia accused of violating Christmas ceasefire on day one (TVP World - Polish State Media in English VIDEO) # Ukraine # Press # Kyiv # Netherlands # Poland # Warsaw # Odesa # Lviv # Kharkiv # Vote2028 # Democrats # Kherson # Serbia # BoycottTesla # Musk # ElonMusk # SpaceX # Berlin # Brussels # USA # Ame",
+            "url": "https://mastodon.online/@SocraticEthics/117843478923653195",
             "source": "mastodon",
             "tag": "serbia",
-            "seen_date": "Wed, 23 Dec 2026 15:48:57 +0000",
+            "seen_date": "Thu, 24 Dec 2026 21:46:27 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 43,
+            "quality_score": 46,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "📝Bomb-Loving Friends📝 While Serbian prosecutors are investigating the cause of the explosion in Baric, the West has already found an answer, blaming Russian military intelligence. ",
+            "text": "📝Bomb-Loving Friends📝 While Serbian prosecutors are investigating the cause of the explosion in Baric, the West has already found an answer, blaming Russian military intelligence. American publicist George Zamueli, author of the book \"Bombs for Peace\" about NATO's war against",
+            "url": "https://x.com/i/web/status/2136224385694335450",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-24T22:15:57.000Z",
             "matched_countries": [
               "Szerbia"
             ],
@@ -115,22 +161,23 @@
               },
               {
                 "category": "foreign_influence",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
                 "hits": 1,
-                "weight": 6
+                "weight": 8
               }
             ],
-            "geopolitical_score": 48,
-            "quality_score": 53,
+            "geopolitical_score": 33,
+            "quality_score": 37,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -211,45 +258,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Seems Republican President Donald Trump's good friend is responsible for more evil, this time innocent deaths in Serbia. Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say https://www. nbcnews.com/world/europe/russi an-sabotage-suspected-deadly-blasts-serbian-explosives-plant-sour-rcna616224 # Trussia # Trump # Rus",
-            "url": "https://mastodon.social/@SteveThompson/117838636051173680",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Thu, 24 Dec 2026 01:14:50 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 29,
-            "quality_score": 32,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -257,33 +265,101 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 35,
-        "level": "medium",
+        "score": 60,
+        "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 5,
+        "mentions": 9,
         "negative_hits": 1,
         "positive_hits": 0,
-        "trusted_hits": 1,
+        "trusted_hits": 4,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 107,
-        "geopolitical_total": 90,
+        "quality_total": 245,
+        "geopolitical_total": 210,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 5,
+          "mastodon": 9,
           "x": 0
         },
         "category_counts": {
           "foreign_influence": 2,
-          "security": 1,
-          "government_crisis": 2
+          "security": 4,
+          "government_crisis": 3
         },
         "tag_counts": {
           "balkans": 1,
-          "bosnia": 4
+          "bosnia": 8
         },
-        "main_topic": "foreign_influence",
+        "main_topic": "security",
         "top_posts": [
+          {
+            "title": "",
+            "text": "Domani: Meloni in Bosnia dal contingente italiano: «La pace si difende anche con la forza e ha un costo» La presidente del Consiglio a Sarajevo visita i militari e si collega con i contingenti italiani impegnati all’estero per gli auguri di Natale. Deposta una corona per le vittime dell’incidente in elicottero impegnato nella missione europea Eufor Althea lo",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117841725377454291",
+            "source": "mastodon",
+            "tag": "bosnia",
+            "seen_date": "Thu, 24 Dec 2026 14:20:30 +0000",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 3,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 49,
+            "quality_score": 54,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Today: Meloni in Bosnia dai militari italiani: \"La pace non è una frase scritta sulla carta dei cioccolatini, ma si difende anche con la forza\" Vigilia di Natale in Bosnia-Erzegovina per la presidente del Consiglio Giorgia Meloni, in visita al contingente militare italiano impegnato nella missione europea Eufor Althea. Dalla base militare di Camp Butmir, la ",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117841887417823209",
+            "source": "mastodon",
+            "tag": "bosnia",
+            "seen_date": "Thu, 24 Dec 2026 15:01:42 +0000",
+            "matched_countries": [
+              "Bosznia-Hercegovina"
+            ],
+            "country_confidence": {
+              "Bosznia-Hercegovina": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 40,
+            "quality_score": 45,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
           {
             "title": "",
             "text": "Adnkronos - ultimoratop: Meloni ai militari impegnati nelle missioni internazionali: \"Pace è sacrificio e competenza, si difende anche con la forza\" (Adnkronos) - La premier in Bosnia: \"Una nazione che smette di credere nella propria sicurezza prima o poi rinuncerà anche alla propria libertà\" Meloni to military personnel involved in international missions: “",
@@ -354,22 +430,27 @@
           },
           {
             "title": "",
-            "text": "RaiNews: Meloni in Bosnia, in visita al contingente italiano per gli auguri di Natale La presidente del Consiglio si collegherà in videoconferenza con tutti i Contingenti italiani impegnati all'estero per rivolgere loro e alle rispettive famiglie gli auguri e per esprimere la riconoscenza del Governo Meloni in Bosnia, visit to the Italian contingent for Chri",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117841338014041599",
+            "text": "RaiNews: Meloni visita i militari in Bosnia: \"La pace non è una frase scritta sulla carta di un cioccolatino\" La premier porta gli auguri al contingente italiano presente in Bosnia-Erzegovina nell'ambito della missione europea Eufor Althea e del Nato Headquarters Sarajevo e in videocollegamento con tutti i contingenti italiani impegnati all'estero Meloni vis",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117841806194402895",
             "source": "mastodon",
             "tag": "bosnia",
-            "seen_date": "Thu, 24 Dec 2026 12:41:59 +0000",
+            "seen_date": "Thu, 24 Dec 2026 14:41:03 +0000",
             "matched_countries": [
               "Bosznia-Hercegovina"
             ],
             "country_confidence": {
-              "Bosznia-Hercegovina": 1
+              "Bosznia-Hercegovina": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
               {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
                 "category": "government_crisis",
-                "hits": 2,
+                "hits": 1,
                 "weight": 9
               }
             ],
@@ -377,64 +458,6 @@
             "quality_score": 27,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Primo piano ANSA - ANSA.it: Meloni in Bosnia in visita al contingente italiano Nel messaggio di auguri, la premer ricorda che il \"Natale è un momento importante per la nostra fede, la tradizione, l'identità\" Meloni in Bosnia visits Italian contingent In the birthday greeting, the president recalls that “Christmas is an important time for our faith, tradition",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117841415252976619",
-            "source": "mastodon",
-            "tag": "bosnia",
-            "seen_date": "Thu, 24 Dec 2026 13:01:38 +0000",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 12,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Agenzia Nova: Bosnia: societa' mineraria DpMetals primo esportatore nel 2026, acciaieria Zenica fuori dalla top 10 (2) 23 dic 11:00 - (Agenzia Nova) - Nell'elenco non e' inclusa Koksara Lukavac, un produttore di coke che si era classificato decimo nei primi... (Seb) Bosnia: mining company DpMetals to be the first exporter in 2026, Zenica steel mill outside t",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117835078765572307",
-            "source": "mastodon",
-            "tag": "bosnia",
-            "seen_date": "Wed, 23 Dec 2026 10:10:11 +0000",
-            "matched_countries": [
-              "Bosznia-Hercegovina"
-            ],
-            "country_confidence": {
-              "Bosznia-Hercegovina": 1
-            },
-            "event_category": "foreign_influence",
-            "event_categories": [
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 8,
-            "quality_score": 11,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
@@ -448,21 +471,21 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 16,
+        "mentions": 15,
         "negative_hits": 5,
-        "positive_hits": 4,
+        "positive_hits": 5,
         "trusted_hits": 6,
-        "engagement_total": 4,
-        "raw_engagement_total": 4,
-        "quality_total": 398,
-        "geopolitical_total": 342,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 336,
+        "geopolitical_total": 281,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
-          "x": 2
+          "x": 1
         },
         "category_counts": {
-          "security": 10,
+          "security": 9,
           "economic_infrastructure": 2,
           "protest": 1,
           "corruption_rule_of_law": 1,
@@ -473,51 +496,10 @@
           "balkan": 1,
           "serbia": 1,
           "kosovo": 12,
-          "Koszovó": 2
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
-          {
-            "title": "Kosovo's Special Prosecution has indicted a suspect, I.M., over the 29 May 2023 attack on KFOR troops and police in Zvecan, in which at least 30 peacekeepers were injured, three by",
-            "text": "Kosovo's Special Prosecution has indicted a suspect, I.M., over the 29 May 2023 attack on KFOR troops and police in Zvecan, in which at least 30 peacekeepers were injured, three by gunfire. The case goes to the Basic Court in Pristina. OpenNewsAlbania Kosovo KFOR",
-            "url": "https://x.com/i/web/status/2136094410655801529",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-24T13:39:28.000Z",
-            "matched_countries": [
-              "Koszovó"
-            ],
-            "country_confidence": {
-              "Koszovó": 5,
-              "Albánia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 4,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 47,
-            "quality_score": 48,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
           {
             "title": "",
             "text": "Agi: Mille Babbo Natale corrono a Pristina per aiutare i bimbi malati Cappello rosso e barba bianca: un migliaio di persone vestite da Babbo Natale ha invaso domenica le strade di Pristina, capitale del Kosovo, per partecipare a una corsa di beneficenza a sostegno dei bambini in difficoltà. \"Io sono un vecchio Babbo Natale e lui un piccolo Babbo Natale\", sch",
@@ -667,6 +649,40 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Out now: 2027 Geopolitical Outlook, the first joint Kosovar–Bulgarian strategic assessment by the Institute for Hybrid Warfare Studies “Octopus” and the BIIP. What will shape European security in 2027? Read: https:// biip-varna.github.io/articles/ 2027-geopolitical-outlook-en.html # Kosovo # Bulgaria 🇧🇬🇽🇰",
+            "url": "https://mastodon.social/@dker/117835803932489307",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Wed, 23 Dec 2026 13:14:36 +0000",
+            "matched_countries": [
+              "Koszovó"
+            ],
+            "country_confidence": {
+              "Koszovó": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 20,
+            "quality_score": 23,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -677,30 +693,29 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 11,
+        "mentions": 9,
         "negative_hits": 4,
         "positive_hits": 2,
         "trusted_hits": 2,
-        "engagement_total": 14,
-        "raw_engagement_total": 14,
-        "quality_total": 201,
-        "geopolitical_total": 168,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 172,
+        "geopolitical_total": 141,
         "source_counts": {
           "reddit": 0,
           "mastodon": 9,
-          "x": 2
+          "x": 0
         },
         "category_counts": {
           "eu_integration": 1,
-          "government_crisis": 6,
+          "government_crisis": 4,
           "corruption_rule_of_law": 3,
           "security": 1
         },
         "tag_counts": {
           "balkans": 1,
           "serbia": 1,
-          "montenegro": 7,
-          "Montenegró": 2
+          "montenegro": 7
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -870,50 +885,136 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 11,
-        "level": "low",
+        "score": 26,
+        "level": "medium",
         "scale": "0-60 risk index",
-        "mentions": 2,
-        "negative_hits": 1,
+        "mentions": 4,
+        "negative_hits": 2,
         "positive_hits": 0,
-        "trusted_hits": 0,
+        "trusted_hits": 1,
         "engagement_total": 1,
         "raw_engagement_total": 1,
-        "quality_total": 22,
-        "geopolitical_total": 18,
+        "quality_total": 53,
+        "geopolitical_total": 44,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 1
+          "x": 3
         },
         "category_counts": {
-          "eu_integration": 1,
-          "security": 1
+          "eu_integration": 2,
+          "security": 1,
+          "government_crisis": 1
         },
         "tag_counts": {
           "balkans": 1,
+          "Koszovó": 1,
+          "Montenegró": 1,
           "Észak-Macedónia": 1
         },
         "main_topic": "eu_integration",
         "top_posts": [
           {
-            "title": "North Macedonia 🇲🇰 seized ~47.5 tons of medical cannabis and revoked 12 grower licenses across 43 inspections — a crackdown launched after Serbia 🇷🇸 confiscated 5 tons of marijuana",
-            "text": "North Macedonia 🇲🇰 seized ~47.5 tons of medical cannabis and revoked 12 grower licenses across 43 inspections — a crackdown launched after Serbia 🇷🇸 confiscated 5 tons of marijuana near Kruševac traced across the border. NorthMacedonia 🇲🇰 Serbia 🇷🇸 Yugoslavia",
-            "url": "https://x.com/i/web/status/2135994995660497219",
+            "title": "📊 BALKANVIEW DATA INSIGHT | 01 ONE REGION, DIFFERENT WORLDS How much do Western Balkan citizens trust NATO? 🇽🇰 Kosovo: 82.1% 🇦🇱 Albania: 81.4% 🇲🇰 North Macedonia: 49.9% 🇲🇪 Monteneg",
+            "text": "📊 BALKANVIEW DATA INSIGHT | 01 ONE REGION, DIFFERENT WORLDS How much do Western Balkan citizens trust NATO? 🇽🇰 Kosovo: 82.1% 🇦🇱 Albania: 81.4% 🇲🇰 North Macedonia: 49.9% 🇲🇪 Montenegro: 38.8% 🇧🇦 Bosnia and Herzegovina: 27% 🇷🇸 Serbia: 8.9% The latest RCC SecuriMeter 2026 survey",
+            "url": "https://x.com/i/web/status/2136108002654441536",
             "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-24T07:04:26.000Z",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-24T14:33:29.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
               "Észak-Macedónia": 5,
-              "Szerbia": 1
+              "Bosznia-Hercegovina": 2,
+              "Szerbia": 1,
+              "Koszovó": 1,
+              "Montenegró": 1,
+              "Albánia": 1
             },
             "event_category": "security",
             "event_categories": [
               {
                 "category": "security",
+                "hits": 1,
+                "weight": 9
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 17,
+            "source_reliability": 5,
+            "trusted_source_hint": true,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🕰️ The Balkan Trade Favour That Just Won't Expire: Brussels Seeks a Fifth Extension On paper, this is one of the least dramatic documents the EU produces: a request to the WTO to l",
+            "text": "🕰️ The Balkan Trade Favour That Just Won't Expire: Brussels Seeks a Fifth Extension On paper, this is one of the least dramatic documents the EU produces: a request to the WTO to let the Union keep giving the Western Balkans (Albania, Bosnia, Kosovo, Montenegro, North Macedonia,",
+            "url": "https://x.com/i/web/status/2136175386299937232",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-24T19:01:14.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5,
+              "Bosznia-Hercegovina": 1,
+              "Koszovó": 1,
+              "Montenegró": 1,
+              "Albánia": 1
+            },
+            "event_category": "eu_integration",
+            "event_categories": [
+              {
+                "category": "eu_integration",
+                "hits": 1,
+                "weight": 6
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 14,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "🔴 BREAKING NEWS: Spain declares war on North Macedonia. Spanish Prime Minister Pedro Sánchez: \"Macedonia is Greece; Spain stands in solidarity with Greece's demands in the Balkans.",
+            "text": "🔴 BREAKING NEWS: Spain declares war on North Macedonia. Spanish Prime Minister Pedro Sánchez: \"Macedonia is Greece; Spain stands in solidarity with Greece's demands in the Balkans.\" Spain is forming its war council.",
+            "url": "https://x.com/i/web/status/2136180490281361611",
+            "source": "x",
+            "tag": "Észak-Macedónia",
+            "seen_date": "2026-12-24T19:21:31.000Z",
+            "matched_countries": [
+              "Észak-Macedónia"
+            ],
+            "country_confidence": {
+              "Észak-Macedónia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               }
@@ -925,9 +1026,9 @@
             "engagement": 1,
             "raw_engagement": 1,
             "metrics": {
-              "likes": 0,
+              "likes": 1,
               "reposts": 0,
-              "replies": 1,
+              "replies": 0,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -973,24 +1074,24 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 21,
-        "negative_hits": 14,
+        "mentions": 20,
+        "negative_hits": 13,
         "positive_hits": 6,
         "trusted_hits": 6,
-        "engagement_total": 32,
-        "raw_engagement_total": 32,
-        "quality_total": 633,
-        "geopolitical_total": 568,
+        "engagement_total": 30,
+        "raw_engagement_total": 30,
+        "quality_total": 599,
+        "geopolitical_total": 535,
         "source_counts": {
           "reddit": 0,
           "mastodon": 16,
-          "x": 5
+          "x": 4
         },
         "category_counts": {
-          "corruption_rule_of_law": 2,
-          "government_crisis": 8,
-          "protest": 3,
-          "security": 5,
+          "security": 7,
+          "corruption_rule_of_law": 1,
+          "government_crisis": 7,
+          "protest": 2,
           "migration": 3
         },
         "tag_counts": {
@@ -998,9 +1099,9 @@
           "kosovo": 1,
           "montenegro": 1,
           "albania": 5,
-          "Albánia": 5
+          "Albánia": 4
         },
-        "main_topic": "government_crisis",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
@@ -1048,6 +1149,50 @@
           },
           {
             "title": "",
+            "text": "Day 208 of anti-corruption protest in Tirana, Albania 🇦🇱 🦩 Dita e 208 e protestës kundër qeverisë/ Përplasje mes protestuesve dhe policisë te Kryeministria Machine translated: Day 208 of the protest against the government/Clash between protesters and the police at the Prime Minister's Office Warmer & drier tonight, but it's Xmas Eve and protestors aren't sto",
+            "url": "https://beige.party/@ml/117842660453188999",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Thu, 24 Dec 2026 18:18:18 +0000",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 5
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 2,
+                "weight": 8
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 45,
+            "quality_score": 48,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Day 204 of anti-corruption protest in Tirana, Albania The protestors have been good all along with changing the route to take the protest in front of whichever police station is likely holding arrested (also often beaten & tortured) protestors. Protestuesit mblidhen te Blloku i Sigurisë, thirrje për lirimin e dy të arrestuarve Machine translated: Protesters ",
             "url": "https://beige.party/@ml/117820302433388690",
             "source": "mastodon",
@@ -1086,6 +1231,51 @@
             "quality": "rss_filtered"
           },
           {
+            "title": "Citizens gathered again to protest against the government and Prime Minister Edi Rama on the 208th day of the protest. Incidents occurred during the rally on the boulevard outside ",
+            "text": "Citizens gathered again to protest against the government and Prime Minister Edi Rama on the 208th day of the protest. Incidents occurred during the rally on the boulevard outside the Prime Minister’s Office, as protesters clashed with police.",
+            "url": "https://x.com/i/web/status/2136186053220315386",
+            "source": "x",
+            "tag": "Albánia",
+            "seen_date": "2026-12-24T19:43:38.000Z",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 4
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 2,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 46,
+            "quality_score": 47,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 2,
+            "raw_engagement": 2,
+            "metrics": {
+              "likes": 1,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 1
+            },
+            "quality": "x_api_filtered"
+          },
+          {
             "title": "",
             "text": "Agi: Mille Babbo Natale corrono a Pristina per aiutare i bimbi malati Cappello rosso e barba bianca: un migliaio di persone vestite da Babbo Natale ha invaso domenica le strade di Pristina, capitale del Kosovo, per partecipare a una corsa di beneficenza a sostegno dei bambini in difficoltà. \"Io sono un vecchio Babbo Natale e lui un piccolo Babbo Natale\", sch",
             "url": "https://mastodon.ozioso.online/@ItalianNews/117820020557286114",
@@ -1122,84 +1312,6 @@
             "quality_score": 44,
             "source_reliability": 5,
             "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 204 of anti-corruption protest in Tirana, Albania. 🇦🇱 🦩 Protesta në ditën e saj të 204. Qytetarët janë mbledhur përpara Kryeministrisë Machine translated: Protest on its 204th day. Citizens have gathered in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=mLcr4w",
-            "url": "https://beige.party/@ml/117819838368586172",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sun, 20 Dec 2026 17:34:21 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 203 of anti-corruption protest in Tirana, Albania 🇦🇱 🦩 🔴LIVE | Nis protesta kombëtare në Tiranë, studentët dhe qytetarët mblidhen para Kryeministrisë Machine translated: LIVE | A national protest begins in Tirana, students and citizens gather in front of the Prime Minister's Office # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest ",
-            "url": "https://beige.party/@ml/117813201832887921",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sat, 19 Dec 2026 13:26:35 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 36,
-            "quality_score": 39,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
