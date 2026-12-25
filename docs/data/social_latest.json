@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:34 UTC",
+  "updated_at": "2026-12-25 22:22 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 13
+    "collected": 15
   },
   "countries": [
     {
@@ -21,31 +21,31 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 13,
-        "negative_hits": 6,
+        "mentions": 21,
+        "negative_hits": 7,
         "positive_hits": 1,
-        "trusted_hits": 5,
-        "engagement_total": 120,
-        "raw_engagement_total": 167,
-        "quality_total": 375,
-        "geopolitical_total": 330,
+        "trusted_hits": 9,
+        "engagement_total": 42,
+        "raw_engagement_total": 42,
+        "quality_total": 558,
+        "geopolitical_total": 484,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 11,
-          "x": 2
+          "mastodon": 16,
+          "x": 5
         },
         "category_counts": {
-          "security": 5,
-          "foreign_influence": 3,
-          "government_crisis": 5
+          "security": 10,
+          "foreign_influence": 4,
+          "government_crisis": 7
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 2,
-          "serbia": 5,
+          "serbia": 10,
           "kosovo": 3,
-          "Szerbia": 1,
-          "Koszovó": 1
+          "Szerbia": 2,
+          "Koszovó": 3
         },
         "main_topic": "security",
         "top_posts": [
@@ -140,6 +140,50 @@
           },
           {
             "title": "",
+            "text": "🟡 Military Strike - Attribution Pending | 8/10 🇷🇸 🇷🇺 Explosion at Prva Iskra facility in Serbia - Trump pledges investigation within 24 hours US President Trump stated that the US will have full details about the Prva Iskra explosion within 24 hours but declined to confirm Russian involvement. When asked if Russia was behind the blast, Trump responded: 'I wo",
+            "url": "https://social.vir.group/@analytics/117847862511121432",
+            "source": "mastodon",
+            "tag": "serbia",
+            "seen_date": "Fri, 25 Dec 2026 16:21:15 +0000",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 1
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 34,
+            "quality_score": 37,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
+          },
+          {
+            "title": "",
             "text": "Why would Russia attack its ally Serbia? | DW News Serbia is now seeking international assistance to establish what caused the explosions. Moscow has dismissed speculation about Russian involvement, while Serbian investigators have yet to announce a cause. Why would Russia target a country traditionally regarded as one of its closest allies in Europe? And is",
             "url": "https://beige.party/@ml/117820450054025901",
             "source": "mastodon",
@@ -217,52 +261,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "34 years ago, US President George H. W. Bush delivered the 'Christmas Warning' to Serbia: In the event of conflict in Kosovo caused by Serbian action, the United States will be pre",
-            "text": "34 years ago, US President George H. W. Bush delivered the 'Christmas Warning' to Serbia: In the event of conflict in Kosovo caused by Serbian action, the United States will be prepared to employ military force against Serbia.",
-            "url": "https://x.com/i/web/status/2136425854372839787",
-            "source": "x",
-            "tag": "Koszovó",
-            "seen_date": "2026-12-25T11:36:31.000Z",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 2,
-              "Koszovó": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 29,
-            "quality_score": 30,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 120,
-            "raw_engagement": 167,
-            "metrics": {
-              "likes": 150,
-              "reposts": 12,
-              "replies": 4,
-              "quotes": 1
-            },
-            "quality": "x_api_filtered"
           }
         ]
       }
@@ -476,21 +474,21 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 14,
+        "mentions": 16,
         "negative_hits": 5,
         "positive_hits": 5,
         "trusted_hits": 6,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 325,
-        "geopolitical_total": 271,
+        "quality_total": 345,
+        "geopolitical_total": 289,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
-          "x": 0
+          "x": 2
         },
         "category_counts": {
-          "security": 8,
+          "security": 10,
           "foreign_influence": 2,
           "economic_infrastructure": 2,
           "protest": 1,
@@ -499,7 +497,8 @@
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "kosovo": 12
+          "kosovo": 12,
+          "Koszovó": 2
         },
         "main_topic": "security",
         "top_posts": [
@@ -696,28 +695,27 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 12,
-        "negative_hits": 5,
+        "mentions": 11,
+        "negative_hits": 4,
         "positive_hits": 4,
-        "trusted_hits": 2,
-        "engagement_total": 2,
-        "raw_engagement_total": 2,
-        "quality_total": 222,
-        "geopolitical_total": 184,
+        "trusted_hits": 1,
+        "engagement_total": 3,
+        "raw_engagement_total": 3,
+        "quality_total": 202,
+        "geopolitical_total": 169,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 11,
+          "mastodon": 10,
           "x": 1
         },
         "category_counts": {
           "eu_integration": 3,
           "government_crisis": 4,
-          "corruption_rule_of_law": 4,
+          "corruption_rule_of_law": 3,
           "security": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "serbia": 1,
           "montenegro": 8,
           "albania": 1,
           "Montenegró": 1
@@ -892,35 +890,33 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 36,
-        "level": "medium",
+        "score": 19,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 6,
+        "mentions": 3,
         "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 0,
-        "engagement_total": 25,
-        "raw_engagement_total": 25,
-        "quality_total": 80,
-        "geopolitical_total": 72,
+        "engagement_total": 20,
+        "raw_engagement_total": 20,
+        "quality_total": 50,
+        "geopolitical_total": 45,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 5
+          "x": 2
         },
         "category_counts": {
           "eu_integration": 1,
           "foreign_influence": 1,
-          "ethnic_tension": 1,
-          "security": 2,
-          "government_crisis": 1
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "Koszovó": 1,
-          "Észak-Macedónia": 4
+          "Montenegró": 1,
+          "Észak-Macedónia": 1
         },
-        "main_topic": "security",
+        "main_topic": "eu_integration",
         "top_posts": [
           {
             "title": "Your are great, ! You know that Samuel was Tsar of Bulgaria, his people were Bulgarians, and Gotse Delchev had Bulgarian ethnic background. History should not be distorted in order",
@@ -947,10 +943,10 @@
             "quality_score": 21,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 8,
-            "raw_engagement": 8,
+            "engagement": 19,
+            "raw_engagement": 19,
             "metrics": {
-              "likes": 7,
+              "likes": 18,
               "reposts": 0,
               "replies": 1,
               "quotes": 0
@@ -962,7 +958,7 @@
             "text": "Serbia’s strategic balancing faces a fundamental contradiction over Russia On 23 December, the EU confirmed that Albania, Bosnia and Herzegovina, Montenegro and North Macedonia had aligned with additional sanctions targeting eight individuals and three entities involved in",
             "url": "https://x.com/i/web/status/2136439062580081118",
             "source": "x",
-            "tag": "Koszovó",
+            "tag": "Montenegró",
             "seen_date": "2026-12-25T12:29:00.000Z",
             "matched_countries": [
               "Észak-Macedónia"
@@ -997,110 +993,36 @@
             "quality": "x_api_filtered"
           },
           {
-            "title": "🇰🇿Kazakhstan has appointed new ambassadors to Azerbaijan, Türkiye and North Macedonia following a series of decrees signed by President Kassym-Jomart Tokayev. Yerkebulan Sapiyev wi",
-            "text": "🇰🇿Kazakhstan has appointed new ambassadors to Azerbaijan, Türkiye and North Macedonia following a series of decrees signed by President Kassym-Jomart Tokayev. Yerkebulan Sapiyev will serve as Kazakhstan’s new ambassador to Azerbaijan, Kairat Sarybay will take over the post in",
-            "url": "https://x.com/i/web/status/2136340730209825027",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-25T05:58:16.000Z",
+            "title": "",
+            "text": "Montenegro ends 2026 closest to the EU, with Croatia at the gate Podgorica has provisionally closed 27 of 33 negotiating chapters, but Croatia is blocking four of the remaining six. TLF compares where Montenegro, Albania, Moldova, North Macedonia, Georgia and Armenia stand on the road to the EU. https://www. thelevantfiles.org/2026/12/mon tenegro-ends-2026-c",
+            "url": "https://mastodon.social/@thelevantfiles/117841084438603656",
+            "source": "mastodon",
+            "tag": "balkans",
+            "seen_date": "Thu, 24 Dec 2026 11:37:30 +0000",
             "matched_countries": [
+              "Montenegró",
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 12,
-            "raw_engagement": 12,
-            "metrics": {
-              "likes": 11,
-              "reposts": 1,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "North Macedonia 🇲🇰 may have to buy the land under its own border crossing with Bulgaria 🇧🇬. Built in the 1990s and never used, the Klepalo post was never registered as state land —",
-            "text": "North Macedonia 🇲🇰 may have to buy the land under its own border crossing with Bulgaria 🇧🇬. Built in the 1990s and never used, the Klepalo post was never registered as state land — and two investors recently acquired it. Yugoslavia NorthMacedonia 🇲🇰 Bulgaria 🇧🇬",
-            "url": "https://x.com/i/web/status/2136357940516803022",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-25T07:06:39.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 3,
-            "raw_engagement": 3,
-            "metrics": {
-              "likes": 2,
-              "reposts": 0,
-              "replies": 1,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "The Konjuh Case: Five Tons of Marijuana in Serbia, 47.5 Tons of Cannabis Seized in North Macedonia, and the Removal of 15 Police Officials The largest drug seizure in Serbia's hist",
-            "text": "The Konjuh Case: Five Tons of Marijuana in Serbia, 47.5 Tons of Cannabis Seized in North Macedonia, and the Removal of 15 Police Officials The largest drug seizure in Serbia's history has led to a broader international investigation involving licensed medical cannabis producers,",
-            "url": "https://x.com/i/web/status/2136418581474607175",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-25T11:07:37.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
+              "Montenegró": 5,
               "Észak-Macedónia": 5,
-              "Szerbia": 1
+              "Albánia": 1
             },
-            "event_category": "security",
+            "event_category": "eu_integration",
             "event_categories": [
               {
-                "category": "security",
+                "category": "eu_integration",
                 "hits": 1,
-                "weight": 9
+                "weight": 6
               }
             ],
-            "geopolitical_score": 9,
-            "quality_score": 10,
-            "source_reliability": 2,
+            "geopolitical_score": 6,
+            "quality_score": 9,
+            "source_reliability": 3,
             "trusted_source_hint": false,
-            "engagement": 1,
-            "raw_engagement": 1,
-            "metrics": {
-              "likes": 1,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -1111,33 +1033,35 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 19,
-        "negative_hits": 9,
+        "mentions": 18,
+        "negative_hits": 8,
         "positive_hits": 9,
-        "trusted_hits": 6,
-        "engagement_total": 15,
-        "raw_engagement_total": 15,
-        "quality_total": 524,
-        "geopolitical_total": 459,
+        "trusted_hits": 5,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 487,
+        "geopolitical_total": 427,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 17,
+          "mastodon": 16,
           "x": 2
         },
         "category_counts": {
           "security": 5,
           "corruption_rule_of_law": 1,
-          "government_crisis": 5,
+          "government_crisis": 3,
           "protest": 2,
           "eu_integration": 3,
-          "migration": 3
+          "migration": 3,
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "balkans": 7,
           "kosovo": 1,
           "montenegro": 2,
-          "albania": 7,
-          "Albánia": 2
+          "albania": 6,
+          "Észak-Macedónia": 1,
+          "Albánia": 1
         },
         "main_topic": "security",
         "top_posts": [
