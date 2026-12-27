@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 21:46 UTC",
+  "updated_at": "2026-12-27 22:07 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 16
+    "collected": 19
   },
   "countries": [
     {
@@ -21,21 +21,21 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 25,
-        "negative_hits": 8,
-        "positive_hits": 6,
+        "mentions": 26,
+        "negative_hits": 7,
+        "positive_hits": 5,
         "trusted_hits": 7,
-        "engagement_total": 128,
-        "raw_engagement_total": 128,
-        "quality_total": 611,
-        "geopolitical_total": 536,
+        "engagement_total": 174,
+        "raw_engagement_total": 174,
+        "quality_total": 609,
+        "geopolitical_total": 533,
         "source_counts": {
           "reddit": 0,
           "mastodon": 18,
-          "x": 7
+          "x": 8
         },
         "category_counts": {
-          "government_crisis": 19,
+          "government_crisis": 20,
           "foreign_influence": 2,
           "security": 3,
           "ethnic_tension": 1
@@ -45,7 +45,7 @@
           "balkans": 1,
           "serbia": 13,
           "kosovo": 3,
-          "Szerbia": 2,
+          "Szerbia": 3,
           "Koszovó": 4,
           "Észak-Macedónia": 1
         },
@@ -1067,23 +1067,23 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 18,
-        "negative_hits": 9,
+        "mentions": 19,
+        "negative_hits": 10,
         "positive_hits": 9,
         "trusted_hits": 4,
-        "engagement_total": 24,
-        "raw_engagement_total": 24,
-        "quality_total": 455,
-        "geopolitical_total": 401,
+        "engagement_total": 42,
+        "raw_engagement_total": 42,
+        "quality_total": 492,
+        "geopolitical_total": 437,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
-          "x": 4
+          "x": 5
         },
         "category_counts": {
           "corruption_rule_of_law": 2,
           "security": 2,
-          "government_crisis": 4,
+          "government_crisis": 5,
           "protest": 2,
           "eu_integration": 3,
           "migration": 4,
@@ -1094,7 +1094,7 @@
           "montenegro": 2,
           "albania": 6,
           "Koszovó": 1,
-          "Albánia": 3
+          "Albánia": 4
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -1221,11 +1221,51 @@
             "quality_score": 44,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 8,
-            "raw_engagement": 8,
+            "engagement": 12,
+            "raw_engagement": 12,
             "metrics": {
-              "likes": 7,
-              "reposts": 1,
+              "likes": 8,
+              "reposts": 2,
+              "replies": 2,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Anti-government protesters in Tirana marched on Sunday for the 211th day, demanding PM Edi Rama's resignation and a transitional government. Organisers have called a national rally",
+            "text": "Anti-government protesters in Tirana marched on Sunday for the 211th day, demanding PM Edi Rama's resignation and a transitional government. Organisers have called a national rally for Dec 31. OpenNewsAlbania Albania",
+            "url": "https://x.com/i/web/status/2137304856574480603",
+            "source": "x",
+            "tag": "Albánia",
+            "seen_date": "2026-12-27T21:49:21.000Z",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 9
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 3,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 36,
+            "quality_score": 37,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
               "replies": 0,
               "quotes": 0
             },
@@ -1259,40 +1299,6 @@
             ],
             "geopolitical_score": 28,
             "quality_score": 31,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Day 210 of anti-corruption protest in Tirana, Albania # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=PvZYhNXR0mw",
-            "url": "https://beige.party/@ml/117853451967412098",
-            "source": "mastodon",
-            "tag": "balkans",
-            "seen_date": "Sat, 26 Dec 2026 16:02:43 +0000",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 27,
-            "quality_score": 30,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
