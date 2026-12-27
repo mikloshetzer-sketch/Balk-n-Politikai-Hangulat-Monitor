@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:31 UTC",
+  "updated_at": "2026-12-27 12:26 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 10
+    "collected": 22
   },
   "countries": [
     {
@@ -21,31 +21,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 16,
-        "negative_hits": 3,
-        "positive_hits": 2,
+        "mentions": 28,
+        "negative_hits": 7,
+        "positive_hits": 4,
         "trusted_hits": 3,
-        "engagement_total": 29,
-        "raw_engagement_total": 29,
-        "quality_total": 333,
-        "geopolitical_total": 287,
+        "engagement_total": 7,
+        "raw_engagement_total": 7,
+        "quality_total": 570,
+        "geopolitical_total": 496,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 12,
-          "x": 4
+          "mastodon": 20,
+          "x": 8
         },
         "category_counts": {
-          "foreign_influence": 2,
-          "security": 2,
-          "government_crisis": 11,
+          "foreign_influence": 3,
+          "security": 4,
+          "protest": 1,
+          "government_crisis": 19,
           "ethnic_tension": 1
         },
         "tag_counts": {
           "balkans": 2,
-          "serbia": 7,
+          "serbia": 15,
           "kosovo": 3,
-          "Szerbia": 3,
-          "Koszovó": 1
+          "Szerbia": 6,
+          "Koszovó": 2
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -95,29 +96,31 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Serbia to elect new president after factory blast and political shift Outgoing president Aleksandar Vučić's party has stayed out of the presidential race, citing \"revolutionary terror\" amid a wave of arrests and corruption investigations targeting its members. # EuropeNews https://www. euronews.com/2026/12/26/serbia -holds-presidential-elections-after-factor",
-            "url": "https://mastodon.social/@top_news/117854466609822367",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Sat, 26 Dec 2026 20:20:46 +0000",
+            "title": "Kosovo Defence Minister Ejup Maqedonci said Serbia \"continues to be a source of instability\" in the region, citing Belgrade's unclear foreign policy between the West and Russia, as",
+            "text": "Kosovo Defence Minister Ejup Maqedonci said Serbia \"continues to be a source of instability\" in the region, citing Belgrade's unclear foreign policy between the West and Russia, as Serbs vote today in a snap presidential election. OpenNewsAlbania Kosovo Serbia",
+            "url": "https://x.com/i/web/status/2137125663278612871",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-27T09:57:18.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 9
+              "Szerbia": 5,
+              "Koszovó": 1,
+              "Albánia": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "security",
             "event_categories": [
+              {
+                "category": "security",
+                "hits": 2,
+                "weight": 9
+              },
               {
                 "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 1,
-                "weight": 8
               },
               {
                 "category": "foreign_influence",
@@ -125,13 +128,64 @@
                 "weight": 8
               }
             ],
-            "geopolitical_score": 32,
-            "quality_score": 37,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
+            "geopolitical_score": 39,
+            "quality_score": 40,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
+          },
+          {
+            "title": "Serbia votes for a new president after a stunning opposition victory in October upended Aleksandar Vucic's decade-long grip on power. The ruling SNS is boycotting the election, whi",
+            "text": "Serbia votes for a new president after a stunning opposition victory in October upended Aleksandar Vucic's decade-long grip on power. The ruling SNS is boycotting the election, while security fears linger after deadly blasts at an explosives factory.",
+            "url": "https://x.com/i/web/status/2137158736993022312",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-27T12:08:44.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 5
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 38,
+            "quality_score": 39,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 6,
+            "raw_engagement": 6,
+            "metrics": {
+              "likes": 5,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -212,40 +266,6 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "'Why Would It Be Russia?' US President Questions the Barič Assessment When asked whether Russia was behind the Barič explosions, President Trump said he would not know, asked why it would be Russia, and said the cause would probably be known within 24 hours. Ten days earlier, asked whether the blast could have been sabotage, he had said it could be. https://",
-            "url": "https://mastodon.social/@secondlooknews/117854031313276350",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Sat, 26 Dec 2026 18:30:03 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 17,
-            "quality_score": 20,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
           }
         ]
       }
@@ -253,28 +273,29 @@
     {
       "name": "Bosznia-Hercegovina",
       "social_signal": {
-        "score": 55,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 8,
-        "negative_hits": 0,
+        "mentions": 9,
+        "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 5,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 225,
-        "geopolitical_total": 191,
+        "quality_total": 238,
+        "geopolitical_total": 203,
         "source_counts": {
           "reddit": 0,
           "mastodon": 8,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "security": 5,
-          "government_crisis": 3
+          "government_crisis": 4
         },
         "tag_counts": {
-          "bosnia": 8
+          "bosnia": 8,
+          "Szerbia": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -452,18 +473,18 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 15,
+        "mentions": 17,
         "negative_hits": 5,
         "positive_hits": 6,
         "trusted_hits": 6,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 343,
-        "geopolitical_total": 288,
+        "engagement_total": 7,
+        "raw_engagement_total": 7,
+        "quality_total": 372,
+        "geopolitical_total": 315,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
-          "x": 1
+          "x": 3
         },
         "category_counts": {
           "security": 8,
@@ -471,13 +492,14 @@
           "economic_infrastructure": 2,
           "protest": 1,
           "corruption_rule_of_law": 1,
-          "ethnic_tension": 1
+          "ethnic_tension": 1,
+          "government_crisis": 2
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
           "kosovo": 12,
-          "Koszovó": 1
+          "Koszovó": 3
         },
         "main_topic": "security",
         "top_posts": [
@@ -632,38 +654,51 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Out now: 2027 Geopolitical Outlook, the first joint Kosovar–Bulgarian strategic assessment by the Institute for Hybrid Warfare Studies “Octopus” and the BIIP. What will shape European security in 2027? Read: https:// biip-varna.github.io/articles/ 2027-geopolitical-outlook-en.html # Kosovo # Bulgaria 🇧🇬🇽🇰",
-            "url": "https://mastodon.social/@dker/117835803932489307",
-            "source": "mastodon",
-            "tag": "kosovo",
-            "seen_date": "Wed, 23 Dec 2026 13:14:36 +0000",
+            "title": "Serbian Prime Minister-designate: Belgrade-Pristina relations are an internal matter, EU membership is not our priority",
+            "text": "Serbian Prime Minister-designate: Belgrade-Pristina relations are an internal matter, EU membership is not our priority",
+            "url": "https://x.com/i/web/status/2137121001536467232",
+            "source": "x",
+            "tag": "Koszovó",
+            "seen_date": "2026-12-27T09:38:47.000Z",
             "matched_countries": [
-              "Koszovó"
+              "Koszovó",
+              "Szerbia"
             ],
             "country_confidence": {
-              "Koszovó": 2
+              "Koszovó": 7,
+              "Szerbia": 6
             },
-            "event_category": "security",
+            "event_category": "ethnic_tension",
             "event_categories": [
               {
-                "category": "security",
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              },
+              {
+                "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
               },
               {
-                "category": "foreign_influence",
+                "category": "eu_integration",
                 "hits": 1,
-                "weight": 8
+                "weight": 6
               }
             ],
-            "geopolitical_score": 20,
-            "quality_score": 23,
-            "source_reliability": 3,
+            "geopolitical_score": 26,
+            "quality_score": 27,
+            "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
             "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -671,32 +706,33 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 54,
+        "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 10,
-        "negative_hits": 3,
+        "mentions": 11,
+        "negative_hits": 4,
         "positive_hits": 4,
         "trusted_hits": 1,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 190,
-        "geopolitical_total": 158,
+        "engagement_total": 5,
+        "raw_engagement_total": 5,
+        "quality_total": 208,
+        "geopolitical_total": 175,
         "source_counts": {
           "reddit": 0,
           "mastodon": 10,
-          "x": 0
+          "x": 1
         },
         "category_counts": {
           "eu_integration": 3,
           "government_crisis": 4,
-          "corruption_rule_of_law": 2,
+          "corruption_rule_of_law": 3,
           "security": 1
         },
         "tag_counts": {
           "balkans": 1,
           "montenegro": 8,
-          "albania": 1
+          "albania": 1,
+          "Montenegró": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -868,17 +904,17 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 26,
+        "score": 23,
         "level": "medium",
         "scale": "0-60 risk index",
         "mentions": 3,
-        "negative_hits": 2,
+        "negative_hits": 1,
         "positive_hits": 0,
         "trusted_hits": 1,
         "engagement_total": 120,
-        "raw_engagement_total": 159,
-        "quality_total": 49,
-        "geopolitical_total": 41,
+        "raw_engagement_total": 223,
+        "quality_total": 51,
+        "geopolitical_total": 43,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
@@ -886,15 +922,13 @@
         },
         "category_counts": {
           "eu_integration": 1,
-          "security": 1,
-          "protest": 1
+          "security": 2
         },
         "tag_counts": {
           "balkans": 1,
-          "Montenegró": 1,
-          "Észak-Macedónia": 1
+          "Montenegró": 2
         },
-        "main_topic": "eu_integration",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "HOW READY ARE NATO COUNTRIES TO FIGHT RUSSIA IF WAR BREAKS OUT? RANKED FROM LEAST PREPARED TO BATTLE READY Estimated combat readiness 🇮🇸 Iceland, 5% 🇱🇺 Luxembourg, 11% 🇲🇪 Montenegr",
@@ -929,38 +963,45 @@
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 120,
-            "raw_engagement": 159,
+            "raw_engagement": 223,
             "metrics": {
-              "likes": 91,
-              "reposts": 8,
-              "replies": 58,
-              "quotes": 2
+              "likes": 106,
+              "reposts": 13,
+              "replies": 100,
+              "quotes": 4
             },
             "quality": "x_api_filtered"
           },
           {
-            "title": "Parents, students and residents of Skopje gathered today outside the “Dimitar Pop Georgiev – Berovski” primary school in the Gjorče Petrov neighborhood to protest bullying and call",
-            "text": "Parents, students and residents of Skopje gathered today outside the “Dimitar Pop Georgiev – Berovski” primary school in the Gjorče Petrov neighborhood to protest bullying and call for greater protection for children in schools.",
-            "url": "https://x.com/i/web/status/2136883654726938979",
+            "title": "My Ancesters from Montenegro and Serbia were right next to the borders of North Macedonia for trades and border control. 🇷🇸🇲🇪",
+            "text": "My Ancesters from Montenegro and Serbia were right next to the borders of North Macedonia for trades and border control. 🇷🇸🇲🇪",
+            "url": "https://x.com/i/web/status/2137106487273251284",
             "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-26T17:55:39.000Z",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-27T08:41:06.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
-              "Észak-Macedónia": 4
+              "Észak-Macedónia": 5,
+              "Szerbia": 1,
+              "Montenegró": 1
             },
-            "event_category": "protest",
+            "event_category": "security",
             "event_categories": [
               {
-                "category": "protest",
+                "category": "security",
                 "hits": 1,
-                "weight": 8
+                "weight": 9
+              },
+              {
+                "category": "economic_infrastructure",
+                "hits": 1,
+                "weight": 4
               }
             ],
-            "geopolitical_score": 11,
-            "quality_score": 12,
+            "geopolitical_score": 13,
+            "quality_score": 14,
             "source_reliability": 2,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -1014,23 +1055,23 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 18,
-        "negative_hits": 7,
+        "mentions": 21,
+        "negative_hits": 9,
         "positive_hits": 9,
-        "trusted_hits": 6,
-        "engagement_total": 68,
-        "raw_engagement_total": 68,
-        "quality_total": 499,
-        "geopolitical_total": 437,
+        "trusted_hits": 4,
+        "engagement_total": 122,
+        "raw_engagement_total": 436,
+        "quality_total": 537,
+        "geopolitical_total": 478,
         "source_counts": {
           "reddit": 0,
           "mastodon": 15,
-          "x": 3
+          "x": 6
         },
         "category_counts": {
           "corruption_rule_of_law": 2,
           "security": 5,
-          "government_crisis": 2,
+          "government_crisis": 5,
           "protest": 2,
           "eu_integration": 3,
           "migration": 3,
@@ -1041,9 +1082,8 @@
           "kosovo": 1,
           "montenegro": 2,
           "albania": 5,
-          "Koszovó": 1,
           "Észak-Macedónia": 1,
-          "Albánia": 1
+          "Albánia": 5
         },
         "main_topic": "security",
         "top_posts": [
