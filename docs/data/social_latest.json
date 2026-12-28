@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 15:14 UTC",
+  "updated_at": "2026-12-28 16:18 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 10
+    "collected": 13
   },
   "countries": [
     {
@@ -21,31 +21,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 21,
-        "negative_hits": 5,
-        "positive_hits": 4,
-        "trusted_hits": 8,
-        "engagement_total": 13,
-        "raw_engagement_total": 13,
-        "quality_total": 523,
-        "geopolitical_total": 455,
+        "mentions": 22,
+        "negative_hits": 4,
+        "positive_hits": 6,
+        "trusted_hits": 7,
+        "engagement_total": 123,
+        "raw_engagement_total": 226,
+        "quality_total": 513,
+        "geopolitical_total": 445,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 15,
+          "mastodon": 16,
           "x": 6
         },
         "category_counts": {
-          "government_crisis": 15,
+          "government_crisis": 16,
           "foreign_influence": 1,
-          "security": 4,
-          "ethnic_tension": 1
+          "security": 3,
+          "ethnic_tension": 2
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
           "serbia": 11,
-          "kosovo": 2,
-          "Szerbia": 5,
+          "kosovo": 3,
+          "Szerbia": 4,
+          "Koszovó": 1,
           "Montenegró": 1
         },
         "main_topic": "government_crisis",
@@ -96,44 +97,50 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "🗳️The result of the presidential elections confirms the will of Serbian people for Change. The first positive signs are already visible, but more needs to be done! Now it's the tim",
-            "text": "🗳️The result of the presidential elections confirms the will of Serbian people for Change. The first positive signs are already visible, but more needs to be done! Now it's the time for the necessary reforms to restore rule of law, media freedom, the independence of the judiciary",
-            "url": "https://x.com/i/web/status/2137563555566084371",
-            "source": "x",
-            "tag": "Szerbia",
-            "seen_date": "2026-12-28T14:57:20.000Z",
+            "title": "",
+            "text": "@ tuban_muzuru @ kibcol1049 buddy, I'm posting this from # belgrade where I'm visitng family who were ethnically cleansed out of # croatia . I'm well aware of the history of the region. Which you, apparently, are not. Srebrenica was during the Bosnian War - which ended in 1995. You're talking about Russia troops in # Kosovo in 1999. And the support for the a",
+            "url": "https://librarysocialism.social/@mattyroses/117864725798478901",
+            "source": "mastodon",
+            "tag": "kosovo",
+            "seen_date": "Mon, 28 Dec 2026 15:49:48 +0000",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 2
+              "Szerbia": 4,
+              "Bosznia-Hercegovina": 1,
+              "Koszovó": 1
             },
-            "event_category": "government_crisis",
+            "event_category": "ethnic_tension",
             "event_categories": [
               {
-                "category": "government_crisis",
+                "category": "ethnic_tension",
+                "hits": 1,
+                "weight": 10
+              },
+              {
+                "category": "security",
                 "hits": 1,
                 "weight": 9
               },
               {
-                "category": "corruption_rule_of_law",
-                "hits": 3,
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              },
+              {
+                "category": "foreign_influence",
+                "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 34,
-            "quality_score": 35,
-            "source_reliability": 2,
+            "geopolitical_score": 39,
+            "quality_score": 42,
+            "source_reliability": 3,
             "trusted_source_hint": false,
-            "engagement": 5,
-            "raw_engagement": 5,
-            "metrics": {
-              "likes": 4,
-              "reposts": 1,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           },
           {
             "title": "",
@@ -466,21 +473,21 @@
         "scale": "0-60 risk index",
         "mentions": 14,
         "negative_hits": 6,
-        "positive_hits": 6,
-        "trusted_hits": 6,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 320,
-        "geopolitical_total": 266,
+        "positive_hits": 5,
+        "trusted_hits": 5,
+        "engagement_total": 32,
+        "raw_engagement_total": 32,
+        "quality_total": 311,
+        "geopolitical_total": 261,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 14,
-          "x": 0
+          "mastodon": 13,
+          "x": 1
         },
         "category_counts": {
-          "security": 7,
+          "security": 6,
           "foreign_influence": 1,
-          "government_crisis": 2,
+          "government_crisis": 3,
           "economic_infrastructure": 2,
           "protest": 1,
           "corruption_rule_of_law": 1
@@ -489,7 +496,8 @@
           "balkan": 1,
           "balkans": 1,
           "serbia": 2,
-          "kosovo": 10
+          "kosovo": 9,
+          "Koszovó": 1
         },
         "main_topic": "security",
         "top_posts": [
@@ -975,13 +983,13 @@
         "level": "high",
         "scale": "0-60 risk index",
         "mentions": 14,
-        "negative_hits": 5,
+        "negative_hits": 7,
         "positive_hits": 6,
-        "trusted_hits": 3,
-        "engagement_total": 0,
-        "raw_engagement_total": 0,
-        "quality_total": 354,
-        "geopolitical_total": 311,
+        "trusted_hits": 2,
+        "engagement_total": 6,
+        "raw_engagement_total": 6,
+        "quality_total": 345,
+        "geopolitical_total": 305,
         "source_counts": {
           "reddit": 0,
           "mastodon": 11,
@@ -989,8 +997,8 @@
         },
         "category_counts": {
           "corruption_rule_of_law": 2,
-          "security": 3,
-          "government_crisis": 2,
+          "security": 2,
+          "government_crisis": 3,
           "protest": 1,
           "eu_integration": 3,
           "migration": 2,
@@ -1000,10 +1008,9 @@
           "balkans": 5,
           "montenegro": 2,
           "albania": 4,
-          "Koszovó": 1,
-          "Albánia": 2
+          "Albánia": 3
         },
-        "main_topic": "security",
+        "main_topic": "government_crisis",
         "top_posts": [
           {
             "title": "",
@@ -1162,44 +1169,39 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "The Albanian President has been killed in strikes by the Vorasnian Armed Forces. This marks a large escalation, and could result in further retaliatory strikes from both sides.",
-            "text": "The Albanian President has been killed in strikes by the Vorasnian Armed Forces. This marks a large escalation, and could result in further retaliatory strikes from both sides.",
-            "url": "https://x.com/i/web/status/2137559859050561624",
+            "title": "During the 1878–1913 collapse of Ottoman rule in the Balkans, the Great Powers and neighboring states carved up the four Albanian vilayets, leaving over half of the area and roughl",
+            "text": "During the 1878–1913 collapse of Ottoman rule in the Balkans, the Great Powers and neighboring states carved up the four Albanian vilayets, leaving over half of the area and roughly 30%–40% of ethnic Albanians outside the new Albanian state",
+            "url": "https://x.com/i/web/status/2137574643535847519",
             "source": "x",
             "tag": "Albánia",
-            "seen_date": "2026-12-28T14:42:38.000Z",
+            "seen_date": "2026-12-28T15:41:23.000Z",
             "matched_countries": [
               "Albánia"
             ],
             "country_confidence": {
               "Albánia": 2
             },
-            "event_category": "security",
+            "event_category": "ethnic_tension",
             "event_categories": [
               {
-                "category": "security",
+                "category": "ethnic_tension",
                 "hits": 1,
-                "weight": 9
+                "weight": 10
               },
               {
                 "category": "government_crisis",
                 "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
               }
             ],
-            "geopolitical_score": 26,
-            "quality_score": 27,
+            "geopolitical_score": 22,
+            "quality_score": 23,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "engagement": 1,
+            "raw_engagement": 1,
             "metrics": {
-              "likes": 0,
+              "likes": 1,
               "reposts": 0,
               "replies": 0,
               "quotes": 0
