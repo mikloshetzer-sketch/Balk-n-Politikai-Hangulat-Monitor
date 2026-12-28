@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 05:59 UTC",
+  "updated_at": "2026-12-28 15:14 UTC",
   "source": "Reddit RSS + Mastodon hashtag RSS + optional X API",
   "method_note": "A social signal külön geopolitikai kockázati jelző. A rendszer 7 napon belüli, ország szerint illesztett, kategorizált és zajszűrt posztokat számol. Nem közvélemény-kutatás, és nem része közvetlenül a fő hírindexnek. Az új social score 0-60 skálájú risk index. A negatív, biztonsági, etnikai feszültségi, kormányzati válság, tiltakozási, korrupciós és külső befolyási jeleket erősebben súlyozza. A pozitív integrációs vagy együttműködési jelek csökkentik a kockázati pontszámot.",
   "x_status": {
@@ -12,7 +12,7 @@
         "message": "{\"detail\":\"One or more parameters to your request was invalid.\",\"errors\":[{\"message\":\"The `query` query parameter length must be <= 512\",\"parameters\":{\"query\":[\"(Bosnia OR BiH OR Sarajevo OR Dodik OR \\\"Republika Srpska\\\" OR \\\"Bosnia and Herzegovina\\\") (government OR protest OR election OR corruption"
       }
     ],
-    "collected": 12
+    "collected": 10
   },
   "countries": [
     {
@@ -21,32 +21,32 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 23,
-        "negative_hits": 7,
-        "positive_hits": 3,
-        "trusted_hits": 6,
-        "engagement_total": 182,
-        "raw_engagement_total": 182,
-        "quality_total": 498,
-        "geopolitical_total": 427,
+        "mentions": 21,
+        "negative_hits": 5,
+        "positive_hits": 4,
+        "trusted_hits": 8,
+        "engagement_total": 13,
+        "raw_engagement_total": 13,
+        "quality_total": 523,
+        "geopolitical_total": 455,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 18,
-          "x": 5
+          "mastodon": 15,
+          "x": 6
         },
         "category_counts": {
-          "government_crisis": 19,
-          "foreign_influence": 2,
-          "security": 2
+          "government_crisis": 15,
+          "foreign_influence": 1,
+          "security": 4,
+          "ethnic_tension": 1
         },
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "serbia": 13,
-          "kosovo": 3,
-          "Szerbia": 1,
-          "Koszovó": 2,
-          "Montenegró": 2
+          "serbia": 11,
+          "kosovo": 2,
+          "Szerbia": 5,
+          "Montenegró": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -96,77 +96,44 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "",
-            "text": "Serbia's student movement says it has won the presidency. Its candidate, 65-year-old chemistry professor Radomir Saicic, took 83.7% of Sunday's vote, according to preliminary figures from the monitoring group CRTA. It began as protests after a deadly railway station collapse in Novi Sad in 2024 and grew into a nationwide movement against corruption. In Octob",
-            "url": "https://social.i47i.cc/@i47i/statuses/01MAX1E0R0CE1FKVTFD5XC5W4P",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Mon, 28 Dec 2026 00:40:00 +0000",
+            "title": "🗳️The result of the presidential elections confirms the will of Serbian people for Change. The first positive signs are already visible, but more needs to be done! Now it's the tim",
+            "text": "🗳️The result of the presidential elections confirms the will of Serbian people for Change. The first positive signs are already visible, but more needs to be done! Now it's the time for the necessary reforms to restore rule of law, media freedom, the independence of the judiciary",
+            "url": "https://x.com/i/web/status/2137563555566084371",
+            "source": "x",
+            "tag": "Szerbia",
+            "seen_date": "2026-12-28T14:57:20.000Z",
             "matched_countries": [
               "Szerbia"
             ],
             "country_confidence": {
-              "Szerbia": 5
+              "Szerbia": 2
             },
             "event_category": "government_crisis",
             "event_categories": [
               {
                 "category": "government_crisis",
-                "hits": 3,
+                "hits": 1,
                 "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
               },
               {
                 "category": "corruption_rule_of_law",
-                "hits": 1,
+                "hits": 3,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 54,
-            "quality_score": 57,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Repubblica.it: La Serbia a Saicic: vincono gli Studenti ma crolla l’affluenza L’ombra di Mosca sull’esplosione di Baric ha dominato il dibattito. A casa due elettori su tre Serbia vs. Saicic: Students win but attendance collapses. The shadow of Moscow dominated the debate over Baric’s explosion. At home, two out of three voters… # Serbia # Saicic # Moscow # ",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117860402188475679",
-            "source": "mastodon",
-            "tag": "serbia",
-            "seen_date": "Sun, 27 Dec 2026 21:30:15 +0000",
-            "matched_countries": [
-              "Szerbia"
-            ],
-            "country_confidence": {
-              "Szerbia": 1
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 2,
-                "weight": 9
-              },
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              }
-            ],
             "geopolitical_score": 34,
-            "quality_score": 39,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
+            "quality_score": 35,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 5,
+            "raw_engagement": 5,
+            "metrics": {
+              "likes": 4,
+              "reposts": 1,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           },
           {
             "title": "",
@@ -244,6 +211,47 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "Political veto power is becoming a strategic vulnerability in the Western Balkans On 27 December, uncertainty persisted over Montenegro’s parliamentary proceedings following corrup",
+            "text": "Political veto power is becoming a strategic vulnerability in the Western Balkans On 27 December, uncertainty persisted over Montenegro’s parliamentary proceedings following corruption investigations involving senior New Serbian Democracy officials. The legislative agenda",
+            "url": "https://x.com/i/web/status/2137531259567976773",
+            "source": "x",
+            "tag": "Montenegró",
+            "seen_date": "2026-12-28T12:49:00.000Z",
+            "matched_countries": [
+              "Szerbia"
+            ],
+            "country_confidence": {
+              "Szerbia": 2,
+              "Montenegró": 1
+            },
+            "event_category": "government_crisis",
+            "event_categories": [
+              {
+                "category": "government_crisis",
+                "hits": 2,
+                "weight": 9
+              },
+              {
+                "category": "corruption_rule_of_law",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 29,
+            "quality_score": 30,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
@@ -260,19 +268,20 @@
         "trusted_hits": 5,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 225,
-        "geopolitical_total": 191,
+        "quality_total": 216,
+        "geopolitical_total": 182,
         "source_counts": {
           "reddit": 0,
           "mastodon": 8,
           "x": 0
         },
         "category_counts": {
-          "security": 5,
-          "government_crisis": 3
+          "government_crisis": 3,
+          "security": 5
         },
         "tag_counts": {
-          "bosnia": 8
+          "serbia": 1,
+          "bosnia": 7
         },
         "main_topic": "security",
         "top_posts": [
@@ -414,27 +423,32 @@
           },
           {
             "title": "",
-            "text": "RaiNews: Meloni in Bosnia, in visita al contingente italiano per gli auguri di Natale La presidente del Consiglio si collegherà in videoconferenza con tutti i Contingenti italiani impegnati all'estero per rivolgere loro e alle rispettive famiglie gli auguri e per esprimere la riconoscenza del Governo Meloni in Bosnia, visit to the Italian contingent for Chri",
-            "url": "https://mastodon.ozioso.online/@ItalianNews/117841338014041599",
+            "text": "Serbia’s student movement faces ideological reckoning after presidential election https://www. theguardian.com/world/2026/dec /28/serbia-student-movement-president-radomir-saicic-election # news # uk # theguardian # Serbia # Europe # BosniaAndHerzegovina # Kosovo # Albania",
+            "url": "https://twitoot.com/@theguardian/117863508307882609",
             "source": "mastodon",
-            "tag": "bosnia",
-            "seen_date": "Thu, 24 Dec 2026 12:41:59 +0000",
+            "tag": "serbia",
+            "seen_date": "Mon, 28 Dec 2026 10:40:11 +0000",
             "matched_countries": [
-              "Bosznia-Hercegovina"
+              "Szerbia",
+              "Bosznia-Hercegovina",
+              "Koszovó"
             ],
             "country_confidence": {
-              "Bosznia-Hercegovina": 1
+              "Szerbia": 1,
+              "Bosznia-Hercegovina": 1,
+              "Koszovó": 1,
+              "Albánia": 1
             },
             "event_category": "government_crisis",
             "event_categories": [
               {
                 "category": "government_crisis",
-                "hits": 2,
+                "hits": 1,
                 "weight": 9
               }
             ],
-            "geopolitical_score": 22,
-            "quality_score": 27,
+            "geopolitical_score": 13,
+            "quality_score": 18,
             "source_reliability": 5,
             "trusted_source_hint": true,
             "engagement": 0,
@@ -453,11 +467,11 @@
         "mentions": 14,
         "negative_hits": 6,
         "positive_hits": 6,
-        "trusted_hits": 5,
+        "trusted_hits": 6,
         "engagement_total": 0,
         "raw_engagement_total": 0,
-        "quality_total": 313,
-        "geopolitical_total": 261,
+        "quality_total": 320,
+        "geopolitical_total": 266,
         "source_counts": {
           "reddit": 0,
           "mastodon": 14,
@@ -465,8 +479,8 @@
         },
         "category_counts": {
           "security": 7,
-          "foreign_influence": 2,
-          "government_crisis": 1,
+          "foreign_influence": 1,
+          "government_crisis": 2,
           "economic_infrastructure": 2,
           "protest": 1,
           "corruption_rule_of_law": 1
@@ -474,8 +488,8 @@
         "tag_counts": {
           "balkan": 1,
           "balkans": 1,
-          "serbia": 1,
-          "kosovo": 11
+          "serbia": 2,
+          "kosovo": 10
         },
         "main_topic": "security",
         "top_posts": [
@@ -664,33 +678,32 @@
     {
       "name": "Montenegró",
       "social_signal": {
-        "score": 54,
+        "score": 47,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 10,
-        "negative_hits": 3,
-        "positive_hits": 4,
+        "mentions": 9,
+        "negative_hits": 2,
+        "positive_hits": 3,
         "trusted_hits": 1,
-        "engagement_total": 3,
-        "raw_engagement_total": 3,
-        "quality_total": 188,
-        "geopolitical_total": 158,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 161,
+        "geopolitical_total": 132,
         "source_counts": {
           "reddit": 0,
           "mastodon": 9,
-          "x": 1
+          "x": 0
         },
         "category_counts": {
-          "eu_integration": 3,
           "government_crisis": 4,
-          "corruption_rule_of_law": 2,
+          "eu_integration": 3,
+          "corruption_rule_of_law": 1,
           "security": 1
         },
         "tag_counts": {
-          "balkans": 1,
-          "montenegro": 7,
-          "albania": 1,
-          "Montenegró": 1
+          "balkans": 2,
+          "montenegro": 6,
+          "albania": 1
         },
         "main_topic": "government_crisis",
         "top_posts": [
@@ -722,40 +735,6 @@
             ],
             "geopolitical_score": 29,
             "quality_score": 32,
-            "source_reliability": 3,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "quality": "rss_filtered"
-          },
-          {
-            "title": "",
-            "text": "Montenegro minister arrest tests EU membership bid The arrest could be a setback in Montenegro's accession bid, or a chance to champion its anti-corruption credibility https://www. rapporteur.com/news/montenegro -minister-arrest-puts-eu-membership-bid-to-the-test/ # Montenegro # Accession # JoinEU # Corruption # EUMembership",
-            "url": "https://mas.to/@grassrootsforeurope/117823372231558592",
-            "source": "mastodon",
-            "tag": "montenegro",
-            "seen_date": "Mon, 21 Dec 2026 08:33:03 +0000",
-            "matched_countries": [
-              "Montenegró"
-            ],
-            "country_confidence": {
-              "Montenegró": 1
-            },
-            "event_category": "corruption_rule_of_law",
-            "event_categories": [
-              {
-                "category": "corruption_rule_of_law",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "eu_integration",
-                "hits": 1,
-                "weight": 6
-              }
-            ],
-            "geopolitical_score": 26,
-            "quality_score": 29,
             "source_reliability": 3,
             "trusted_source_hint": false,
             "engagement": 0,
@@ -855,6 +834,37 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "",
+            "text": "Agenzia Nova: Ue: il 2027 non sara' l'anno dell'allargamento ma gettera' le basi per le nuove adesioni (3) 25 dic 13:00 - (Agenzia Nova) - Se per il Montenegro il 2027 potrebbe essere l'anno della firma del trattato, per l'Albania sara' quello in... (Beb) EU: 2027 will not be the year of enlargement but will lay the groundwork for new memberships (3) Dec 25 ",
+            "url": "https://mastodon.ozioso.online/@ItalianNews/117847071801560696",
+            "source": "mastodon",
+            "tag": "montenegro",
+            "seen_date": "Fri, 25 Dec 2026 13:00:10 +0000",
+            "matched_countries": [
+              "Montenegró",
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Montenegró": 1,
+              "Albánia": 1
+            },
+            "event_category": "eu_integration",
+            "event_categories": [
+              {
+                "category": "eu_integration",
+                "hits": 2,
+                "weight": 6
+              }
+            ],
+            "geopolitical_score": 13,
+            "quality_score": 16,
+            "source_reliability": 3,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "quality": "rss_filtered"
           }
         ]
       }
@@ -862,152 +872,63 @@
     {
       "name": "Észak-Macedónia",
       "social_signal": {
-        "score": 31,
-        "level": "medium",
+        "score": 10,
+        "level": "low",
         "scale": "0-60 risk index",
-        "mentions": 4,
-        "negative_hits": 2,
+        "mentions": 2,
+        "negative_hits": 1,
         "positive_hits": 0,
-        "trusted_hits": 1,
-        "engagement_total": 14,
-        "raw_engagement_total": 14,
-        "quality_total": 76,
-        "geopolitical_total": 67,
+        "trusted_hits": 0,
+        "engagement_total": 1,
+        "raw_engagement_total": 1,
+        "quality_total": 21,
+        "geopolitical_total": 17,
         "source_counts": {
           "reddit": 0,
           "mastodon": 1,
-          "x": 3
+          "x": 1
         },
         "category_counts": {
           "eu_integration": 1,
-          "security": 1,
-          "government_crisis": 2
+          "corruption_rule_of_law": 1
         },
         "tag_counts": {
           "balkans": 1,
-          "Montenegró": 1,
-          "Észak-Macedónia": 2
+          "Észak-Macedónia": 1
         },
-        "main_topic": "government_crisis",
+        "main_topic": "eu_integration",
         "top_posts": [
           {
-            "title": "Gay marriage is legal in Cuba. It is not legal in Albania, Bulgaria, Croatia, Czechia, Hungary, Italy, Latvia, Lithuania, Montenegro, North Macedonia, Poland, Romania, Slovakia, or",
-            "text": "Gay marriage is legal in Cuba. It is not legal in Albania, Bulgaria, Croatia, Czechia, Hungary, Italy, Latvia, Lithuania, Montenegro, North Macedonia, Poland, Romania, Slovakia, or Turkey. All are NATO member states. Some do not even recognize civil unions.",
-            "url": "https://x.com/i/web/status/2137265237581607040",
-            "source": "x",
-            "tag": "Montenegró",
-            "seen_date": "2026-12-27T19:11:55.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5,
-              "Montenegró": 1,
-              "Albánia": 1
-            },
-            "event_category": "security",
-            "event_categories": [
-              {
-                "category": "security",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "foreign_influence",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 21,
-            "quality_score": 25,
-            "source_reliability": 5,
-            "trusted_source_hint": true,
-            "engagement": 4,
-            "raw_engagement": 4,
-            "metrics": {
-              "likes": 3,
-              "reposts": 1,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "I thought the Turks' ability to lie was unparralled until I encountered the Slavs residing in what they now call North Macedonia. He blocked me but we need to set the record straig",
-            "text": "I thought the Turks' ability to lie was unparralled until I encountered the Slavs residing in what they now call North Macedonia. He blocked me but we need to set the record straight so here we go. Milosevic literally proposed partitioning your country with Greece in",
-            "url": "https://x.com/i/web/status/2137317408578658815",
+            "title": "North Macedonia: The Years the Locusts Devoured After 50 years in journalism, Erol Rizaov reflects on lost opportunities, political deadlock and the erosion of press freedom. North",
+            "text": "North Macedonia: The Years the Locusts Devoured After 50 years in journalism, Erol Rizaov reflects on lost opportunities, political deadlock and the erosion of press freedom. NorthMacedonia Democracy PressFreedom IBNA",
+            "url": "https://x.com/i/web/status/2137485851605008873",
             "source": "x",
             "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-27T22:39:14.000Z",
+            "seen_date": "2026-12-28T09:48:34.000Z",
             "matched_countries": [
               "Észak-Macedónia"
             ],
             "country_confidence": {
               "Észak-Macedónia": 5
             },
-            "event_category": "government_crisis",
+            "event_category": "corruption_rule_of_law",
             "event_categories": [
               {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
+                "category": "corruption_rule_of_law",
                 "hits": 1,
                 "weight": 8
               }
             ],
-            "geopolitical_score": 20,
-            "quality_score": 21,
+            "geopolitical_score": 11,
+            "quality_score": 12,
             "source_reliability": 2,
             "trusted_source_hint": false,
-            "engagement": 10,
-            "raw_engagement": 10,
-            "metrics": {
-              "likes": 10,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
-            "title": "I thought the Turrks' ability to lie was unparralled until I encountered the Slavs from what they now call North Macedonia. He blocked me but we need to set the record straight so ",
-            "text": "I thought the Turrks' ability to lie was unparralled until I encountered the Slavs from what they now call North Macedonia. He blocked me but we need to set the record straight so here we go. Milosevic literally proposed partitioning your country with Greece in 1991–92—Athens",
-            "url": "https://x.com/i/web/status/2137317020287082860",
-            "source": "x",
-            "tag": "Észak-Macedónia",
-            "seen_date": "2026-12-27T22:37:41.000Z",
-            "matched_countries": [
-              "Észak-Macedónia"
-            ],
-            "country_confidence": {
-              "Észak-Macedónia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 1,
-                "weight": 8
-              }
-            ],
-            "geopolitical_score": 20,
-            "quality_score": 21,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
+            "engagement": 1,
+            "raw_engagement": 1,
             "metrics": {
               "likes": 0,
               "reposts": 0,
-              "replies": 0,
+              "replies": 1,
               "quotes": 0
             },
             "quality": "x_api_filtered"
@@ -1053,36 +974,36 @@
         "score": 60,
         "level": "high",
         "scale": "0-60 risk index",
-        "mentions": 17,
-        "negative_hits": 8,
-        "positive_hits": 10,
-        "trusted_hits": 4,
-        "engagement_total": 79,
-        "raw_engagement_total": 79,
-        "quality_total": 432,
-        "geopolitical_total": 379,
+        "mentions": 14,
+        "negative_hits": 5,
+        "positive_hits": 6,
+        "trusted_hits": 3,
+        "engagement_total": 0,
+        "raw_engagement_total": 0,
+        "quality_total": 354,
+        "geopolitical_total": 311,
         "source_counts": {
           "reddit": 0,
-          "mastodon": 14,
+          "mastodon": 11,
           "x": 3
         },
         "category_counts": {
           "corruption_rule_of_law": 2,
           "security": 3,
-          "government_crisis": 3,
-          "protest": 2,
+          "government_crisis": 2,
+          "protest": 1,
           "eu_integration": 3,
-          "migration": 4
+          "migration": 2,
+          "ethnic_tension": 1
         },
         "tag_counts": {
-          "balkans": 6,
+          "balkans": 5,
           "montenegro": 2,
-          "albania": 6,
+          "albania": 4,
           "Koszovó": 1,
-          "Észak-Macedónia": 1,
-          "Albánia": 1
+          "Albánia": 2
         },
-        "main_topic": "migration",
+        "main_topic": "security",
         "top_posts": [
           {
             "title": "",
@@ -1173,51 +1094,6 @@
             "quality": "rss_filtered"
           },
           {
-            "title": "Prime Minister Edi Rama discussed political developments in Albania and recent protests in a lengthy interview with the German newspaper “Berliner Zeitung”.",
-            "text": "Prime Minister Edi Rama discussed political developments in Albania and recent protests in a lengthy interview with the German newspaper “Berliner Zeitung”.",
-            "url": "https://x.com/i/web/status/2137322952894882266",
-            "source": "x",
-            "tag": "Albánia",
-            "seen_date": "2026-12-27T23:01:16.000Z",
-            "matched_countries": [
-              "Albánia"
-            ],
-            "country_confidence": {
-              "Albánia": 5
-            },
-            "event_category": "government_crisis",
-            "event_categories": [
-              {
-                "category": "government_crisis",
-                "hits": 1,
-                "weight": 9
-              },
-              {
-                "category": "protest",
-                "hits": 2,
-                "weight": 8
-              },
-              {
-                "category": "economic_infrastructure",
-                "hits": 1,
-                "weight": 4
-              }
-            ],
-            "geopolitical_score": 33,
-            "quality_score": 34,
-            "source_reliability": 2,
-            "trusted_source_hint": false,
-            "engagement": 0,
-            "raw_engagement": 0,
-            "metrics": {
-              "likes": 0,
-              "reposts": 0,
-              "replies": 0,
-              "quotes": 0
-            },
-            "quality": "x_api_filtered"
-          },
-          {
             "title": "",
             "text": "Day 207 of anti-corruption protest in Tirana, Albania 🇦🇱 🦩 In this report, Osman Stafa mentions the \"Albanian People Support Act\" proposed by two GOP Congressmen. Given the party involved, I don't trust it... # FlamingoRevolution # Albania # Balkans # Corruption # Europe # Protest https://www. youtube.com/watch?v=aCfkZ2qUbQA",
             "url": "https://beige.party/@ml/117837023073204742",
@@ -1284,6 +1160,51 @@
             "engagement": 0,
             "raw_engagement": 0,
             "quality": "rss_filtered"
+          },
+          {
+            "title": "The Albanian President has been killed in strikes by the Vorasnian Armed Forces. This marks a large escalation, and could result in further retaliatory strikes from both sides.",
+            "text": "The Albanian President has been killed in strikes by the Vorasnian Armed Forces. This marks a large escalation, and could result in further retaliatory strikes from both sides.",
+            "url": "https://x.com/i/web/status/2137559859050561624",
+            "source": "x",
+            "tag": "Albánia",
+            "seen_date": "2026-12-28T14:42:38.000Z",
+            "matched_countries": [
+              "Albánia"
+            ],
+            "country_confidence": {
+              "Albánia": 2
+            },
+            "event_category": "security",
+            "event_categories": [
+              {
+                "category": "security",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "government_crisis",
+                "hits": 1,
+                "weight": 9
+              },
+              {
+                "category": "protest",
+                "hits": 1,
+                "weight": 8
+              }
+            ],
+            "geopolitical_score": 26,
+            "quality_score": 27,
+            "source_reliability": 2,
+            "trusted_source_hint": false,
+            "engagement": 0,
+            "raw_engagement": 0,
+            "metrics": {
+              "likes": 0,
+              "reposts": 0,
+              "replies": 0,
+              "quotes": 0
+            },
+            "quality": "x_api_filtered"
           }
         ]
       }
